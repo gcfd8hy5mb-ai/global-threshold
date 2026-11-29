@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T13:15:13.241009+00:00",
+  "generatedAt": "2026-11-29T22:39:18.220968+00:00",
   "sources": [
     {
       "id": "geo-osce",
@@ -182,10 +182,10 @@
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "",
-        "bytes": 33927,
-        "signature": "3c3f786d",
-        "decodedAs": "identity"
+        "contentEncoding": "gzip",
+        "bytes": 6696,
+        "signature": "1f8b0800",
+        "decodedAs": "gzip"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -334,6 +334,11 @@
       "status": "available",
       "items": [
         {
+          "title": "UN relief chief \u2018outraged\u2019 by killing of two MSF workers in Gaza clinic strike",
+          "url": "https://news.un.org/feed/view/en/story/2026/11/1168896",
+          "publishedAt": "2026-11-29T12:00:00+00:00"
+        },
+        {
           "title": "T\u00fcrk warns of widening risk of atrocity crimes against Palestinians",
           "url": "https://news.un.org/feed/view/en/story/2026/11/1168879",
           "publishedAt": "2026-11-25T12:00:00+00:00"
@@ -387,17 +392,12 @@
           "title": "Nadia Murad: \u2018Day by day, I took my story back\u2019",
           "url": "https://news.un.org/feed/view/en/story/2026/11/1168801",
           "publishedAt": "2026-11-15T12:00:00+00:00"
-        },
-        {
-          "title": "Security Council LIVE: Fragile Gulf calm tested as threats to Hormuz shipping mount",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168804",
-          "publishedAt": "2026-11-13T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 34518,
+        "bytes": 34549,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
@@ -470,6 +470,11 @@
       "status": "available",
       "items": [
         {
+          "title": "UN relief chief \u2018outraged\u2019 by killing of two MSF workers in Gaza clinic strike",
+          "url": "https://news.un.org/feed/view/en/story/2026/11/1168896",
+          "publishedAt": "2026-11-29T12:00:00+00:00"
+        },
+        {
           "title": "World News in Brief: UN chief condemns Kuwait drone attacks, hunger hotspots, Kordofan displacement, Albanese denied Costa Rica entry",
           "url": "https://news.un.org/feed/view/en/story/2026/11/1168893",
           "publishedAt": "2026-11-27T12:00:00+00:00"
@@ -523,17 +528,12 @@
           "title": "Lebanon leading the way in mental health support",
           "url": "https://news.un.org/feed/view/en/story/2026/11/1168818",
           "publishedAt": "2026-11-16T12:00:00+00:00"
-        },
-        {
-          "title": "First Person: Managing risk on Ukraine\u2019s frontline",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168807",
-          "publishedAt": "2026-11-15T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "gzip",
-        "bytes": 7195,
+        "bytes": 7213,
         "signature": "1f8b0800",
         "decodedAs": "gzip"
       },
@@ -552,6 +552,11 @@
       "feed": "https://news.un.org/feed/subscribe/en/news/topic/peace-and-security/feed/rss.xml",
       "status": "available",
       "items": [
+        {
+          "title": "UN relief chief \u2018outraged\u2019 by killing of two MSF workers in Gaza clinic strike",
+          "url": "https://news.un.org/feed/view/en/story/2026/11/1168896",
+          "publishedAt": "2026-11-29T12:00:00+00:00"
+        },
         {
           "title": "Swimming the Strait of Hormuz: Lewis Pugh on war\u2019s overlooked environmental toll",
           "url": "https://news.un.org/feed/view/en/story/2026/11/1168881",
@@ -606,17 +611,12 @@
           "title": "Gaza war has undone 77 years of human development, UN warns",
           "url": "https://news.un.org/feed/view/en/story/2026/11/1168862",
           "publishedAt": "2026-11-23T12:00:00+00:00"
-        },
-        {
-          "title": "Security Council LIVE: Winter attacks on Ukraine's power grid and Black Sea shipping threaten lives and global food supplies",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168859",
-          "publishedAt": "2026-11-23T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 34886,
+        "bytes": 34860,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
