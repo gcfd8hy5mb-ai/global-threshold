@@ -1,12 +1,16 @@
 {
-  "generatedAt": "2026-11-29T07:56:59.272159+00:00",
+  "generatedAt": "2026-11-29T17:09:55.000918+00:00",
   "aviation": {
     "status": "available",
-    "sourceUpdated": "Sun Nov 29 07:56:19 2026 GMT",
+    "sourceUpdated": "Sun Nov 29 17:09:18 2026 GMT",
     "categories": [
       {
         "label": "Airport Closures",
-        "reportedEntries": 6
+        "reportedEntries": 5
+      },
+      {
+        "label": "General Arrival/Departure Delay Info",
+        "reportedEntries": 9
       },
       {
         "label": "Ground Delay Programs",
