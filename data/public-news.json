@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T15:57:56.309887+00:00",
+  "generatedAt": "2026-12-02T13:49:58.223909+00:00",
   "sources": [
     {
       "id": "geo-osce",
@@ -36,6 +36,16 @@
       "feed": "https://www.iaea.org/feeds/news",
       "status": "available",
       "items": [
+        {
+          "title": "Women in Nuclear: China Hosts IAEA Lise Meitner Programme",
+          "url": "http://www.iaea.org/newscenter/news/women-in-nuclear-china-hosts-iaea-lise-meitner-programme",
+          "publishedAt": "2026-12-02T12:30:00+00:00"
+        },
+        {
+          "title": "IAEA Uses Nuclear Science to Assess Nepal\u2019s Water Resources After Devastating Floods",
+          "url": "http://www.iaea.org/newscenter/pressreleases/iaea-uses-nuclear-science-to-assess-nepals-water-resources-after-devastating-floods",
+          "publishedAt": "2026-12-02T09:39:50+00:00"
+        },
         {
           "title": "Protecting Gal\u00e1pagos Marine Life with Nuclear Science",
           "url": "http://www.iaea.org/newscenter/news/protecting-galapagos-marine-life-with-nuclear-science",
@@ -85,22 +95,12 @@
           "title": "IAEA SMR School in the Republic of Korea Highlights Pathways to Deployment",
           "url": "http://www.iaea.org/newscenter/news/iaea-smr-school-in-the-republic-of-korea-highlights-pathways-to-deployment",
           "publishedAt": "2026-11-27T14:02:33+00:00"
-        },
-        {
-          "title": "Update 377 \u2013 IAEA Director General Statement on Situation in Ukraine",
-          "url": "http://www.iaea.org/newscenter/pressreleases/update-377-iaea-director-general-statement-on-situation-in-ukraine",
-          "publishedAt": "2026-11-26T16:00:00+00:00"
-        },
-        {
-          "title": "IAEA Workshop Fosters Leadership for a Growing Nuclear Sector",
-          "url": "http://www.iaea.org/newscenter/news/iaea-workshop-fosters-leadership-for-a-growing-nuclear-sector",
-          "publishedAt": "2026-11-26T08:30:39+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 129025,
+        "bytes": 128738,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
@@ -203,6 +203,11 @@
       "status": "available",
       "items": [
         {
+          "title": "Myanmar: UNICEF urges greater protection for children as violence ramps up",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168915",
+          "publishedAt": "2026-12-02T12:00:00+00:00"
+        },
+        {
           "title": "\u2018Come right now\u2019: How a crisis centre in Samarkand helps women escape violence",
           "url": "https://news.un.org/feed/view/en/story/2026/11/1168878",
           "publishedAt": "2026-11-26T12:00:00+00:00"
@@ -241,7 +246,7 @@
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 34372,
+        "bytes": 34342,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
@@ -260,6 +265,11 @@
       "feed": "https://news.un.org/feed/subscribe/en/news/region/europe/feed/rss.xml",
       "status": "available",
       "items": [
+        {
+          "title": "World\u2019s deepest lake sends telltale climate signals as UN Water Conference nears",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168913",
+          "publishedAt": "2026-12-01T12:00:00+00:00"
+        },
         {
           "title": "Ukraine: Thousands of homes at risk of confiscation in occupied regions",
           "url": "https://news.un.org/feed/view/en/story/2026/11/1168897",
@@ -299,17 +309,12 @@
           "title": "Air raid alerts and attacks on schools: the devastating face of education in Ukraine",
           "url": "https://news.un.org/feed/view/en/story/2026/11/1168724",
           "publishedAt": "2026-11-03T12:00:00+00:00"
-        },
-        {
-          "title": "Ukraine: WFP provides hot meals to Oleshky evacuees as UN pushes to restore power before winter",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168722",
-          "publishedAt": "2026-11-02T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 34256,
+        "bytes": 34211,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
@@ -328,6 +333,16 @@
       "feed": "https://news.un.org/feed/subscribe/en/news/region/middle-east/feed/rss.xml",
       "status": "available",
       "items": [
+        {
+          "title": "Search for Syria\u2019s 250,000 missing crucial for peace and stability",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168908",
+          "publishedAt": "2026-12-01T12:00:00+00:00"
+        },
+        {
+          "title": "Lebanon: UN's T\u00fcrk urges accountability for Israel \u2018crimes against humanity\u2019",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168906",
+          "publishedAt": "2026-12-01T12:00:00+00:00"
+        },
         {
           "title": "Yemen: WFP scales up emergency aid as conflict fuels hunger and displacement",
           "url": "https://news.un.org/feed/view/en/story/2026/11/1168898",
@@ -377,24 +392,14 @@
           "title": "Winter rains deepen Gaza crisis amid restricted access and aid cuts",
           "url": "https://news.un.org/feed/view/en/story/2026/11/1168821",
           "publishedAt": "2026-11-17T12:00:00+00:00"
-        },
-        {
-          "title": "Lebanon leading the way in mental health support",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168818",
-          "publishedAt": "2026-11-16T12:00:00+00:00"
-        },
-        {
-          "title": "Syria: Progress \u2018real\u2019 but fragile, as remnants of war wreck young lives",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168814",
-          "publishedAt": "2026-11-16T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "",
-        "bytes": 34402,
-        "signature": "3c3f786d",
-        "decodedAs": "identity"
+        "contentEncoding": "gzip",
+        "bytes": 7198,
+        "signature": "1f8b0800",
+        "decodedAs": "gzip"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -411,6 +416,11 @@
       "feed": "https://news.un.org/feed/subscribe/en/news/region/americas/feed/rss.xml",
       "status": "available",
       "items": [
+        {
+          "title": "Record 1.5 million displaced in Haiti, UN migration agency reports",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168907",
+          "publishedAt": "2026-12-01T12:00:00+00:00"
+        },
         {
           "title": "Colombia: Guterres urges renewed commitment to landmark peace deal",
           "url": "https://news.un.org/feed/view/en/story/2026/11/1168864",
@@ -444,10 +454,10 @@
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "",
-        "bytes": 34360,
-        "signature": "3c3f786d",
-        "decodedAs": "identity"
+        "contentEncoding": "gzip",
+        "bytes": 7313,
+        "signature": "1f8b0800",
+        "decodedAs": "gzip"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -463,72 +473,11 @@
       "source": "UN News \u00b7 Humanitarian aid",
       "feed": "https://news.un.org/feed/subscribe/en/news/topic/humanitarian-aid/feed/rss.xml",
       "status": "available",
-      "items": [
-        {
-          "title": "Record 1.5 million displaced in Haiti, UN migration agency reports",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168907",
-          "publishedAt": "2026-12-01T12:00:00+00:00"
-        },
-        {
-          "title": "Yemen: WFP scales up emergency aid as conflict fuels hunger and displacement",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168898",
-          "publishedAt": "2026-11-30T12:00:00+00:00"
-        },
-        {
-          "title": "UN relief chief \u2018outraged\u2019 by killing of two MSF workers in Gaza clinic strike",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168896",
-          "publishedAt": "2026-11-29T12:00:00+00:00"
-        },
-        {
-          "title": "World News in Brief: UN chief condemns Kuwait drone attacks, hunger hotspots, Kordofan displacement, Albanese denied Costa Rica entry",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168893",
-          "publishedAt": "2026-11-27T12:00:00+00:00"
-        },
-        {
-          "title": "16 Days of Activism: UNHCR warns over deep funding cuts to vital protection work",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168888",
-          "publishedAt": "2026-11-27T12:00:00+00:00"
-        },
-        {
-          "title": "Yemen war: Emergency aid chief calls for access to war-hit communities",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168872",
-          "publishedAt": "2026-11-25T12:00:00+00:00"
-        },
-        {
-          "title": "World News in Brief: Vaccine crisis in Yemen, aid for Ukraine, another UNRWA staffer killed",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168871",
-          "publishedAt": "2026-11-24T12:00:00+00:00"
-        },
-        {
-          "title": "Gaza war has undone 77 years of human development, UN warns",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168862",
-          "publishedAt": "2026-11-23T12:00:00+00:00"
-        },
-        {
-          "title": "Security Council LIVE: Winter attacks on Ukraine's power grid and Black Sea shipping threaten lives and global food supplies",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168859",
-          "publishedAt": "2026-11-23T12:00:00+00:00"
-        },
-        {
-          "title": "WFP plans to assist 91 million in 2027 as hunger crisis deepens",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168846",
-          "publishedAt": "2026-11-20T12:00:00+00:00"
-        },
-        {
-          "title": "Dozens more children killed in Yemen amid escalating hostilities",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168830",
-          "publishedAt": "2026-11-18T12:00:00+00:00"
-        },
-        {
-          "title": "\u2018Hunger should not be a concern\u2019: WFP steps in for families in Kenya who fled Ethiopia violence",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168822",
-          "publishedAt": "2026-11-17T12:00:00+00:00"
-        }
-      ],
+      "items": [],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 34517,
+        "bytes": 844,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
@@ -547,6 +496,21 @@
       "feed": "https://news.un.org/feed/subscribe/en/news/topic/peace-and-security/feed/rss.xml",
       "status": "available",
       "items": [
+        {
+          "title": "World News in Brief: Guterres condemns West Bank church attacks, first Ebola vaccine trial doses given, Yemen water crisis",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168914",
+          "publishedAt": "2026-12-01T12:00:00+00:00"
+        },
+        {
+          "title": "Search for Syria\u2019s 250,000 missing crucial for peace and stability",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168908",
+          "publishedAt": "2026-12-01T12:00:00+00:00"
+        },
+        {
+          "title": "Lebanon: UN's T\u00fcrk urges accountability for Israel \u2018crimes against humanity\u2019",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168906",
+          "publishedAt": "2026-12-01T12:00:00+00:00"
+        },
         {
           "title": "World News in Brief: T\u00fcrk condemns Myanmar airstrikes, Ebola deaths top 6,000 in DR Congo, deadly school blast in Afghanistan",
           "url": "https://news.un.org/feed/view/en/story/2026/11/1168905",
@@ -591,29 +555,14 @@
           "title": "16 Days of Activism: UNHCR warns over deep funding cuts to vital protection work",
           "url": "https://news.un.org/feed/view/en/story/2026/11/1168888",
           "publishedAt": "2026-11-27T12:00:00+00:00"
-        },
-        {
-          "title": "DR Congo: Peacekepers step up civilian protection amid fighting in Ituri",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168883",
-          "publishedAt": "2026-11-26T12:00:00+00:00"
-        },
-        {
-          "title": "T\u00fcrk warns of widening risk of atrocity crimes against Palestinians",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168879",
-          "publishedAt": "2026-11-25T12:00:00+00:00"
-        },
-        {
-          "title": "Gaza\u2019s widows raise their families alone: \u2018We do our duties twice over, but where are our rights?\u2019",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168875",
-          "publishedAt": "2026-11-25T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "gzip",
-        "bytes": 7581,
-        "signature": "1f8b0800",
-        "decodedAs": "gzip"
+        "contentEncoding": "",
+        "bytes": 35074,
+        "signature": "3c3f786d",
+        "decodedAs": "identity"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -630,6 +579,11 @@
       "feed": "https://www.justice.gov/news/rss?field_component=361&field_topic%5B0%5D=25321&field_topic%5B1%5D=44971&field_topic%5B2%5D=44956&field_topic%5B3%5D=7881&field_topic%5B4%5D=44951&field_topic%5B5%5D=45186&require_all=0&search_api_language=en&show_public_archived=0&type%5B0%5D=press_release&type%5B1%5D=speech&type%5B2%5D=youtube_video",
       "status": "available",
       "items": [
+        {
+          "title": "Chinese \u2018Businesswoman\u2019 Indicted on Charges of Acting as a Foreign Agent and Making False Statements to Federal Agencies",
+          "url": "https://www.justice.gov/opa/pr/chinese-businesswoman-indicted-charges-acting-foreign-agent-and-making-false-statements",
+          "publishedAt": "2026-12-01T12:00:00+00:00"
+        },
         {
           "title": "Chinese Tech Giant Huawei and Subsidiaries Convicted of Sanctions Violations, Fraud, Conspiracy to Steal Trade Secrets, and Money Laundering",
           "url": "https://www.justice.gov/opa/pr/chinese-tech-giant-huawei-and-subsidiaries-convicted-sanctions-violations-fraud-conspiracy",
@@ -684,17 +638,12 @@
           "title": "Tajik National Convicted of Providing Material Support to ISIS and Firearms Offenses",
           "url": "https://www.justice.gov/opa/pr/tajik-national-convicted-providing-material-support-isis-and-firearms-offenses",
           "publishedAt": "2026-11-17T12:00:00+00:00"
-        },
-        {
-          "title": "Justice Department Announces Actions to Disrupt North Korea\u2019s Massive Theft of Cryptocurrency",
-          "url": "https://www.justice.gov/opa/pr/justice-department-announces-actions-disrupt-north-koreas-massive-theft-cryptocurrency",
-          "publishedAt": "2026-11-12T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 21628,
+        "bytes": 21131,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
@@ -721,6 +670,11 @@
         {
           "title": "Director-General urges members to turn engagement into results ahead of next Ministerial",
           "url": "https://www.wto.org/english/news_e/news26_e/tnc_30nov26_570_e.htm",
+          "publishedAt": "2026-11-30T00:00:00+00:00"
+        },
+        {
+          "title": "WTO members congratulate Lao PDR on graduating from LDC status",
+          "url": "https://www.wto.org/english/news_e/news26_e/devel_30nov26_572_e.htm",
           "publishedAt": "2026-11-30T00:00:00+00:00"
         },
         {
@@ -757,17 +711,12 @@
           "title": "Trade-facilitating measures help offset rise in new G20 trade restrictions",
           "url": "https://www.wto.org/english/news_e/news26_e/tmg20_23nov26_559_e.htm",
           "publishedAt": "2026-11-23T00:00:00+00:00"
-        },
-        {
-          "title": "EU launches safeguard investigation into certain composite input materials",
-          "url": "https://www.wto.org/english/news_e/news26_e/safe_eec_23nov26_561_e.htm",
-          "publishedAt": "2026-11-23T00:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "text/xml",
         "contentEncoding": "",
-        "bytes": 76310,
+        "bytes": 79076,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
