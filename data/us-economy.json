@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T13:36:11.516420+00:00",
+  "generatedAt": "2026-12-04T09:12:39.838881+00:00",
   "rows": [
     {
       "id": "CPIAUCNS",
@@ -584,7 +584,7 @@
         "date": "2026-08-01",
         "value": 3.3965
       },
-      "retrievedAt": "2026-12-03T13:36:08.281588+00:00",
+      "retrievedAt": "2026-12-04T09:12:37.571324+00:00",
       "status": "available"
     },
     {
@@ -1161,7 +1161,7 @@
         "date": "2026-09-01",
         "value": 4.2
       },
-      "retrievedAt": "2026-12-03T13:36:08.285155+00:00",
+      "retrievedAt": "2026-12-04T09:12:37.557617+00:00",
       "status": "available"
     },
     {
@@ -1338,7 +1338,7 @@
         "date": "2026-04-01",
         "value": 2.2
       },
-      "retrievedAt": "2026-12-03T13:36:09.711864+00:00",
+      "retrievedAt": "2026-12-04T09:12:38.755355+00:00",
       "status": "available"
     },
     {
@@ -19612,7 +19612,8 @@
         },
         {
           "date": "2026-11-17",
-          "value": 3.88
+          "value": 3.88,
+          "source": "FRED historical API"
         },
         {
           "date": "2026-11-18",
@@ -19674,17 +19675,21 @@
         {
           "date": "2026-12-01",
           "value": 3.89
+        },
+        {
+          "date": "2026-12-02",
+          "value": 3.89
         }
       ],
       "latest": {
-        "date": "2026-12-01",
+        "date": "2026-12-02",
         "value": 3.89
       },
       "prior": {
-        "date": "2026-11-30",
+        "date": "2026-12-01",
         "value": 3.89
       },
-      "retrievedAt": "2026-12-03T13:36:08.582308+00:00",
+      "retrievedAt": "2026-12-04T09:12:37.751109+00:00",
       "status": "available"
     },
     {
@@ -19693,7 +19698,8 @@
       "frequency": "Daily",
       "unit": "%",
       "maxAge": 10,
-      "source": "Federal Reserve via FRED",
+      "source": "US Treasury direct",
+      "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
       "history": [
         {
           "date": "2016-11-17",
@@ -29512,1267 +29518,1583 @@
         },
         {
           "date": "2024-09-24",
-          "value": 3.74
+          "value": 3.74,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-09-25",
-          "value": 3.79
+          "value": 3.79,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-09-26",
-          "value": 3.79
+          "value": 3.79,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-09-27",
-          "value": 3.75
+          "value": 3.75,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-09-30",
-          "value": 3.81
+          "value": 3.81,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-10-01",
-          "value": 3.74
+          "value": 3.74,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-10-02",
-          "value": 3.79
+          "value": 3.79,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-10-03",
-          "value": 3.85
+          "value": 3.85,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-10-04",
-          "value": 3.98
+          "value": 3.98,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-10-07",
-          "value": 4.03
+          "value": 4.03,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-10-08",
-          "value": 4.04
+          "value": 4.04,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-10-09",
-          "value": 4.06
+          "value": 4.06,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-10-10",
-          "value": 4.09
+          "value": 4.09,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-10-11",
-          "value": 4.08
+          "value": 4.08,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-10-15",
-          "value": 4.03
+          "value": 4.03,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-10-16",
-          "value": 4.02
+          "value": 4.02,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-10-17",
-          "value": 4.09
+          "value": 4.09,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-10-18",
-          "value": 4.08
+          "value": 4.08,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-10-21",
-          "value": 4.19
+          "value": 4.19,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-10-22",
-          "value": 4.2
+          "value": 4.2,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-10-23",
-          "value": 4.24
+          "value": 4.24,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-10-24",
-          "value": 4.21
+          "value": 4.21,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-10-25",
-          "value": 4.25
+          "value": 4.25,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-10-28",
-          "value": 4.28
+          "value": 4.28,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-10-29",
-          "value": 4.28
+          "value": 4.28,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-10-30",
-          "value": 4.29
+          "value": 4.29,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-10-31",
-          "value": 4.28
+          "value": 4.28,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-11-01",
-          "value": 4.37
+          "value": 4.37,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-11-04",
-          "value": 4.31
+          "value": 4.31,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-11-05",
-          "value": 4.26
+          "value": 4.26,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-11-06",
-          "value": 4.42
+          "value": 4.42,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-11-07",
-          "value": 4.31
+          "value": 4.31,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-11-08",
-          "value": 4.3
+          "value": 4.3,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-11-12",
-          "value": 4.43
+          "value": 4.43,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-11-13",
-          "value": 4.44
+          "value": 4.44,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-11-14",
-          "value": 4.43
+          "value": 4.43,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-11-15",
-          "value": 4.43
+          "value": 4.43,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-11-18",
-          "value": 4.42
+          "value": 4.42,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-11-19",
-          "value": 4.39
+          "value": 4.39,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-11-20",
-          "value": 4.41
+          "value": 4.41,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-11-21",
-          "value": 4.43
+          "value": 4.43,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-11-22",
-          "value": 4.41
+          "value": 4.41,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-11-25",
-          "value": 4.27
+          "value": 4.27,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-11-26",
-          "value": 4.3
+          "value": 4.3,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-11-27",
-          "value": 4.25
+          "value": 4.25,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-11-29",
-          "value": 4.18
+          "value": 4.18,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-12-02",
-          "value": 4.19
+          "value": 4.19,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-12-03",
-          "value": 4.23
+          "value": 4.23,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-12-04",
-          "value": 4.19
+          "value": 4.19,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-12-05",
-          "value": 4.17
+          "value": 4.17,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-12-06",
-          "value": 4.15
+          "value": 4.15,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-12-09",
-          "value": 4.2
+          "value": 4.2,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-12-10",
-          "value": 4.22
+          "value": 4.22,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-12-11",
-          "value": 4.26
+          "value": 4.26,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-12-12",
-          "value": 4.32
+          "value": 4.32,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-12-13",
-          "value": 4.4
+          "value": 4.4,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-12-16",
-          "value": 4.39
+          "value": 4.39,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-12-17",
-          "value": 4.4
+          "value": 4.4,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-12-18",
-          "value": 4.5
+          "value": 4.5,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-12-19",
-          "value": 4.57
+          "value": 4.57,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-12-20",
-          "value": 4.52
+          "value": 4.52,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-12-23",
-          "value": 4.59
+          "value": 4.59,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-12-24",
-          "value": 4.59
+          "value": 4.59,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-12-26",
-          "value": 4.58
+          "value": 4.58,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-12-27",
-          "value": 4.62
+          "value": 4.62,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-12-30",
-          "value": 4.55
+          "value": 4.55,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-12-31",
-          "value": 4.58
+          "value": 4.58,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-01-02",
-          "value": 4.57
+          "value": 4.57,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-01-03",
-          "value": 4.6
+          "value": 4.6,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-01-06",
-          "value": 4.62
+          "value": 4.62,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-01-07",
-          "value": 4.67
+          "value": 4.67,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-01-08",
-          "value": 4.67
+          "value": 4.67,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-01-09",
-          "value": 4.68
+          "value": 4.68,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-01-10",
-          "value": 4.77
+          "value": 4.77,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-01-13",
-          "value": 4.79
+          "value": 4.79,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-01-14",
-          "value": 4.78
+          "value": 4.78,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-01-15",
-          "value": 4.66
+          "value": 4.66,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-01-16",
-          "value": 4.61
+          "value": 4.61,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-01-17",
-          "value": 4.61
+          "value": 4.61,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-01-21",
-          "value": 4.57
+          "value": 4.57,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-01-22",
-          "value": 4.6
+          "value": 4.6,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-01-23",
-          "value": 4.65
+          "value": 4.65,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-01-24",
-          "value": 4.63
+          "value": 4.63,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-01-27",
-          "value": 4.53
+          "value": 4.53,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-01-28",
-          "value": 4.55
+          "value": 4.55,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-01-29",
-          "value": 4.55
+          "value": 4.55,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-01-30",
-          "value": 4.52
+          "value": 4.52,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-01-31",
-          "value": 4.58
+          "value": 4.58,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-02-03",
-          "value": 4.54
+          "value": 4.54,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-02-04",
-          "value": 4.52
+          "value": 4.52,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-02-05",
-          "value": 4.43
+          "value": 4.43,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-02-06",
-          "value": 4.45
+          "value": 4.45,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-02-07",
-          "value": 4.49
+          "value": 4.49,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-02-10",
-          "value": 4.51
+          "value": 4.51,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-02-11",
-          "value": 4.54
+          "value": 4.54,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-02-12",
-          "value": 4.62
+          "value": 4.62,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-02-13",
-          "value": 4.52
+          "value": 4.52,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-02-14",
-          "value": 4.47
+          "value": 4.47,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-02-18",
-          "value": 4.55
+          "value": 4.55,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-02-19",
-          "value": 4.53
+          "value": 4.53,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-02-20",
-          "value": 4.5
+          "value": 4.5,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-02-21",
-          "value": 4.42
+          "value": 4.42,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-02-24",
-          "value": 4.4
+          "value": 4.4,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-02-25",
-          "value": 4.3
+          "value": 4.3,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-02-26",
-          "value": 4.25
+          "value": 4.25,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-02-27",
-          "value": 4.29
+          "value": 4.29,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-02-28",
-          "value": 4.24
+          "value": 4.24,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-03-03",
-          "value": 4.16
+          "value": 4.16,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-03-04",
-          "value": 4.22
+          "value": 4.22,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-03-05",
-          "value": 4.28
+          "value": 4.28,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-03-06",
-          "value": 4.29
+          "value": 4.29,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-03-07",
-          "value": 4.32
+          "value": 4.32,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-03-10",
-          "value": 4.22
+          "value": 4.22,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-03-11",
-          "value": 4.28
+          "value": 4.28,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-03-12",
-          "value": 4.32
+          "value": 4.32,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-03-13",
-          "value": 4.27
+          "value": 4.27,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-03-14",
-          "value": 4.31
+          "value": 4.31,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-03-17",
-          "value": 4.31
+          "value": 4.31,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-03-18",
-          "value": 4.29
+          "value": 4.29,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-03-19",
-          "value": 4.25
+          "value": 4.25,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-03-20",
-          "value": 4.24
+          "value": 4.24,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-03-21",
-          "value": 4.25
+          "value": 4.25,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-03-24",
-          "value": 4.34
+          "value": 4.34,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-03-25",
-          "value": 4.31
+          "value": 4.31,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-03-26",
-          "value": 4.35
+          "value": 4.35,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-03-27",
-          "value": 4.38
+          "value": 4.38,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-03-28",
-          "value": 4.27
+          "value": 4.27,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-03-31",
-          "value": 4.23
+          "value": 4.23,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-04-01",
-          "value": 4.17
+          "value": 4.17,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-04-02",
-          "value": 4.2
+          "value": 4.2,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-04-03",
-          "value": 4.06
+          "value": 4.06,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-04-04",
-          "value": 4.01
+          "value": 4.01,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-04-07",
-          "value": 4.15
+          "value": 4.15,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-04-08",
-          "value": 4.26
+          "value": 4.26,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-04-09",
-          "value": 4.34
+          "value": 4.34,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-04-10",
-          "value": 4.4
+          "value": 4.4,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-04-11",
-          "value": 4.48
+          "value": 4.48,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-04-14",
-          "value": 4.38
+          "value": 4.38,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-04-15",
-          "value": 4.35
+          "value": 4.35,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-04-16",
-          "value": 4.29
+          "value": 4.29,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-04-17",
-          "value": 4.34
+          "value": 4.34,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-04-21",
-          "value": 4.42
+          "value": 4.42,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-04-22",
-          "value": 4.41
+          "value": 4.41,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-04-23",
-          "value": 4.4
+          "value": 4.4,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-04-24",
-          "value": 4.32
+          "value": 4.32,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-04-25",
-          "value": 4.29
+          "value": 4.29,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-04-28",
-          "value": 4.23
+          "value": 4.23,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-04-29",
-          "value": 4.19
+          "value": 4.19,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-04-30",
-          "value": 4.17
+          "value": 4.17,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-05-01",
-          "value": 4.25
+          "value": 4.25,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-05-02",
-          "value": 4.33
+          "value": 4.33,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-05-05",
-          "value": 4.36
+          "value": 4.36,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-05-06",
-          "value": 4.3
+          "value": 4.3,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-05-07",
-          "value": 4.26
+          "value": 4.26,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-05-08",
-          "value": 4.37
+          "value": 4.37,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-05-09",
-          "value": 4.37
+          "value": 4.37,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-05-12",
-          "value": 4.45
+          "value": 4.45,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-05-13",
-          "value": 4.49
+          "value": 4.49,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-05-14",
-          "value": 4.53
+          "value": 4.53,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-05-15",
-          "value": 4.45
+          "value": 4.45,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-05-16",
-          "value": 4.43
+          "value": 4.43,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-05-19",
-          "value": 4.46
+          "value": 4.46,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-05-20",
-          "value": 4.48
+          "value": 4.48,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-05-21",
-          "value": 4.58
+          "value": 4.58,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-05-22",
-          "value": 4.54
+          "value": 4.54,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-05-23",
-          "value": 4.51
+          "value": 4.51,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-05-27",
-          "value": 4.43
+          "value": 4.43,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-05-28",
-          "value": 4.47
+          "value": 4.47,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-05-29",
-          "value": 4.43
+          "value": 4.43,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-05-30",
-          "value": 4.41
+          "value": 4.41,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-06-02",
-          "value": 4.46
+          "value": 4.46,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-06-03",
-          "value": 4.46
+          "value": 4.46,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-06-04",
-          "value": 4.37
+          "value": 4.37,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-06-05",
-          "value": 4.4
+          "value": 4.4,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-06-06",
-          "value": 4.51
+          "value": 4.51,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-06-09",
-          "value": 4.49
+          "value": 4.49,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-06-10",
-          "value": 4.47
+          "value": 4.47,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-06-11",
-          "value": 4.41
+          "value": 4.41,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-06-12",
-          "value": 4.36
+          "value": 4.36,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-06-13",
-          "value": 4.41
+          "value": 4.41,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-06-16",
-          "value": 4.46
+          "value": 4.46,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-06-17",
-          "value": 4.39
+          "value": 4.39,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-06-18",
-          "value": 4.38
+          "value": 4.38,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-06-20",
-          "value": 4.38
+          "value": 4.38,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-06-23",
-          "value": 4.34
+          "value": 4.34,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-06-24",
-          "value": 4.3
+          "value": 4.3,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-06-25",
-          "value": 4.29
+          "value": 4.29,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-06-26",
-          "value": 4.26
+          "value": 4.26,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-06-27",
-          "value": 4.29
+          "value": 4.29,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-06-30",
-          "value": 4.24
+          "value": 4.24,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-07-01",
-          "value": 4.26
+          "value": 4.26,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-07-02",
-          "value": 4.3
+          "value": 4.3,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-07-03",
-          "value": 4.35
+          "value": 4.35,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-07-07",
-          "value": 4.4
+          "value": 4.4,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-07-08",
-          "value": 4.42
+          "value": 4.42,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-07-09",
-          "value": 4.34
+          "value": 4.34,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-07-10",
-          "value": 4.35
+          "value": 4.35,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-07-11",
-          "value": 4.43
+          "value": 4.43,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-07-14",
-          "value": 4.43
+          "value": 4.43,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-07-15",
-          "value": 4.5
+          "value": 4.5,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-07-16",
-          "value": 4.46
+          "value": 4.46,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-07-17",
-          "value": 4.47
+          "value": 4.47,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-07-18",
-          "value": 4.44
+          "value": 4.44,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-07-21",
-          "value": 4.38
+          "value": 4.38,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-07-22",
-          "value": 4.35
+          "value": 4.35,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-07-23",
-          "value": 4.4
+          "value": 4.4,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-07-24",
-          "value": 4.43
+          "value": 4.43,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-07-25",
-          "value": 4.4
+          "value": 4.4,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-07-28",
-          "value": 4.42
+          "value": 4.42,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-07-29",
-          "value": 4.34
+          "value": 4.34,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-07-30",
-          "value": 4.38
+          "value": 4.38,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-07-31",
-          "value": 4.37
+          "value": 4.37,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-08-01",
-          "value": 4.23
+          "value": 4.23,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-08-04",
-          "value": 4.22
+          "value": 4.22,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-08-05",
-          "value": 4.22
+          "value": 4.22,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-08-06",
-          "value": 4.22
+          "value": 4.22,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-08-07",
-          "value": 4.23
+          "value": 4.23,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-08-08",
-          "value": 4.27
+          "value": 4.27,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-08-11",
-          "value": 4.27
+          "value": 4.27,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-08-12",
-          "value": 4.29
+          "value": 4.29,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-08-13",
-          "value": 4.24
+          "value": 4.24,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-08-14",
-          "value": 4.29
+          "value": 4.29,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-08-15",
-          "value": 4.33
+          "value": 4.33,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-08-18",
-          "value": 4.34
+          "value": 4.34,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-08-19",
-          "value": 4.3
+          "value": 4.3,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-08-20",
-          "value": 4.29
+          "value": 4.29,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-08-21",
-          "value": 4.33
+          "value": 4.33,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-08-22",
-          "value": 4.26
+          "value": 4.26,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-08-25",
-          "value": 4.28
+          "value": 4.28,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-08-26",
-          "value": 4.26
+          "value": 4.26,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-08-27",
-          "value": 4.24
+          "value": 4.24,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-08-28",
-          "value": 4.22
+          "value": 4.22,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-08-29",
-          "value": 4.23
+          "value": 4.23,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-09-02",
-          "value": 4.28
+          "value": 4.28,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-09-03",
-          "value": 4.22
+          "value": 4.22,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-09-04",
-          "value": 4.17
+          "value": 4.17,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-09-05",
-          "value": 4.1
+          "value": 4.1,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-09-08",
-          "value": 4.05
+          "value": 4.05,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-09-09",
-          "value": 4.08
+          "value": 4.08,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-09-10",
-          "value": 4.04
+          "value": 4.04,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-09-11",
-          "value": 4.01
+          "value": 4.01,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-09-12",
-          "value": 4.06
+          "value": 4.06,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-09-15",
-          "value": 4.05
+          "value": 4.05,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-09-16",
-          "value": 4.04
+          "value": 4.04,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-09-17",
-          "value": 4.06
+          "value": 4.06,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-09-18",
-          "value": 4.11
+          "value": 4.11,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-09-19",
-          "value": 4.14
+          "value": 4.14,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-09-22",
-          "value": 4.15
+          "value": 4.15,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-09-23",
-          "value": 4.12
+          "value": 4.12,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-09-24",
-          "value": 4.16
+          "value": 4.16,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-09-25",
-          "value": 4.18
+          "value": 4.18,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-09-26",
-          "value": 4.2
+          "value": 4.2,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-09-29",
-          "value": 4.15
+          "value": 4.15,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-09-30",
-          "value": 4.16
+          "value": 4.16,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-10-01",
-          "value": 4.12
+          "value": 4.12,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-10-02",
-          "value": 4.1
+          "value": 4.1,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-10-03",
-          "value": 4.13
+          "value": 4.13,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-10-06",
-          "value": 4.18
+          "value": 4.18,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-10-07",
-          "value": 4.14
+          "value": 4.14,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-10-08",
-          "value": 4.13
+          "value": 4.13,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-10-09",
-          "value": 4.14
+          "value": 4.14,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-10-10",
-          "value": 4.05
+          "value": 4.05,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-10-14",
-          "value": 4.03
+          "value": 4.03,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-10-15",
-          "value": 4.05
+          "value": 4.05,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-10-16",
-          "value": 3.99
+          "value": 3.99,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-10-17",
-          "value": 4.02
+          "value": 4.02,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-10-20",
-          "value": 4.0
+          "value": 4.0,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-10-21",
-          "value": 3.98
+          "value": 3.98,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-10-22",
-          "value": 3.97
+          "value": 3.97,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-10-23",
-          "value": 4.01
+          "value": 4.01,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-10-24",
-          "value": 4.02
+          "value": 4.02,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-10-27",
-          "value": 4.01
+          "value": 4.01,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-10-28",
-          "value": 3.99
+          "value": 3.99,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-10-29",
-          "value": 4.08
+          "value": 4.08,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-10-30",
-          "value": 4.11
+          "value": 4.11,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-10-31",
-          "value": 4.11
+          "value": 4.11,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-11-03",
-          "value": 4.13
+          "value": 4.13,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-11-04",
-          "value": 4.1
+          "value": 4.1,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-11-05",
-          "value": 4.17
+          "value": 4.17,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-11-06",
-          "value": 4.11
+          "value": 4.11,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-11-07",
-          "value": 4.11
+          "value": 4.11,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-11-10",
-          "value": 4.13
+          "value": 4.13,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-11-12",
-          "value": 4.08
+          "value": 4.08,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-11-13",
-          "value": 4.11
+          "value": 4.11,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-11-14",
-          "value": 4.14
+          "value": 4.14,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-11-17",
-          "value": 4.13
+          "value": 4.13,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-11-18",
-          "value": 4.12
+          "value": 4.12,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-11-19",
-          "value": 4.13
+          "value": 4.13,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-11-20",
-          "value": 4.1
+          "value": 4.1,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-11-21",
-          "value": 4.06
+          "value": 4.06,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-11-24",
-          "value": 4.04
+          "value": 4.04,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-11-25",
-          "value": 4.01
+          "value": 4.01,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-11-26",
-          "value": 4.0
+          "value": 4.0,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-11-28",
-          "value": 4.02
+          "value": 4.02,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-12-01",
-          "value": 4.09
+          "value": 4.09,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-12-02",
-          "value": 4.09
+          "value": 4.09,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-12-03",
-          "value": 4.06
+          "value": 4.06,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-12-04",
-          "value": 4.11
+          "value": 4.11,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-12-05",
-          "value": 4.14
+          "value": 4.14,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-12-08",
-          "value": 4.17
+          "value": 4.17,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-12-09",
-          "value": 4.18
+          "value": 4.18,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-12-10",
-          "value": 4.13
+          "value": 4.13,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-12-11",
-          "value": 4.14
+          "value": 4.14,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-12-12",
-          "value": 4.19
+          "value": 4.19,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-12-15",
-          "value": 4.18
+          "value": 4.18,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-12-16",
-          "value": 4.15
+          "value": 4.15,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-12-17",
-          "value": 4.16
+          "value": 4.16,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-12-18",
-          "value": 4.12
+          "value": 4.12,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-12-19",
-          "value": 4.16
+          "value": 4.16,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-12-22",
-          "value": 4.17
+          "value": 4.17,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-12-23",
-          "value": 4.18
+          "value": 4.18,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-12-24",
-          "value": 4.15
+          "value": 4.15,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-12-26",
-          "value": 4.14
+          "value": 4.14,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-12-29",
-          "value": 4.12
+          "value": 4.12,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-12-30",
-          "value": 4.14
+          "value": 4.14,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-12-31",
-          "value": 4.18
+          "value": 4.18,
+          "source": "FRED historical API"
         },
         {
           "date": "2026-01-02",
@@ -31689,17 +32011,25 @@
         {
           "date": "2026-12-01",
           "value": 5.06
+        },
+        {
+          "date": "2026-12-02",
+          "value": 5.07
+        },
+        {
+          "date": "2026-12-03",
+          "value": 5.08
         }
       ],
       "latest": {
-        "date": "2026-12-01",
-        "value": 5.06
+        "date": "2026-12-03",
+        "value": 5.08
       },
       "prior": {
-        "date": "2026-11-30",
-        "value": 4.93
+        "date": "2026-12-02",
+        "value": 5.07
       },
-      "retrievedAt": "2026-12-03T13:36:08.722030+00:00",
+      "retrievedAt": "2026-12-04T09:12:37.715550+00:00",
       "status": "available"
     },
     {
@@ -41756,7 +42086,7 @@
         "date": "2026-11-30",
         "value": 82.77
       },
-      "retrievedAt": "2026-12-03T13:36:08.899944+00:00",
+      "retrievedAt": "2026-12-04T09:12:38.031772+00:00",
       "status": "available"
     },
     {
@@ -51857,7 +52187,7 @@
         "date": "2026-11-30",
         "value": 3.1
       },
-      "retrievedAt": "2026-12-03T13:36:08.930431+00:00",
+      "retrievedAt": "2026-12-04T09:12:38.021180+00:00",
       "status": "available"
     },
     {
@@ -53979,7 +54309,7 @@
         "date": "2026-11-20",
         "value": 418906.0
       },
-      "retrievedAt": "2026-12-03T13:36:09.078606+00:00",
+      "retrievedAt": "2026-12-04T09:12:38.096383+00:00",
       "status": "available"
     },
     {
@@ -56101,7 +56431,7 @@
         "date": "2026-11-20",
         "value": 14065.0
       },
-      "retrievedAt": "2026-12-03T13:36:09.065481+00:00",
+      "retrievedAt": "2026-12-04T09:12:38.127709+00:00",
       "status": "available"
     },
     {
@@ -56111,6 +56441,7 @@
       "unit": "%",
       "maxAge": 10,
       "source": "US Treasury direct",
+      "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
       "history": [
         {
           "date": "2016-11-17",
@@ -65929,1267 +66260,1583 @@
         },
         {
           "date": "2024-09-24",
-          "value": 3.49
+          "value": 3.49,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-09-25",
-          "value": 3.53
+          "value": 3.53,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-09-26",
-          "value": 3.6
+          "value": 3.6,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-09-27",
-          "value": 3.55
+          "value": 3.55,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-09-30",
-          "value": 3.66
+          "value": 3.66,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-10-01",
-          "value": 3.61
+          "value": 3.61,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-10-02",
-          "value": 3.63
+          "value": 3.63,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-10-03",
-          "value": 3.7
+          "value": 3.7,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-10-04",
-          "value": 3.93
+          "value": 3.93,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-10-07",
-          "value": 3.99
+          "value": 3.99,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-10-08",
-          "value": 3.98
+          "value": 3.98,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-10-09",
-          "value": 3.99
+          "value": 3.99,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-10-10",
-          "value": 3.98
+          "value": 3.98,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-10-11",
-          "value": 3.95
+          "value": 3.95,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-10-15",
-          "value": 3.95
+          "value": 3.95,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-10-16",
-          "value": 3.93
+          "value": 3.93,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-10-17",
-          "value": 3.96
+          "value": 3.96,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-10-18",
-          "value": 3.95
+          "value": 3.95,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-10-21",
-          "value": 4.02
+          "value": 4.02,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-10-22",
-          "value": 4.03
+          "value": 4.03,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-10-23",
-          "value": 4.07
+          "value": 4.07,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-10-24",
-          "value": 4.07
+          "value": 4.07,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-10-25",
-          "value": 4.11
+          "value": 4.11,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-10-28",
-          "value": 4.12
+          "value": 4.12,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-10-29",
-          "value": 4.11
+          "value": 4.11,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-10-30",
-          "value": 4.15
+          "value": 4.15,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-10-31",
-          "value": 4.16
+          "value": 4.16,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-11-01",
-          "value": 4.21
+          "value": 4.21,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-11-04",
-          "value": 4.17
+          "value": 4.17,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-11-05",
-          "value": 4.19
+          "value": 4.19,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-11-06",
-          "value": 4.27
+          "value": 4.27,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-11-07",
-          "value": 4.21
+          "value": 4.21,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-11-08",
-          "value": 4.26
+          "value": 4.26,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-11-12",
-          "value": 4.34
+          "value": 4.34,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-11-13",
-          "value": 4.27
+          "value": 4.27,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-11-14",
-          "value": 4.34
+          "value": 4.34,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-11-15",
-          "value": 4.31
+          "value": 4.31,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-11-18",
-          "value": 4.29
+          "value": 4.29,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-11-19",
-          "value": 4.27
+          "value": 4.27,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-11-20",
-          "value": 4.31
+          "value": 4.31,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-11-21",
-          "value": 4.34
+          "value": 4.34,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-11-22",
-          "value": 4.37
+          "value": 4.37,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-11-25",
-          "value": 4.21
+          "value": 4.21,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-11-26",
-          "value": 4.21
+          "value": 4.21,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-11-27",
-          "value": 4.19
+          "value": 4.19,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-11-29",
-          "value": 4.13
+          "value": 4.13,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-12-02",
-          "value": 4.17
+          "value": 4.17,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-12-03",
-          "value": 4.17
+          "value": 4.17,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-12-04",
-          "value": 4.13
+          "value": 4.13,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-12-05",
-          "value": 4.15
+          "value": 4.15,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-12-06",
-          "value": 4.1
+          "value": 4.1,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-12-09",
-          "value": 4.13
+          "value": 4.13,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-12-10",
-          "value": 4.15
+          "value": 4.15,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-12-11",
-          "value": 4.15
+          "value": 4.15,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-12-12",
-          "value": 4.18
+          "value": 4.18,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-12-13",
-          "value": 4.25
+          "value": 4.25,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-12-16",
-          "value": 4.25
+          "value": 4.25,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-12-17",
-          "value": 4.25
+          "value": 4.25,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-12-18",
-          "value": 4.35
+          "value": 4.35,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-12-19",
-          "value": 4.32
+          "value": 4.32,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-12-20",
-          "value": 4.3
+          "value": 4.3,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-12-23",
-          "value": 4.3
+          "value": 4.3,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-12-24",
-          "value": 4.29
+          "value": 4.29,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-12-26",
-          "value": 4.3
+          "value": 4.3,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-12-27",
-          "value": 4.31
+          "value": 4.31,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-12-30",
-          "value": 4.24
+          "value": 4.24,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-12-31",
-          "value": 4.25
+          "value": 4.25,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-01-02",
-          "value": 4.25
+          "value": 4.25,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-01-03",
-          "value": 4.28
+          "value": 4.28,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-01-06",
-          "value": 4.28
+          "value": 4.28,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-01-07",
-          "value": 4.3
+          "value": 4.3,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-01-08",
-          "value": 4.28
+          "value": 4.28,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-01-09",
-          "value": 4.27
+          "value": 4.27,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-01-10",
-          "value": 4.4
+          "value": 4.4,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-01-13",
-          "value": 4.4
+          "value": 4.4,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-01-14",
-          "value": 4.37
+          "value": 4.37,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-01-15",
-          "value": 4.27
+          "value": 4.27,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-01-16",
-          "value": 4.23
+          "value": 4.23,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-01-17",
-          "value": 4.27
+          "value": 4.27,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-01-21",
-          "value": 4.29
+          "value": 4.29,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-01-22",
-          "value": 4.29
+          "value": 4.29,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-01-23",
-          "value": 4.29
+          "value": 4.29,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-01-24",
-          "value": 4.27
+          "value": 4.27,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-01-27",
-          "value": 4.17
+          "value": 4.17,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-01-28",
-          "value": 4.19
+          "value": 4.19,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-01-29",
-          "value": 4.21
+          "value": 4.21,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-01-30",
-          "value": 4.18
+          "value": 4.18,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-01-31",
-          "value": 4.22
+          "value": 4.22,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-02-03",
-          "value": 4.26
+          "value": 4.26,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-02-04",
-          "value": 4.21
+          "value": 4.21,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-02-05",
-          "value": 4.17
+          "value": 4.17,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-02-06",
-          "value": 4.21
+          "value": 4.21,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-02-07",
-          "value": 4.29
+          "value": 4.29,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-02-10",
-          "value": 4.28
+          "value": 4.28,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-02-11",
-          "value": 4.29
+          "value": 4.29,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-02-12",
-          "value": 4.36
+          "value": 4.36,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-02-13",
-          "value": 4.31
+          "value": 4.31,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-02-14",
-          "value": 4.26
+          "value": 4.26,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-02-18",
-          "value": 4.29
+          "value": 4.29,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-02-19",
-          "value": 4.28
+          "value": 4.28,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-02-20",
-          "value": 4.28
+          "value": 4.28,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-02-21",
-          "value": 4.19
+          "value": 4.19,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-02-24",
-          "value": 4.13
+          "value": 4.13,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-02-25",
-          "value": 4.07
+          "value": 4.07,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-02-26",
-          "value": 4.05
+          "value": 4.05,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-02-27",
-          "value": 4.07
+          "value": 4.07,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-02-28",
-          "value": 3.99
+          "value": 3.99,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-03-03",
-          "value": 3.96
+          "value": 3.96,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-03-04",
-          "value": 3.96
+          "value": 3.96,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-03-05",
-          "value": 3.99
+          "value": 3.99,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-03-06",
-          "value": 3.96
+          "value": 3.96,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-03-07",
-          "value": 3.99
+          "value": 3.99,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-03-10",
-          "value": 3.89
+          "value": 3.89,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-03-11",
-          "value": 3.94
+          "value": 3.94,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-03-12",
-          "value": 4.01
+          "value": 4.01,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-03-13",
-          "value": 3.94
+          "value": 3.94,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-03-14",
-          "value": 4.02
+          "value": 4.02,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-03-17",
-          "value": 4.06
+          "value": 4.06,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-03-18",
-          "value": 4.04
+          "value": 4.04,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-03-19",
-          "value": 3.99
+          "value": 3.99,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-03-20",
-          "value": 3.95
+          "value": 3.95,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-03-21",
-          "value": 3.94
+          "value": 3.94,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-03-24",
-          "value": 4.04
+          "value": 4.04,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-03-25",
-          "value": 3.96
+          "value": 3.96,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-03-26",
-          "value": 3.98
+          "value": 3.98,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-03-27",
-          "value": 3.97
+          "value": 3.97,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-03-28",
-          "value": 3.89
+          "value": 3.89,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-03-31",
-          "value": 3.89
+          "value": 3.89,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-04-01",
-          "value": 3.87
+          "value": 3.87,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-04-02",
-          "value": 3.91
+          "value": 3.91,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-04-03",
-          "value": 3.71
+          "value": 3.71,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-04-04",
-          "value": 3.68
+          "value": 3.68,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-04-07",
-          "value": 3.73
+          "value": 3.73,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-04-08",
-          "value": 3.71
+          "value": 3.71,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-04-09",
-          "value": 3.91
+          "value": 3.91,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-04-10",
-          "value": 3.84
+          "value": 3.84,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-04-11",
-          "value": 3.96
+          "value": 3.96,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-04-14",
-          "value": 3.84
+          "value": 3.84,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-04-15",
-          "value": 3.84
+          "value": 3.84,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-04-16",
-          "value": 3.77
+          "value": 3.77,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-04-17",
-          "value": 3.81
+          "value": 3.81,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-04-21",
-          "value": 3.75
+          "value": 3.75,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-04-22",
-          "value": 3.76
+          "value": 3.76,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-04-23",
-          "value": 3.81
+          "value": 3.81,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-04-24",
-          "value": 3.77
+          "value": 3.77,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-04-25",
-          "value": 3.74
+          "value": 3.74,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-04-28",
-          "value": 3.67
+          "value": 3.67,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-04-29",
-          "value": 3.65
+          "value": 3.65,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-04-30",
-          "value": 3.6
+          "value": 3.6,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-05-01",
-          "value": 3.7
+          "value": 3.7,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-05-02",
-          "value": 3.83
+          "value": 3.83,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-05-05",
-          "value": 3.83
+          "value": 3.83,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-05-06",
-          "value": 3.78
+          "value": 3.78,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-05-07",
-          "value": 3.78
+          "value": 3.78,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-05-08",
-          "value": 3.9
+          "value": 3.9,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-05-09",
-          "value": 3.88
+          "value": 3.88,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-05-12",
-          "value": 3.98
+          "value": 3.98,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-05-13",
-          "value": 4.02
+          "value": 4.02,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-05-14",
-          "value": 4.05
+          "value": 4.05,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-05-15",
-          "value": 3.96
+          "value": 3.96,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-05-16",
-          "value": 3.98
+          "value": 3.98,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-05-19",
-          "value": 3.97
+          "value": 3.97,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-05-20",
-          "value": 3.97
+          "value": 3.97,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-05-21",
-          "value": 4.0
+          "value": 4.0,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-05-22",
-          "value": 4.0
+          "value": 4.0,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-05-23",
-          "value": 4.0
+          "value": 4.0,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-05-27",
-          "value": 3.92
+          "value": 3.92,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-05-28",
-          "value": 3.96
+          "value": 3.96,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-05-29",
-          "value": 3.92
+          "value": 3.92,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-05-30",
-          "value": 3.89
+          "value": 3.89,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-06-02",
-          "value": 3.94
+          "value": 3.94,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-06-03",
-          "value": 3.96
+          "value": 3.96,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-06-04",
-          "value": 3.87
+          "value": 3.87,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-06-05",
-          "value": 3.92
+          "value": 3.92,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-06-06",
-          "value": 4.04
+          "value": 4.04,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-06-09",
-          "value": 4.01
+          "value": 4.01,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-06-10",
-          "value": 4.01
+          "value": 4.01,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-06-11",
-          "value": 3.94
+          "value": 3.94,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-06-12",
-          "value": 3.9
+          "value": 3.9,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-06-13",
-          "value": 3.96
+          "value": 3.96,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-06-16",
-          "value": 3.97
+          "value": 3.97,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-06-17",
-          "value": 3.94
+          "value": 3.94,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-06-18",
-          "value": 3.94
+          "value": 3.94,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-06-20",
-          "value": 3.9
+          "value": 3.9,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-06-23",
-          "value": 3.84
+          "value": 3.84,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-06-24",
-          "value": 3.75
+          "value": 3.75,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-06-25",
-          "value": 3.74
+          "value": 3.74,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-06-26",
-          "value": 3.7
+          "value": 3.7,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-06-27",
-          "value": 3.73
+          "value": 3.73,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-06-30",
-          "value": 3.72
+          "value": 3.72,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-07-01",
-          "value": 3.78
+          "value": 3.78,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-07-02",
-          "value": 3.78
+          "value": 3.78,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-07-03",
-          "value": 3.88
+          "value": 3.88,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-07-07",
-          "value": 3.9
+          "value": 3.9,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-07-08",
-          "value": 3.9
+          "value": 3.9,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-07-09",
-          "value": 3.86
+          "value": 3.86,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-07-10",
-          "value": 3.86
+          "value": 3.86,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-07-11",
-          "value": 3.9
+          "value": 3.9,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-07-14",
-          "value": 3.9
+          "value": 3.9,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-07-15",
-          "value": 3.95
+          "value": 3.95,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-07-16",
-          "value": 3.88
+          "value": 3.88,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-07-17",
-          "value": 3.91
+          "value": 3.91,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-07-18",
-          "value": 3.88
+          "value": 3.88,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-07-21",
-          "value": 3.85
+          "value": 3.85,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-07-22",
-          "value": 3.83
+          "value": 3.83,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-07-23",
-          "value": 3.88
+          "value": 3.88,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-07-24",
-          "value": 3.91
+          "value": 3.91,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-07-25",
-          "value": 3.91
+          "value": 3.91,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-07-28",
-          "value": 3.91
+          "value": 3.91,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-07-29",
-          "value": 3.86
+          "value": 3.86,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-07-30",
-          "value": 3.94
+          "value": 3.94,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-07-31",
-          "value": 3.94
+          "value": 3.94,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-08-01",
-          "value": 3.69
+          "value": 3.69,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-08-04",
-          "value": 3.69
+          "value": 3.69,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-08-05",
-          "value": 3.72
+          "value": 3.72,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-08-06",
-          "value": 3.69
+          "value": 3.69,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-08-07",
-          "value": 3.72
+          "value": 3.72,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-08-08",
-          "value": 3.76
+          "value": 3.76,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-08-11",
-          "value": 3.76
+          "value": 3.76,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-08-12",
-          "value": 3.72
+          "value": 3.72,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-08-13",
-          "value": 3.67
+          "value": 3.67,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-08-14",
-          "value": 3.74
+          "value": 3.74,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-08-15",
-          "value": 3.75
+          "value": 3.75,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-08-18",
-          "value": 3.77
+          "value": 3.77,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-08-19",
-          "value": 3.75
+          "value": 3.75,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-08-20",
-          "value": 3.74
+          "value": 3.74,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-08-21",
-          "value": 3.79
+          "value": 3.79,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-08-22",
-          "value": 3.68
+          "value": 3.68,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-08-25",
-          "value": 3.73
+          "value": 3.73,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-08-26",
-          "value": 3.61
+          "value": 3.61,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-08-27",
-          "value": 3.59
+          "value": 3.59,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-08-28",
-          "value": 3.62
+          "value": 3.62,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-08-29",
-          "value": 3.59
+          "value": 3.59,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-09-02",
-          "value": 3.66
+          "value": 3.66,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-09-03",
-          "value": 3.61
+          "value": 3.61,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-09-04",
-          "value": 3.59
+          "value": 3.59,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-09-05",
-          "value": 3.51
+          "value": 3.51,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-09-08",
-          "value": 3.49
+          "value": 3.49,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-09-09",
-          "value": 3.54
+          "value": 3.54,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-09-10",
-          "value": 3.54
+          "value": 3.54,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-09-11",
-          "value": 3.52
+          "value": 3.52,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-09-12",
-          "value": 3.56
+          "value": 3.56,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-09-15",
-          "value": 3.54
+          "value": 3.54,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-09-16",
-          "value": 3.51
+          "value": 3.51,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-09-17",
-          "value": 3.52
+          "value": 3.52,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-09-18",
-          "value": 3.57
+          "value": 3.57,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-09-19",
-          "value": 3.57
+          "value": 3.57,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-09-22",
-          "value": 3.61
+          "value": 3.61,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-09-23",
-          "value": 3.53
+          "value": 3.53,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-09-24",
-          "value": 3.57
+          "value": 3.57,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-09-25",
-          "value": 3.64
+          "value": 3.64,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-09-26",
-          "value": 3.63
+          "value": 3.63,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-09-29",
-          "value": 3.63
+          "value": 3.63,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-09-30",
-          "value": 3.6
+          "value": 3.6,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-10-01",
-          "value": 3.55
+          "value": 3.55,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-10-02",
-          "value": 3.55
+          "value": 3.55,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-10-03",
-          "value": 3.58
+          "value": 3.58,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-10-06",
-          "value": 3.6
+          "value": 3.6,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-10-07",
-          "value": 3.57
+          "value": 3.57,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-10-08",
-          "value": 3.58
+          "value": 3.58,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-10-09",
-          "value": 3.6
+          "value": 3.6,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-10-10",
-          "value": 3.52
+          "value": 3.52,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-10-14",
-          "value": 3.48
+          "value": 3.48,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-10-15",
-          "value": 3.5
+          "value": 3.5,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-10-16",
-          "value": 3.41
+          "value": 3.41,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-10-17",
-          "value": 3.46
+          "value": 3.46,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-10-20",
-          "value": 3.46
+          "value": 3.46,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-10-21",
-          "value": 3.45
+          "value": 3.45,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-10-22",
-          "value": 3.45
+          "value": 3.45,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-10-23",
-          "value": 3.48
+          "value": 3.48,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-10-24",
-          "value": 3.48
+          "value": 3.48,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-10-27",
-          "value": 3.48
+          "value": 3.48,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-10-28",
-          "value": 3.47
+          "value": 3.47,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-10-29",
-          "value": 3.59
+          "value": 3.59,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-10-30",
-          "value": 3.61
+          "value": 3.61,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-10-31",
-          "value": 3.6
+          "value": 3.6,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-11-03",
-          "value": 3.6
+          "value": 3.6,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-11-04",
-          "value": 3.58
+          "value": 3.58,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-11-05",
-          "value": 3.63
+          "value": 3.63,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-11-06",
-          "value": 3.57
+          "value": 3.57,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-11-07",
-          "value": 3.55
+          "value": 3.55,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-11-10",
-          "value": 3.58
+          "value": 3.58,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-11-12",
-          "value": 3.56
+          "value": 3.56,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-11-13",
-          "value": 3.58
+          "value": 3.58,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-11-14",
-          "value": 3.62
+          "value": 3.62,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-11-17",
-          "value": 3.6
+          "value": 3.6,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-11-18",
-          "value": 3.58
+          "value": 3.58,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-11-19",
-          "value": 3.58
+          "value": 3.58,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-11-20",
-          "value": 3.55
+          "value": 3.55,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-11-21",
-          "value": 3.51
+          "value": 3.51,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-11-24",
-          "value": 3.46
+          "value": 3.46,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-11-25",
-          "value": 3.43
+          "value": 3.43,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-11-26",
-          "value": 3.45
+          "value": 3.45,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-11-28",
-          "value": 3.47
+          "value": 3.47,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-12-01",
-          "value": 3.54
+          "value": 3.54,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-12-02",
-          "value": 3.51
+          "value": 3.51,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-12-03",
-          "value": 3.49
+          "value": 3.49,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-12-04",
-          "value": 3.52
+          "value": 3.52,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-12-05",
-          "value": 3.56
+          "value": 3.56,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-12-08",
-          "value": 3.57
+          "value": 3.57,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-12-09",
-          "value": 3.61
+          "value": 3.61,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-12-10",
-          "value": 3.54
+          "value": 3.54,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-12-11",
-          "value": 3.52
+          "value": 3.52,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-12-12",
-          "value": 3.52
+          "value": 3.52,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-12-15",
-          "value": 3.51
+          "value": 3.51,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-12-16",
-          "value": 3.48
+          "value": 3.48,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-12-17",
-          "value": 3.49
+          "value": 3.49,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-12-18",
-          "value": 3.46
+          "value": 3.46,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-12-19",
-          "value": 3.48
+          "value": 3.48,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-12-22",
-          "value": 3.44
+          "value": 3.44,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-12-23",
-          "value": 3.48
+          "value": 3.48,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-12-24",
-          "value": 3.47
+          "value": 3.47,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-12-26",
-          "value": 3.46
+          "value": 3.46,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-12-29",
-          "value": 3.45
+          "value": 3.45,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-12-30",
-          "value": 3.45
+          "value": 3.45,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-12-31",
-          "value": 3.47
+          "value": 3.47,
+          "source": "FRED historical API"
         },
         {
           "date": "2026-01-02",
@@ -68106,17 +68753,25 @@
         {
           "date": "2026-12-01",
           "value": 4.84
+        },
+        {
+          "date": "2026-12-02",
+          "value": 4.86
+        },
+        {
+          "date": "2026-12-03",
+          "value": 4.86
         }
       ],
       "latest": {
-        "date": "2026-12-01",
-        "value": 4.84
+        "date": "2026-12-03",
+        "value": 4.86
       },
       "prior": {
-        "date": "2026-11-30",
-        "value": 4.74
+        "date": "2026-12-02",
+        "value": 4.86
       },
-      "retrievedAt": "2026-12-03T13:36:09.332961+00:00",
+      "retrievedAt": "2026-12-04T09:12:38.241943+00:00",
       "status": "available"
     },
     {
@@ -68126,6 +68781,7 @@
       "unit": "%",
       "maxAge": 10,
       "source": "US Treasury direct",
+      "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
       "history": [
         {
           "date": "2016-11-17",
@@ -77944,1267 +78600,1583 @@
         },
         {
           "date": "2024-09-24",
-          "value": 4.69
+          "value": 4.69,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-09-25",
-          "value": 4.69
+          "value": 4.69,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-09-26",
-          "value": 4.68
+          "value": 4.68,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-09-27",
-          "value": 4.68
+          "value": 4.68,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-09-30",
-          "value": 4.73
+          "value": 4.73,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-10-01",
-          "value": 4.71
+          "value": 4.71,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-10-02",
-          "value": 4.69
+          "value": 4.69,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-10-03",
-          "value": 4.68
+          "value": 4.68,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-10-04",
-          "value": 4.73
+          "value": 4.73,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-10-07",
-          "value": 4.77
+          "value": 4.77,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-10-08",
-          "value": 4.75
+          "value": 4.75,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-10-09",
-          "value": 4.75
+          "value": 4.75,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-10-10",
-          "value": 4.75
+          "value": 4.75,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-10-11",
-          "value": 4.73
+          "value": 4.73,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-10-15",
-          "value": 4.73
+          "value": 4.73,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-10-16",
-          "value": 4.72
+          "value": 4.72,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-10-17",
-          "value": 4.74
+          "value": 4.74,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-10-18",
-          "value": 4.73
+          "value": 4.73,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-10-21",
-          "value": 4.73
+          "value": 4.73,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-10-22",
-          "value": 4.72
+          "value": 4.72,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-10-23",
-          "value": 4.73
+          "value": 4.73,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-10-24",
-          "value": 4.7
+          "value": 4.7,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-10-25",
-          "value": 4.73
+          "value": 4.73,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-10-28",
-          "value": 4.7
+          "value": 4.7,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-10-29",
-          "value": 4.7
+          "value": 4.7,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-10-30",
-          "value": 4.67
+          "value": 4.67,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-10-31",
-          "value": 4.64
+          "value": 4.64,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-11-01",
-          "value": 4.61
+          "value": 4.61,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-11-04",
-          "value": 4.65
+          "value": 4.65,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-11-05",
-          "value": 4.64
+          "value": 4.64,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-11-06",
-          "value": 4.64
+          "value": 4.64,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-11-07",
-          "value": 4.63
+          "value": 4.63,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-11-08",
-          "value": 4.63
+          "value": 4.63,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-11-12",
-          "value": 4.63
+          "value": 4.63,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-11-13",
-          "value": 4.6
+          "value": 4.6,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-11-14",
-          "value": 4.61
+          "value": 4.61,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-11-15",
-          "value": 4.6
+          "value": 4.6,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-11-18",
-          "value": 4.63
+          "value": 4.63,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-11-19",
-          "value": 4.62
+          "value": 4.62,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-11-20",
-          "value": 4.62
+          "value": 4.62,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-11-21",
-          "value": 4.63
+          "value": 4.63,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-11-22",
-          "value": 4.63
+          "value": 4.63,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-11-25",
-          "value": 4.62
+          "value": 4.62,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-11-26",
-          "value": 4.61
+          "value": 4.61,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-11-27",
-          "value": 4.6
+          "value": 4.6,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-11-29",
-          "value": 4.58
+          "value": 4.58,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-12-02",
-          "value": 4.51
+          "value": 4.51,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-12-03",
-          "value": 4.49
+          "value": 4.49,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-12-04",
-          "value": 4.47
+          "value": 4.47,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-12-05",
-          "value": 4.46
+          "value": 4.46,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-12-06",
-          "value": 4.42
+          "value": 4.42,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-12-09",
-          "value": 4.42
+          "value": 4.42,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-12-10",
-          "value": 4.41
+          "value": 4.41,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-12-11",
-          "value": 4.38
+          "value": 4.38,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-12-12",
-          "value": 4.35
+          "value": 4.35,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-12-13",
-          "value": 4.34
+          "value": 4.34,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-12-16",
-          "value": 4.37
+          "value": 4.37,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-12-17",
-          "value": 4.38
+          "value": 4.38,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-12-18",
-          "value": 4.36
+          "value": 4.36,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-12-19",
-          "value": 4.35
+          "value": 4.35,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-12-20",
-          "value": 4.34
+          "value": 4.34,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-12-23",
-          "value": 4.36
+          "value": 4.36,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-12-24",
-          "value": 4.4
+          "value": 4.4,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-12-26",
-          "value": 4.35
+          "value": 4.35,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-12-27",
-          "value": 4.31
+          "value": 4.31,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-12-30",
-          "value": 4.37
+          "value": 4.37,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-12-31",
-          "value": 4.37
+          "value": 4.37,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-01-02",
-          "value": 4.36
+          "value": 4.36,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-01-03",
-          "value": 4.34
+          "value": 4.34,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-01-06",
-          "value": 4.35
+          "value": 4.35,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-01-07",
-          "value": 4.35
+          "value": 4.35,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-01-08",
-          "value": 4.35
+          "value": 4.35,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-01-09",
-          "value": 4.35
+          "value": 4.35,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-01-10",
-          "value": 4.36
+          "value": 4.36,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-01-13",
-          "value": 4.37
+          "value": 4.37,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-01-14",
-          "value": 4.36
+          "value": 4.36,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-01-15",
-          "value": 4.35
+          "value": 4.35,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-01-16",
-          "value": 4.34
+          "value": 4.34,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-01-17",
-          "value": 4.34
+          "value": 4.34,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-01-21",
-          "value": 4.36
+          "value": 4.36,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-01-22",
-          "value": 4.36
+          "value": 4.36,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-01-23",
-          "value": 4.36
+          "value": 4.36,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-01-24",
-          "value": 4.35
+          "value": 4.35,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-01-27",
-          "value": 4.32
+          "value": 4.32,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-01-28",
-          "value": 4.31
+          "value": 4.31,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-01-29",
-          "value": 4.31
+          "value": 4.31,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-01-30",
-          "value": 4.3
+          "value": 4.3,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-01-31",
-          "value": 4.31
+          "value": 4.31,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-02-03",
-          "value": 4.34
+          "value": 4.34,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-02-04",
-          "value": 4.33
+          "value": 4.33,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-02-05",
-          "value": 4.33
+          "value": 4.33,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-02-06",
-          "value": 4.34
+          "value": 4.34,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-02-07",
-          "value": 4.35
+          "value": 4.35,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-02-10",
-          "value": 4.35
+          "value": 4.35,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-02-11",
-          "value": 4.35
+          "value": 4.35,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-02-12",
-          "value": 4.35
+          "value": 4.35,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-02-13",
-          "value": 4.34
+          "value": 4.34,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-02-14",
-          "value": 4.34
+          "value": 4.34,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-02-18",
-          "value": 4.34
+          "value": 4.34,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-02-19",
-          "value": 4.34
+          "value": 4.34,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-02-20",
-          "value": 4.33
+          "value": 4.33,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-02-21",
-          "value": 4.32
+          "value": 4.32,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-02-24",
-          "value": 4.31
+          "value": 4.31,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-02-25",
-          "value": 4.3
+          "value": 4.3,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-02-26",
-          "value": 4.31
+          "value": 4.31,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-02-27",
-          "value": 4.32
+          "value": 4.32,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-02-28",
-          "value": 4.32
+          "value": 4.32,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-03-03",
-          "value": 4.35
+          "value": 4.35,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-03-04",
-          "value": 4.34
+          "value": 4.34,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-03-05",
-          "value": 4.35
+          "value": 4.35,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-03-06",
-          "value": 4.34
+          "value": 4.34,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-03-07",
-          "value": 4.34
+          "value": 4.34,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-03-10",
-          "value": 4.33
+          "value": 4.33,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-03-11",
-          "value": 4.34
+          "value": 4.34,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-03-12",
-          "value": 4.35
+          "value": 4.35,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-03-13",
-          "value": 4.34
+          "value": 4.34,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-03-14",
-          "value": 4.33
+          "value": 4.33,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-03-17",
-          "value": 4.34
+          "value": 4.34,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-03-18",
-          "value": 4.34
+          "value": 4.34,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-03-19",
-          "value": 4.33
+          "value": 4.33,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-03-20",
-          "value": 4.33
+          "value": 4.33,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-03-21",
-          "value": 4.33
+          "value": 4.33,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-03-24",
-          "value": 4.33
+          "value": 4.33,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-03-25",
-          "value": 4.33
+          "value": 4.33,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-03-26",
-          "value": 4.33
+          "value": 4.33,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-03-27",
-          "value": 4.33
+          "value": 4.33,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-03-28",
-          "value": 4.33
+          "value": 4.33,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-03-31",
-          "value": 4.32
+          "value": 4.32,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-04-01",
-          "value": 4.32
+          "value": 4.32,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-04-02",
-          "value": 4.32
+          "value": 4.32,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-04-03",
-          "value": 4.31
+          "value": 4.31,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-04-04",
-          "value": 4.28
+          "value": 4.28,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-04-07",
-          "value": 4.29
+          "value": 4.29,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-04-08",
-          "value": 4.31
+          "value": 4.31,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-04-09",
-          "value": 4.35
+          "value": 4.35,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-04-10",
-          "value": 4.34
+          "value": 4.34,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-04-11",
-          "value": 4.34
+          "value": 4.34,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-04-14",
-          "value": 4.33
+          "value": 4.33,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-04-15",
-          "value": 4.33
+          "value": 4.33,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-04-16",
-          "value": 4.33
+          "value": 4.33,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-04-17",
-          "value": 4.34
+          "value": 4.34,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-04-21",
-          "value": 4.34
+          "value": 4.34,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-04-22",
-          "value": 4.33
+          "value": 4.33,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-04-23",
-          "value": 4.33
+          "value": 4.33,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-04-24",
-          "value": 4.32
+          "value": 4.32,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-04-25",
-          "value": 4.32
+          "value": 4.32,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-04-28",
-          "value": 4.32
+          "value": 4.32,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-04-29",
-          "value": 4.31
+          "value": 4.31,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-04-30",
-          "value": 4.31
+          "value": 4.31,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-05-01",
-          "value": 4.31
+          "value": 4.31,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-05-02",
-          "value": 4.33
+          "value": 4.33,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-05-05",
-          "value": 4.33
+          "value": 4.33,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-05-06",
-          "value": 4.33
+          "value": 4.33,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-05-07",
-          "value": 4.34
+          "value": 4.34,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-05-08",
-          "value": 4.34
+          "value": 4.34,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-05-09",
-          "value": 4.34
+          "value": 4.34,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-05-12",
-          "value": 4.42
+          "value": 4.42,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-05-13",
-          "value": 4.41
+          "value": 4.41,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-05-14",
-          "value": 4.41
+          "value": 4.41,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-05-15",
-          "value": 4.38
+          "value": 4.38,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-05-16",
-          "value": 4.37
+          "value": 4.37,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-05-19",
-          "value": 4.39
+          "value": 4.39,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-05-20",
-          "value": 4.38
+          "value": 4.38,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-05-21",
-          "value": 4.36
+          "value": 4.36,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-05-22",
-          "value": 4.37
+          "value": 4.37,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-05-23",
-          "value": 4.36
+          "value": 4.36,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-05-27",
-          "value": 4.35
+          "value": 4.35,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-05-28",
-          "value": 4.35
+          "value": 4.35,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-05-29",
-          "value": 4.36
+          "value": 4.36,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-05-30",
-          "value": 4.36
+          "value": 4.36,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-06-02",
-          "value": 4.44
+          "value": 4.44,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-06-03",
-          "value": 4.43
+          "value": 4.43,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-06-04",
-          "value": 4.44
+          "value": 4.44,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-06-05",
-          "value": 4.44
+          "value": 4.44,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-06-06",
-          "value": 4.43
+          "value": 4.43,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-06-09",
-          "value": 4.44
+          "value": 4.44,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-06-10",
-          "value": 4.45
+          "value": 4.45,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-06-11",
-          "value": 4.45
+          "value": 4.45,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-06-12",
-          "value": 4.46
+          "value": 4.46,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-06-13",
-          "value": 4.45
+          "value": 4.45,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-06-16",
-          "value": 4.43
+          "value": 4.43,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-06-17",
-          "value": 4.42
+          "value": 4.42,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-06-18",
-          "value": 4.42
+          "value": 4.42,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-06-20",
-          "value": 4.39
+          "value": 4.39,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-06-23",
-          "value": 4.38
+          "value": 4.38,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-06-24",
-          "value": 4.38
+          "value": 4.38,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-06-25",
-          "value": 4.38
+          "value": 4.38,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-06-26",
-          "value": 4.39
+          "value": 4.39,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-06-27",
-          "value": 4.39
+          "value": 4.39,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-06-30",
-          "value": 4.41
+          "value": 4.41,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-07-01",
-          "value": 4.4
+          "value": 4.4,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-07-02",
-          "value": 4.41
+          "value": 4.41,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-07-03",
-          "value": 4.42
+          "value": 4.42,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-07-07",
-          "value": 4.42
+          "value": 4.42,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-07-08",
-          "value": 4.42
+          "value": 4.42,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-07-09",
-          "value": 4.42
+          "value": 4.42,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-07-10",
-          "value": 4.42
+          "value": 4.42,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-07-11",
-          "value": 4.41
+          "value": 4.41,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-07-14",
-          "value": 4.42
+          "value": 4.42,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-07-15",
-          "value": 4.42
+          "value": 4.42,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-07-16",
-          "value": 4.41
+          "value": 4.41,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-07-17",
-          "value": 4.41
+          "value": 4.41,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-07-18",
-          "value": 4.4
+          "value": 4.4,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-07-21",
-          "value": 4.41
+          "value": 4.41,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-07-22",
-          "value": 4.41
+          "value": 4.41,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-07-23",
-          "value": 4.41
+          "value": 4.41,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-07-24",
-          "value": 4.42
+          "value": 4.42,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-07-25",
-          "value": 4.42
+          "value": 4.42,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-07-28",
-          "value": 4.4
+          "value": 4.4,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-07-29",
-          "value": 4.4
+          "value": 4.4,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-07-30",
-          "value": 4.41
+          "value": 4.41,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-07-31",
-          "value": 4.41
+          "value": 4.41,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-08-01",
-          "value": 4.35
+          "value": 4.35,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-08-04",
-          "value": 4.35
+          "value": 4.35,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-08-05",
-          "value": 4.34
+          "value": 4.34,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-08-06",
-          "value": 4.32
+          "value": 4.32,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-08-07",
-          "value": 4.32
+          "value": 4.32,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-08-08",
-          "value": 4.32
+          "value": 4.32,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-08-11",
-          "value": 4.34
+          "value": 4.34,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-08-12",
-          "value": 4.33
+          "value": 4.33,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-08-13",
-          "value": 4.29
+          "value": 4.29,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-08-14",
-          "value": 4.3
+          "value": 4.3,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-08-15",
-          "value": 4.3
+          "value": 4.3,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-08-18",
-          "value": 4.33
+          "value": 4.33,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-08-19",
-          "value": 4.3
+          "value": 4.3,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-08-20",
-          "value": 4.3
+          "value": 4.3,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-08-21",
-          "value": 4.32
+          "value": 4.32,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-08-22",
-          "value": 4.27
+          "value": 4.27,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-08-25",
-          "value": 4.29
+          "value": 4.29,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-08-26",
-          "value": 4.28
+          "value": 4.28,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-08-27",
-          "value": 4.26
+          "value": 4.26,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-08-28",
-          "value": 4.26
+          "value": 4.26,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-08-29",
-          "value": 4.23
+          "value": 4.23,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-09-02",
-          "value": 4.2
+          "value": 4.2,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-09-03",
-          "value": 4.18
+          "value": 4.18,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-09-04",
-          "value": 4.16
+          "value": 4.16,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-09-05",
-          "value": 4.07
+          "value": 4.07,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-09-08",
-          "value": 4.1
+          "value": 4.1,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-09-09",
-          "value": 4.1
+          "value": 4.1,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-09-10",
-          "value": 4.09
+          "value": 4.09,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-09-11",
-          "value": 4.08
+          "value": 4.08,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-09-12",
-          "value": 4.08
+          "value": 4.08,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-09-15",
-          "value": 4.06
+          "value": 4.06,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-09-16",
-          "value": 4.04
+          "value": 4.04,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-09-17",
-          "value": 4.02
+          "value": 4.02,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-09-18",
-          "value": 4.03
+          "value": 4.03,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-09-19",
-          "value": 4.03
+          "value": 4.03,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-09-22",
-          "value": 4.0
+          "value": 4.0,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-09-23",
-          "value": 4.0
+          "value": 4.0,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-09-24",
-          "value": 4.02
+          "value": 4.02,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-09-25",
-          "value": 4.04
+          "value": 4.04,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-09-26",
-          "value": 4.02
+          "value": 4.02,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-09-29",
-          "value": 4.04
+          "value": 4.04,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-09-30",
-          "value": 4.02
+          "value": 4.02,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-10-01",
-          "value": 4.01
+          "value": 4.01,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-10-02",
-          "value": 4.02
+          "value": 4.02,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-10-03",
-          "value": 4.03
+          "value": 4.03,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-10-06",
-          "value": 4.02
+          "value": 4.02,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-10-07",
-          "value": 4.01
+          "value": 4.01,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-10-08",
-          "value": 4.01
+          "value": 4.01,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-10-09",
-          "value": 4.03
+          "value": 4.03,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-10-10",
-          "value": 4.02
+          "value": 4.02,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-10-14",
-          "value": 4.02
+          "value": 4.02,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-10-15",
-          "value": 4.03
+          "value": 4.03,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-10-16",
-          "value": 4.02
+          "value": 4.02,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-10-17",
-          "value": 4.0
+          "value": 4.0,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-10-20",
-          "value": 3.97
+          "value": 3.97,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-10-21",
-          "value": 3.96
+          "value": 3.96,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-10-22",
-          "value": 3.96
+          "value": 3.96,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-10-23",
-          "value": 3.95
+          "value": 3.95,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-10-24",
-          "value": 3.93
+          "value": 3.93,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-10-27",
-          "value": 3.89
+          "value": 3.89,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-10-28",
-          "value": 3.89
+          "value": 3.89,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-10-29",
-          "value": 3.93
+          "value": 3.93,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-10-30",
-          "value": 3.92
+          "value": 3.92,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-10-31",
-          "value": 3.89
+          "value": 3.89,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-11-03",
-          "value": 3.98
+          "value": 3.98,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-11-04",
-          "value": 3.96
+          "value": 3.96,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-11-05",
-          "value": 3.96
+          "value": 3.96,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-11-06",
-          "value": 3.93
+          "value": 3.93,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-11-07",
-          "value": 3.92
+          "value": 3.92,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-11-10",
-          "value": 3.95
+          "value": 3.95,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-11-12",
-          "value": 3.95
+          "value": 3.95,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-11-13",
-          "value": 3.96
+          "value": 3.96,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-11-14",
-          "value": 3.95
+          "value": 3.95,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-11-17",
-          "value": 3.97
+          "value": 3.97,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-11-18",
-          "value": 3.94
+          "value": 3.94,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-11-19",
-          "value": 3.95
+          "value": 3.95,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-11-20",
-          "value": 3.94
+          "value": 3.94,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-11-21",
-          "value": 3.9
+          "value": 3.9,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-11-24",
-          "value": 3.91
+          "value": 3.91,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-11-25",
-          "value": 3.9
+          "value": 3.9,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-11-26",
-          "value": 3.92
+          "value": 3.92,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-11-28",
-          "value": 3.88
+          "value": 3.88,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-12-01",
-          "value": 3.81
+          "value": 3.81,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-12-02",
-          "value": 3.77
+          "value": 3.77,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-12-03",
-          "value": 3.72
+          "value": 3.72,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-12-04",
-          "value": 3.71
+          "value": 3.71,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-12-05",
-          "value": 3.71
+          "value": 3.71,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-12-08",
-          "value": 3.73
+          "value": 3.73,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-12-09",
-          "value": 3.73
+          "value": 3.73,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-12-10",
-          "value": 3.69
+          "value": 3.69,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-12-11",
-          "value": 3.66
+          "value": 3.66,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-12-12",
-          "value": 3.63
+          "value": 3.63,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-12-15",
-          "value": 3.65
+          "value": 3.65,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-12-16",
-          "value": 3.64
+          "value": 3.64,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-12-17",
-          "value": 3.64
+          "value": 3.64,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-12-18",
-          "value": 3.62
+          "value": 3.62,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-12-19",
-          "value": 3.62
+          "value": 3.62,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-12-22",
-          "value": 3.64
+          "value": 3.64,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-12-23",
-          "value": 3.65
+          "value": 3.65,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-12-24",
-          "value": 3.69
+          "value": 3.69,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-12-26",
-          "value": 3.64
+          "value": 3.64,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-12-29",
-          "value": 3.68
+          "value": 3.68,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-12-30",
-          "value": 3.65
+          "value": 3.65,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-12-31",
-          "value": 3.67
+          "value": 3.67,
+          "source": "FRED historical API"
         },
         {
           "date": "2026-01-02",
@@ -80121,17 +81093,25 @@
         {
           "date": "2026-12-01",
           "value": 4.32
+        },
+        {
+          "date": "2026-12-02",
+          "value": 4.33
+        },
+        {
+          "date": "2026-12-03",
+          "value": 4.34
         }
       ],
       "latest": {
-        "date": "2026-12-01",
-        "value": 4.32
+        "date": "2026-12-03",
+        "value": 4.34
       },
       "prior": {
-        "date": "2026-11-30",
-        "value": 4.32
+        "date": "2026-12-02",
+        "value": 4.33
       },
-      "retrievedAt": "2026-12-03T13:36:09.479846+00:00",
+      "retrievedAt": "2026-12-04T09:12:38.253899+00:00",
       "status": "available"
     },
     {
@@ -82248,7 +83228,7 @@
         "date": "2026-11-20",
         "value": -0.42
       },
-      "retrievedAt": "2026-12-03T13:36:10.640917+00:00",
+      "retrievedAt": "2026-12-04T09:12:38.953927+00:00",
       "status": "available"
     },
     {
@@ -82745,7 +83725,7 @@
         "date": "2026-09-01",
         "value": 1.3612
       },
-      "retrievedAt": "2026-12-03T13:36:10.037926+00:00",
+      "retrievedAt": "2026-12-04T09:12:38.686577+00:00",
       "status": "available"
     }
   ]
