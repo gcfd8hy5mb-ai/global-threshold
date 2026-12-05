@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T07:34:09.159224+00:00",
+  "generatedAt": "2026-12-05T17:07:32.944574+00:00",
   "sources": [
     {
       "id": "geo-osce",
@@ -36,6 +36,11 @@
       "feed": "https://www.iaea.org/feeds/news",
       "status": "available",
       "items": [
+        {
+          "title": "Update 378 \u2013 IAEA Director General Statement on Situation in Ukraine",
+          "url": "http://www.iaea.org/newscenter/pressreleases/update-378-iaea-director-general-statement-on-situation-in-ukraine",
+          "publishedAt": "2026-12-05T06:57:21+00:00"
+        },
         {
           "title": "IAEA Completes International Physical Protection Advisory Service Mission in Thailand",
           "url": "http://www.iaea.org/newscenter/pressreleases/iaea-completes-international-physical-protection-advisory-service-mission-in-thailand",
@@ -90,17 +95,12 @@
           "title": "From First Reactors to Established Fleets, Countries Build Public Engagement Skills at IAEA School",
           "url": "http://www.iaea.org/newscenter/news/from-first-reactors-to-established-fleets-countries-build-public-engagement-skills-at-iaea-school-4",
           "publishedAt": "2026-12-01T08:38:10+00:00"
-        },
-        {
-          "title": "IAEA and International Laboratories Confirm Marine Monitoring Data Reported by Japan under Additional Measures",
-          "url": "http://www.iaea.org/newscenter/pressreleases/iaea-and-international-laboratories-confirm-marine-monitoring-data-reported-by-japan-under-additional-measures",
-          "publishedAt": "2026-12-01T07:39:41+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 128608,
+        "bytes": 128539,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
@@ -182,10 +182,10 @@
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "",
-        "bytes": 34044,
-        "signature": "3c3f786d",
-        "decodedAs": "identity"
+        "contentEncoding": "gzip",
+        "bytes": 6778,
+        "signature": "1f8b0800",
+        "decodedAs": "gzip"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -240,10 +240,10 @@
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "",
-        "bytes": 34342,
-        "signature": "3c3f786d",
-        "decodedAs": "identity"
+        "contentEncoding": "gzip",
+        "bytes": 7276,
+        "signature": "1f8b0800",
+        "decodedAs": "gzip"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -308,10 +308,10 @@
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "gzip",
-        "bytes": 7073,
-        "signature": "1f8b0800",
-        "decodedAs": "gzip"
+        "contentEncoding": "",
+        "bytes": 34214,
+        "signature": "3c3f786d",
+        "decodedAs": "identity"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -391,10 +391,10 @@
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "",
-        "bytes": 34634,
-        "signature": "3c3f786d",
-        "decodedAs": "identity"
+        "contentEncoding": "gzip",
+        "bytes": 7335,
+        "signature": "1f8b0800",
+        "decodedAs": "gzip"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -449,10 +449,10 @@
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "gzip",
-        "bytes": 7311,
-        "signature": "1f8b0800",
-        "decodedAs": "gzip"
+        "contentEncoding": "",
+        "bytes": 34368,
+        "signature": "3c3f786d",
+        "decodedAs": "identity"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -469,6 +469,11 @@
       "feed": "https://news.un.org/feed/subscribe/en/news/topic/humanitarian-aid/feed/rss.xml",
       "status": "available",
       "items": [
+        {
+          "title": "\u2018We\u2019re short of scale\u2019: UN food agency seeks nearly $3 billion to help 80 million people produce their own food",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168936",
+          "publishedAt": "2026-12-04T12:00:00+00:00"
+        },
         {
           "title": "Born amid the floods of Gaza: UN calls for removal of aid barriers",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168930",
@@ -523,17 +528,12 @@
           "title": "Yemen war: Emergency aid chief calls for access to war-hit communities",
           "url": "https://news.un.org/feed/view/en/story/2026/11/1168872",
           "publishedAt": "2026-11-25T12:00:00+00:00"
-        },
-        {
-          "title": "World News in Brief: Vaccine crisis in Yemen, aid for Ukraine, another UNRWA staffer killed",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168871",
-          "publishedAt": "2026-11-24T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 34628,
+        "bytes": 34663,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
