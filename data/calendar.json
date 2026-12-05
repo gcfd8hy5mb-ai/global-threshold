@@ -1,13 +1,8 @@
 {
-  "generatedAt": "2026-12-05T04:32:05.572398+00:00",
+  "generatedAt": "2026-12-05T19:25:19.781595+00:00",
   "status": "available",
   "source": "https://fred.stlouisfed.org/releases/calendar",
   "events": [
-    {
-      "title": "Employment Situation",
-      "date": "2026-12-04",
-      "releaseId": 50
-    },
     {
       "title": "Consumer Price Index",
       "date": "2026-12-10",
