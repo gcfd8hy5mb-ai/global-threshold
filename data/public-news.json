@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T20:43:13.333559+00:00",
+  "generatedAt": "2026-12-05T07:34:09.159224+00:00",
   "sources": [
     {
       "id": "geo-osce",
@@ -240,10 +240,10 @@
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "gzip",
-        "bytes": 7275,
-        "signature": "1f8b0800",
-        "decodedAs": "gzip"
+        "contentEncoding": "",
+        "bytes": 34342,
+        "signature": "3c3f786d",
+        "decodedAs": "identity"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -308,10 +308,10 @@
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "",
-        "bytes": 34214,
-        "signature": "3c3f786d",
-        "decodedAs": "identity"
+        "contentEncoding": "gzip",
+        "bytes": 7073,
+        "signature": "1f8b0800",
+        "decodedAs": "gzip"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -449,10 +449,10 @@
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "",
-        "bytes": 34368,
-        "signature": "3c3f786d",
-        "decodedAs": "identity"
+        "contentEncoding": "gzip",
+        "bytes": 7311,
+        "signature": "1f8b0800",
+        "decodedAs": "gzip"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -615,10 +615,10 @@
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "gzip",
-        "bytes": 7536,
-        "signature": "1f8b0800",
-        "decodedAs": "gzip"
+        "contentEncoding": "",
+        "bytes": 35386,
+        "signature": "3c3f786d",
+        "decodedAs": "identity"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -633,20 +633,82 @@
       "id": "government",
       "source": "DOJ National Security Division",
       "feed": "https://www.justice.gov/news/rss?field_component=361&field_topic%5B0%5D=25321&field_topic%5B1%5D=44971&field_topic%5B2%5D=44956&field_topic%5B3%5D=7881&field_topic%5B4%5D=44951&field_topic%5B5%5D=45186&require_all=0&search_api_language=en&show_public_archived=0&type%5B0%5D=press_release&type%5B1%5D=speech&type%5B2%5D=youtube_video",
-      "status": "retrieval_failed",
-      "items": [],
-      "error": {
-        "type": "HTTPError",
-        "httpStatus": 403
+      "status": "available",
+      "items": [
+        {
+          "title": "South Florida Resident Sentenced for Smuggling Firearms from Florida to Haiti as Part of Homeland Security Task Force Initiative",
+          "url": "https://www.justice.gov/opa/pr/south-florida-resident-sentenced-smuggling-firearms-florida-haiti-part-homeland-security",
+          "publishedAt": "2026-12-04T12:00:00+00:00"
+        },
+        {
+          "title": "Former U.S. National Security Advisor John R. Bolton II Sentenced for Violating the Espionage Act",
+          "url": "https://www.justice.gov/opa/pr/former-us-national-security-advisor-john-r-bolton-ii-sentenced-violating-espionage-act",
+          "publishedAt": "2026-12-04T12:00:00+00:00"
+        },
+        {
+          "title": "Former U.S. National Security Advisor, John R. Bolton II, Sentenced for Violating the Espionage Act",
+          "url": "https://www.justice.gov/usao-md/pr/former-us-national-security-advisor-john-r-bolton-ii-sentenced-violating-espionage-act",
+          "publishedAt": "2026-12-04T12:00:00+00:00"
+        },
+        {
+          "title": "Salem Man Pleads Guilty in Firebombing Attack on Tesla Dealership",
+          "url": "https://www.justice.gov/opa/pr/salem-man-pleads-guilty-firebombing-attack-tesla-dealership",
+          "publishedAt": "2026-12-02T12:00:00+00:00"
+        },
+        {
+          "title": "Chinese \u2018Businesswoman\u2019 Indicted on Charges of Acting as a Foreign Agent and Making False Statements to Federal Agencies",
+          "url": "https://www.justice.gov/opa/pr/chinese-businesswoman-indicted-charges-acting-foreign-agent-and-making-false-statements",
+          "publishedAt": "2026-12-01T12:00:00+00:00"
+        },
+        {
+          "title": "Chinese Tech Giant Huawei and Subsidiaries Convicted of Sanctions Violations, Fraud, Conspiracy to Steal Trade Secrets, and Money Laundering",
+          "url": "https://www.justice.gov/opa/pr/chinese-tech-giant-huawei-and-subsidiaries-convicted-sanctions-violations-fraud-conspiracy",
+          "publishedAt": "2026-11-24T12:00:00+00:00"
+        },
+        {
+          "title": "Russian National Pleads Guilty to Evading Economic Sanctions on Russia",
+          "url": "https://www.justice.gov/usao-ndny/pr/russian-national-pleads-guilty-evading-economic-sanctions-russia",
+          "publishedAt": "2026-11-24T12:00:00+00:00"
+        },
+        {
+          "title": "Active-Duty U.S. Army Sergeant Pleads Guilty in Conspiracy to Gather and Transfer National Defense Information",
+          "url": "https://www.justice.gov/opa/pr/active-duty-us-army-sergeant-pleads-guilty-conspiracy-gather-and-transfer-national-defense",
+          "publishedAt": "2026-11-24T12:00:00+00:00"
+        },
+        {
+          "title": "United States Files Action to Recover More Than $1 Billion in Cryptocurrency Assets Stolen by North Korean Cyber Actors in Binance Hack",
+          "url": "https://www.justice.gov/opa/pr/united-states-files-action-recover-more-1-billion-cryptocurrency-assets-stolen-north-korean",
+          "publishedAt": "2026-11-23T12:00:00+00:00"
+        },
+        {
+          "title": "ISIS Supporter Sentenced to 15 Years in Prison for Concealing His Role in Creating and Disseminating Terrorist Propaganda Via Social Media",
+          "url": "https://www.justice.gov/opa/pr/isis-supporter-sentenced-15-years-prison-concealing-his-role-creating-and-disseminating-0",
+          "publishedAt": "2026-11-23T12:00:00+00:00"
+        },
+        {
+          "title": "Indian National Sentenced to Over 19 Years in Prison for Plotting to Assassinate U.S. Citizen In New York City",
+          "url": "https://www.justice.gov/opa/pr/indian-national-sentenced-over-19-years-prison-plotting-assassinate-us-citizen-new-york-city",
+          "publishedAt": "2026-11-20T12:00:00+00:00"
+        },
+        {
+          "title": "Northeast Georgia Man Charged with International Money Laundering and Destroying Evidence Tied to ISIS",
+          "url": "https://www.justice.gov/opa/pr/northeast-georgia-man-charged-international-money-laundering-and-destroying-evidence-tied-0",
+          "publishedAt": "2026-11-19T12:00:00+00:00"
+        }
+      ],
+      "transport": {
+        "contentType": "application/rss+xml; charset=utf-8",
+        "contentEncoding": "",
+        "bytes": 21973,
+        "signature": "3c3f786d",
+        "decodedAs": "identity"
       },
+      "xmlRepaired": false,
       "attempts": [
         {
           "url": "https://www.justice.gov/news/rss?field_component=361&field_topic%5B0%5D=25321&field_topic%5B1%5D=44971&field_topic%5B2%5D=44956&field_topic%5B3%5D=7881&field_topic%5B4%5D=44951&field_topic%5B5%5D=45186&require_all=0&search_api_language=en&show_public_archived=0&type%5B0%5D=press_release&type%5B1%5D=speech&type%5B2%5D=youtube_video",
-          "status": "retrieval_failed",
-          "error": {
-            "type": "HTTPError",
-            "httpStatus": 403
-          }
+          "status": "available",
+          "error": null
         }
       ]
     },
