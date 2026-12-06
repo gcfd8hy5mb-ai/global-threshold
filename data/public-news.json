@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T13:18:47.262820+00:00",
+  "generatedAt": "2026-12-06T22:45:40.141149+00:00",
   "sources": [
     {
       "id": "geo-osce",
@@ -120,6 +120,11 @@
       "status": "available",
       "items": [
         {
+          "title": "Deadly fighting derails Ebola response in DR Congo",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168941",
+          "publishedAt": "2026-12-06T12:00:00+00:00"
+        },
+        {
           "title": "Somalia: Suspected cholera cases surge as El Ni\u00f1o floods deepen health crisis",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168932",
           "publishedAt": "2026-12-04T12:00:00+00:00"
@@ -140,7 +145,7 @@
           "publishedAt": "2026-12-02T12:00:00+00:00"
         },
         {
-          "title": "DR Congo: Peacekepers step up civilian protection amid fighting in Ituri",
+          "title": "DR Congo: Peacekeepers step up civilian protection amid fighting in Ituri",
           "url": "https://news.un.org/feed/view/en/story/2026/11/1168883",
           "publishedAt": "2026-11-26T12:00:00+00:00"
         },
@@ -173,19 +178,14 @@
           "title": "DR Congo Ebola outbreak: Unrest fuelled by armed groups holds back response",
           "url": "https://news.un.org/feed/view/en/story/2026/11/1168797",
           "publishedAt": "2026-11-13T12:00:00+00:00"
-        },
-        {
-          "title": "Aid is the \u2018only hope\u2019 for millions in Sudan, WFP chief warns, as funding cuts deepen hunger crisis",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168793",
-          "publishedAt": "2026-11-12T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "gzip",
-        "bytes": 6778,
-        "signature": "1f8b0800",
-        "decodedAs": "gzip"
+        "contentEncoding": "",
+        "bytes": 34111,
+        "signature": "3c3f786d",
+        "decodedAs": "identity"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -202,6 +202,11 @@
       "feed": "https://news.un.org/feed/subscribe/en/news/region/asia-pacific/feed/rss.xml",
       "status": "available",
       "items": [
+        {
+          "title": "Indonesia: HIV treatment coverage jumps by nearly 50%",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168940",
+          "publishedAt": "2026-12-05T12:00:00+00:00"
+        },
         {
           "title": "Myanmar: UNICEF urges greater protection for children as violence ramps up",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168915",
@@ -241,7 +246,7 @@
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "gzip",
-        "bytes": 7276,
+        "bytes": 7266,
         "signature": "1f8b0800",
         "decodedAs": "gzip"
       },
@@ -392,7 +397,7 @@
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "gzip",
-        "bytes": 7335,
+        "bytes": 7336,
         "signature": "1f8b0800",
         "decodedAs": "gzip"
       },
@@ -449,10 +454,10 @@
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "gzip",
-        "bytes": 7315,
-        "signature": "1f8b0800",
-        "decodedAs": "gzip"
+        "contentEncoding": "",
+        "bytes": 34368,
+        "signature": "3c3f786d",
+        "decodedAs": "identity"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -532,10 +537,10 @@
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "gzip",
-        "bytes": 7189,
-        "signature": "1f8b0800",
-        "decodedAs": "gzip"
+        "contentEncoding": "",
+        "bytes": 34663,
+        "signature": "3c3f786d",
+        "decodedAs": "identity"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -615,10 +620,10 @@
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "gzip",
-        "bytes": 7534,
-        "signature": "1f8b0800",
-        "decodedAs": "gzip"
+        "contentEncoding": "",
+        "bytes": 35387,
+        "signature": "3c3f786d",
+        "decodedAs": "identity"
       },
       "xmlRepaired": false,
       "attempts": [
