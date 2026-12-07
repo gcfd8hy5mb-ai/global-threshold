@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T07:55:38.593678+00:00",
+  "generatedAt": "2026-12-07T21:47:44.547331+00:00",
   "sources": [
     {
       "id": "geo-osce",
@@ -120,6 +120,16 @@
       "status": "available",
       "items": [
         {
+          "title": "DR Congo: UN Commission calls for urgent action to protect civilians amid renewed violence",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168945",
+          "publishedAt": "2026-12-07T12:00:00+00:00"
+        },
+        {
+          "title": "Malawi: From surviving child marriage to running a business",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168939",
+          "publishedAt": "2026-12-06T12:00:00+00:00"
+        },
+        {
           "title": "Deadly fighting derails Ebola response in DR Congo",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168941",
           "publishedAt": "2026-12-06T12:00:00+00:00"
@@ -168,22 +178,12 @@
           "title": "Libya: UN mission urges probe into Benghazi port attacks",
           "url": "https://news.un.org/feed/view/en/story/2026/11/1168857",
           "publishedAt": "2026-11-23T12:00:00+00:00"
-        },
-        {
-          "title": "\u2018Hunger should not be a concern\u2019: WFP steps in for families in Kenya who fled Ethiopia violence",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168822",
-          "publishedAt": "2026-11-17T12:00:00+00:00"
-        },
-        {
-          "title": "DR Congo Ebola outbreak: Unrest fuelled by armed groups holds back response",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168797",
-          "publishedAt": "2026-11-13T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 34111,
+        "bytes": 34116,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
@@ -203,7 +203,17 @@
       "status": "available",
       "items": [
         {
-          "title": "Indonesia: HIV treatment coverage jumps by nearly 50%",
+          "title": "Live: Myanmar crisis in the spotlight",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168947",
+          "publishedAt": "2026-12-07T12:00:00+00:00"
+        },
+        {
+          "title": "When harmony crosses borders",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168942",
+          "publishedAt": "2026-12-06T12:00:00+00:00"
+        },
+        {
+          "title": "Indonesia: HIV treatment coverage jumps by nearly 50 per cent",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168940",
           "publishedAt": "2026-12-05T12:00:00+00:00"
         },
@@ -246,7 +256,7 @@
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 34225,
+        "bytes": 34078,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
@@ -334,6 +344,21 @@
       "status": "available",
       "items": [
         {
+          "title": "Security Council LIVE: Updates on Iran\u2019s nuclear programme",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168949",
+          "publishedAt": "2026-12-07T12:00:00+00:00"
+        },
+        {
+          "title": "General Assembly reaffirms support for UNRWA and warns against dismantling agency",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168950",
+          "publishedAt": "2026-12-07T12:00:00+00:00"
+        },
+        {
+          "title": "Lebanon: Two years after conflict, return is not recovery for displaced families",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168946",
+          "publishedAt": "2026-12-07T12:00:00+00:00"
+        },
+        {
           "title": "Gaza: Suspected meningitis cases quadruple",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168934",
           "publishedAt": "2026-12-04T12:00:00+00:00"
@@ -377,29 +402,14 @@
           "title": "T\u00fcrk warns of widening risk of atrocity crimes against Palestinians",
           "url": "https://news.un.org/feed/view/en/story/2026/11/1168879",
           "publishedAt": "2026-11-25T12:00:00+00:00"
-        },
-        {
-          "title": "Gaza\u2019s widows raise their families alone: \u2018We do our duties twice over, but where are our rights?\u2019",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168875",
-          "publishedAt": "2026-11-25T12:00:00+00:00"
-        },
-        {
-          "title": "Yemen war: Emergency aid chief calls for access to war-hit communities",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168872",
-          "publishedAt": "2026-11-25T12:00:00+00:00"
-        },
-        {
-          "title": "Gaza war has undone 77 years of human development, UN warns",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168862",
-          "publishedAt": "2026-11-23T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "",
-        "bytes": 34634,
-        "signature": "3c3f786d",
-        "decodedAs": "identity"
+        "contentEncoding": "gzip",
+        "bytes": 7260,
+        "signature": "1f8b0800",
+        "decodedAs": "gzip"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -475,6 +485,21 @@
       "status": "available",
       "items": [
         {
+          "title": "General Assembly reaffirms support for UNRWA and warns against dismantling agency",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168950",
+          "publishedAt": "2026-12-07T12:00:00+00:00"
+        },
+        {
+          "title": "Lebanon: Two years after conflict, return is not recovery for displaced families",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168946",
+          "publishedAt": "2026-12-07T12:00:00+00:00"
+        },
+        {
+          "title": "Humanitarians seek $37 billion for aid operations in 2027",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168943",
+          "publishedAt": "2026-12-07T12:00:00+00:00"
+        },
+        {
           "title": "\u2018We\u2019re short of scale\u2019: UN food agency seeks nearly $3 billion to help 80 million people produce their own food",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168936",
           "publishedAt": "2026-12-04T12:00:00+00:00"
@@ -518,29 +543,14 @@
           "title": "UN relief chief \u2018outraged\u2019 by killing of two MSF workers in Gaza clinic strike",
           "url": "https://news.un.org/feed/view/en/story/2026/11/1168896",
           "publishedAt": "2026-11-29T12:00:00+00:00"
-        },
-        {
-          "title": "World News in Brief: UN chief condemns Kuwait drone attacks, hunger hotspots, Kordofan displacement, Albanese denied Costa Rica entry",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168893",
-          "publishedAt": "2026-11-27T12:00:00+00:00"
-        },
-        {
-          "title": "16 Days of Activism: UNHCR warns over deep funding cuts to vital protection work",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168888",
-          "publishedAt": "2026-11-27T12:00:00+00:00"
-        },
-        {
-          "title": "Yemen war: Emergency aid chief calls for access to war-hit communities",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168872",
-          "publishedAt": "2026-11-25T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "",
-        "bytes": 34663,
-        "signature": "3c3f786d",
-        "decodedAs": "identity"
+        "contentEncoding": "gzip",
+        "bytes": 7122,
+        "signature": "1f8b0800",
+        "decodedAs": "gzip"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -557,6 +567,36 @@
       "feed": "https://news.un.org/feed/subscribe/en/news/topic/peace-and-security/feed/rss.xml",
       "status": "available",
       "items": [
+        {
+          "title": "Security Council LIVE: Updates on Iran\u2019s nuclear programme",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168949",
+          "publishedAt": "2026-12-07T12:00:00+00:00"
+        },
+        {
+          "title": "General Assembly reaffirms support for UNRWA and warns against dismantling agency",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168950",
+          "publishedAt": "2026-12-07T12:00:00+00:00"
+        },
+        {
+          "title": "Live: Myanmar crisis in the spotlight",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168947",
+          "publishedAt": "2026-12-07T12:00:00+00:00"
+        },
+        {
+          "title": "DR Congo: UN Commission calls for urgent action to protect civilians amid renewed violence",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168945",
+          "publishedAt": "2026-12-07T12:00:00+00:00"
+        },
+        {
+          "title": "Guterres: International humanitarian law under serious attack worldwide",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168944",
+          "publishedAt": "2026-12-07T12:00:00+00:00"
+        },
+        {
+          "title": "\u2018Paralysed\u2019 Security Council stalls UN chief selection",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168937",
+          "publishedAt": "2026-12-05T12:00:00+00:00"
+        },
         {
           "title": "Gaza floods claim child\u2019s life as UN raises alarm over killing of Palestinian grandfather in West Bank",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168928",
@@ -586,44 +626,14 @@
           "title": "Security Council LIVE: Yemen\u2019s renewed war drives record hunger and mass displacement",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168917",
           "publishedAt": "2026-12-02T12:00:00+00:00"
-        },
-        {
-          "title": "Myanmar: UNICEF urges greater protection for children as violence ramps up",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168915",
-          "publishedAt": "2026-12-02T12:00:00+00:00"
-        },
-        {
-          "title": "World News in Brief: Guterres condemns West Bank church attacks, first Ebola vaccine trial doses given, Yemen water crisis",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168914",
-          "publishedAt": "2026-12-01T12:00:00+00:00"
-        },
-        {
-          "title": "Search for Syria\u2019s 250,000 missing crucial for peace and stability",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168908",
-          "publishedAt": "2026-12-01T12:00:00+00:00"
-        },
-        {
-          "title": "Lebanon: UN's T\u00fcrk urges accountability for Israel \u2018crimes against humanity\u2019",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168906",
-          "publishedAt": "2026-12-01T12:00:00+00:00"
-        },
-        {
-          "title": "World News in Brief: T\u00fcrk condemns Myanmar airstrikes, Ebola deaths top 6,000 in DR Congo, deadly school blast in Afghanistan",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168905",
-          "publishedAt": "2026-11-30T12:00:00+00:00"
-        },
-        {
-          "title": "\u2018Nuclear weapons do not make us safer\u2019: Ban treaty holds first review amid rising risks",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168903",
-          "publishedAt": "2026-11-30T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "",
-        "bytes": 35387,
-        "signature": "3c3f786d",
-        "decodedAs": "identity"
+        "contentEncoding": "gzip",
+        "bytes": 7218,
+        "signature": "1f8b0800",
+        "decodedAs": "gzip"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -724,6 +734,21 @@
       "status": "available",
       "items": [
         {
+          "title": "WTO marks 10th anniversary of Young Professionals Programme, praises 2026 cohort",
+          "url": "https://www.wto.org/english/news_e/news26_e/ypp_07dec26_574_e.htm",
+          "publishedAt": "2026-12-07T00:00:00+00:00"
+        },
+        {
+          "title": "Members finish review of Trade Facilitation Agreement, agree steps to boost implementation",
+          "url": "https://www.wto.org/english/news_e/news26_e/fac_04dec26_576_e.htm",
+          "publishedAt": "2026-12-04T00:00:00+00:00"
+        },
+        {
+          "title": "WTO members congratulate Lao PDR on graduating from LDC status",
+          "url": "https://www.wto.org/english/news_e/news26_e/devel_30nov26_572_e.htm",
+          "publishedAt": "2026-11-30T00:00:00+00:00"
+        },
+        {
           "title": "Germany contributes EUR 150,000 to promote safe agricultural trade in developing countries",
           "url": "https://www.wto.org/english/news_e/pres26_e/pr999_569_e.htm",
           "publishedAt": "2026-11-30T00:00:00+00:00"
@@ -731,11 +756,6 @@
         {
           "title": "Director-General urges members to turn engagement into results ahead of next Ministerial",
           "url": "https://www.wto.org/english/news_e/news26_e/tnc_30nov26_570_e.htm",
-          "publishedAt": "2026-11-30T00:00:00+00:00"
-        },
-        {
-          "title": "WTO members congratulate Lao PDR on graduating from LDC status",
-          "url": "https://www.wto.org/english/news_e/news26_e/devel_30nov26_572_e.htm",
           "publishedAt": "2026-11-30T00:00:00+00:00"
         },
         {
@@ -762,22 +782,12 @@
           "title": "Brazil requests dispute panel regarding additional duties imposed by the United States",
           "url": "https://www.wto.org/english/news_e/news26_e/dsb_24nov26_563_e.htm",
           "publishedAt": "2026-11-24T00:00:00+00:00"
-        },
-        {
-          "title": "Members review trade trends for farm products, agricultural policies, and discuss food security",
-          "url": "https://www.wto.org/english/news_e/news26_e/agri_24nov26_571_e.htm",
-          "publishedAt": "2026-11-24T00:00:00+00:00"
-        },
-        {
-          "title": "Members briefed on food export restrictions history, safeguard mechanism",
-          "url": "https://www.wto.org/english/news_e/news26_e/agng_23nov26_565_e.htm",
-          "publishedAt": "2026-11-23T00:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "text/xml",
         "contentEncoding": "",
-        "bytes": 73064,
+        "bytes": 69638,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
