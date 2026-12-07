@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-07T03:48:18.019605+00:00",
+  "generatedAt": "2026-12-07T16:15:33.414510+00:00",
   "aviation": {
     "status": "available",
-    "sourceUpdated": "Mon Dec 7 03:47:36 2026 GMT",
+    "sourceUpdated": "Mon Dec 7 16:14:38 2026 GMT",
     "categories": [
       {
         "label": "Airport Closures",
@@ -10,11 +10,15 @@
       },
       {
         "label": "General Arrival/Departure Delay Info",
-        "reportedEntries": 2
+        "reportedEntries": 1
       },
       {
         "label": "Ground Delay Programs",
-        "reportedEntries": 2
+        "reportedEntries": 1
+      },
+      {
+        "label": "Ground Stop Programs",
+        "reportedEntries": 1
       }
     ]
   },
@@ -86,98 +90,12 @@
     ]
   },
   "waterAccess": {
-    "status": "available",
-    "indicator": "SH.H2O.SMDW.ZS",
-    "source": "https://api.worldbank.org/v2/country/USA/indicator/SH.H2O.SMDW.ZS?format=json&per_page=30",
-    "annual": [
-      {
-        "year": 2015,
-        "value": 96.3747156560664
-      },
-      {
-        "year": 2016,
-        "value": 96.5350702012036
-      },
-      {
-        "year": 2017,
-        "value": 96.6943498319154
-      },
-      {
-        "year": 2018,
-        "value": 96.8524248605791
-      },
-      {
-        "year": 2019,
-        "value": 97.0093306324818
-      },
-      {
-        "year": 2020,
-        "value": 97.1649564638787
-      },
-      {
-        "year": 2021,
-        "value": 97.3193057406534
-      },
-      {
-        "year": 2022,
-        "value": 97.4683905274108
-      },
-      {
-        "year": 2023,
-        "value": 97.5661860919937
-      },
-      {
-        "year": 2024,
-        "value": 97.5676884437325
-      }
-    ]
+    "status": "retrieval_failed",
+    "indicator": "SH.H2O.SMDW.ZS"
   },
   "internetUse": {
-    "status": "available",
-    "indicator": "IT.NET.USER.ZS",
-    "source": "https://api.worldbank.org/v2/country/USA/indicator/IT.NET.USER.ZS?format=json&per_page=30",
-    "annual": [
-      {
-        "year": 2015,
-        "value": 74.5542024462761
-      },
-      {
-        "year": 2016,
-        "value": 85.5444212887222
-      },
-      {
-        "year": 2017,
-        "value": 87.2748891687657
-      },
-      {
-        "year": 2018,
-        "value": 88.498903165152
-      },
-      {
-        "year": 2019,
-        "value": 89.4302848575712
-      },
-      {
-        "year": 2020,
-        "value": 90.34470367
-      },
-      {
-        "year": 2021,
-        "value": 91.2684021
-      },
-      {
-        "year": 2022,
-        "value": 92.72850037
-      },
-      {
-        "year": 2023,
-        "value": 93.52559662
-      },
-      {
-        "year": 2024,
-        "value": 94.69380188
-      }
-    ]
+    "status": "retrieval_failed",
+    "indicator": "IT.NET.USER.ZS"
   },
   "broadband": {
     "status": "available",
