@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T10:50:56.244863+00:00",
+  "generatedAt": "2026-12-08T23:29:14.777560+00:00",
   "sources": [
     {
       "id": "geo-osce",
@@ -37,8 +37,8 @@
       "status": "available",
       "items": [
         {
-          "title": "IAEA ReviewsProgress in Nuclear Safety Culture in Spain",
-          "url": "http://www.iaea.org/newscenter/news/iaea-reviewsprogress-in-nuclear-safety-culture-in-spain",
+          "title": "IAEA Reviews Progress in Nuclear Safety Culture in Spain",
+          "url": "http://www.iaea.org/newscenter/news/iaea-reviews-progress-in-nuclear-safety-culture-in-spain",
           "publishedAt": "2026-12-08T07:22:40+00:00"
         },
         {
@@ -100,7 +100,7 @@
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 128421,
+        "bytes": 128423,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
@@ -119,6 +119,16 @@
       "feed": "https://news.un.org/feed/subscribe/en/news/region/africa/feed/rss.xml",
       "status": "available",
       "items": [
+        {
+          "title": "Ebola patients treated under gunfire as violence threatens DR Congo response",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168959",
+          "publishedAt": "2026-12-08T12:00:00+00:00"
+        },
+        {
+          "title": "Security Council LIVE: Tackling drug trafficking in Africa",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168958",
+          "publishedAt": "2026-12-08T12:00:00+00:00"
+        },
         {
           "title": "DR Congo: UN Commission calls for urgent action to protect civilians amid renewed violence",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168945",
@@ -168,22 +178,12 @@
           "title": "DR Congo: Concern for trapped Ebola workers as violence against women and girls deepens",
           "url": "https://news.un.org/feed/view/en/story/2026/11/1168865",
           "publishedAt": "2026-11-24T12:00:00+00:00"
-        },
-        {
-          "title": "Heavy fighting in Ituri traps DR Congo Ebola responders: WHO",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168858",
-          "publishedAt": "2026-11-23T12:00:00+00:00"
-        },
-        {
-          "title": "Libya: UN mission urges probe into Benghazi port attacks",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168857",
-          "publishedAt": "2026-11-23T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 34112,
+        "bytes": 34083,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
@@ -276,6 +276,11 @@
       "status": "available",
       "items": [
         {
+          "title": "Drone strikes force children underground as Ukraine enters \u2018deadliest winter\u2019",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168957",
+          "publishedAt": "2026-12-08T12:00:00+00:00"
+        },
+        {
           "title": "New West Africa sea tragedy believed to leave more than 100 dead",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168916",
           "publishedAt": "2026-12-02T12:00:00+00:00"
@@ -324,7 +329,7 @@
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 34214,
+        "bytes": 34398,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
@@ -406,10 +411,10 @@
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "",
-        "bytes": 34524,
-        "signature": "3c3f786d",
-        "decodedAs": "identity"
+        "contentEncoding": "gzip",
+        "bytes": 7264,
+        "signature": "1f8b0800",
+        "decodedAs": "gzip"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -464,10 +469,10 @@
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "gzip",
-        "bytes": 7308,
-        "signature": "1f8b0800",
-        "decodedAs": "gzip"
+        "contentEncoding": "",
+        "bytes": 34368,
+        "signature": "3c3f786d",
+        "decodedAs": "identity"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -568,6 +573,26 @@
       "status": "available",
       "items": [
         {
+          "title": "Gender-based violence surges across crises worldwide as UN agency launches critical aid appeal",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168962",
+          "publishedAt": "2026-12-08T12:00:00+00:00"
+        },
+        {
+          "title": "Nearly 4 million Syrians return home two years after political transition",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168961",
+          "publishedAt": "2026-12-08T12:00:00+00:00"
+        },
+        {
+          "title": "Security Council LIVE: Tackling drug trafficking in Africa",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168958",
+          "publishedAt": "2026-12-08T12:00:00+00:00"
+        },
+        {
+          "title": "Drone strikes force children underground as Ukraine enters \u2018deadliest winter\u2019",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168957",
+          "publishedAt": "2026-12-08T12:00:00+00:00"
+        },
+        {
           "title": "Security Council LIVE: Updates on Iran\u2019s nuclear programme",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168949",
           "publishedAt": "2026-12-07T12:00:00+00:00"
@@ -606,32 +631,12 @@
           "title": "Security Council LIVE: Protecting seafarers caught in the crossfire",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168924",
           "publishedAt": "2026-12-03T12:00:00+00:00"
-        },
-        {
-          "title": "UN condemns drone strike on humanitarian guesthouse in Sudan",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168923",
-          "publishedAt": "2026-12-03T12:00:00+00:00"
-        },
-        {
-          "title": "World News in Brief: More food than ever but hunger persists, Gaza floods, displacement in Mozambique",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168920",
-          "publishedAt": "2026-12-02T12:00:00+00:00"
-        },
-        {
-          "title": "Horn of Africa: 'Famine is never inevitable,' Guterres warns, calling for swift action",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168919",
-          "publishedAt": "2026-12-02T12:00:00+00:00"
-        },
-        {
-          "title": "Security Council LIVE: Yemen\u2019s renewed war drives record hunger and mass displacement",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168917",
-          "publishedAt": "2026-12-02T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 34922,
+        "bytes": 35090,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
@@ -650,6 +655,11 @@
       "feed": "https://www.justice.gov/news/rss?field_component=361&field_topic%5B0%5D=25321&field_topic%5B1%5D=44971&field_topic%5B2%5D=44956&field_topic%5B3%5D=7881&field_topic%5B4%5D=44951&field_topic%5B5%5D=45186&require_all=0&search_api_language=en&show_public_archived=0&type%5B0%5D=press_release&type%5B1%5D=speech&type%5B2%5D=youtube_video",
       "status": "available",
       "items": [
+        {
+          "title": "Three Defendants Charged in Superseding Indictment with Conspiring to Divert U.S. Technology to China",
+          "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+          "publishedAt": "2026-12-08T12:00:00+00:00"
+        },
         {
           "title": "South Florida Resident Sentenced for Smuggling Firearms from Florida to Haiti as Part of Homeland Security Task Force Initiative",
           "url": "https://www.justice.gov/opa/pr/south-florida-resident-sentenced-smuggling-firearms-florida-haiti-part-homeland-security",
@@ -704,17 +714,12 @@
           "title": "Indian National Sentenced to Over 19 Years in Prison for Plotting to Assassinate U.S. Citizen In New York City",
           "url": "https://www.justice.gov/opa/pr/indian-national-sentenced-over-19-years-prison-plotting-assassinate-us-citizen-new-york-city",
           "publishedAt": "2026-11-20T12:00:00+00:00"
-        },
-        {
-          "title": "Northeast Georgia Man Charged with International Money Laundering and Destroying Evidence Tied to ISIS",
-          "url": "https://www.justice.gov/opa/pr/northeast-georgia-man-charged-international-money-laundering-and-destroying-evidence-tied-0",
-          "publishedAt": "2026-11-19T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 21973,
+        "bytes": 22266,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
@@ -734,8 +739,18 @@
       "status": "available",
       "items": [
         {
+          "title": "Trade Policy Review: European Union",
+          "url": "https://www.wto.org/english/tratop_e/tpr_e/tpr_eec_08dec26_e.htm",
+          "publishedAt": "2026-12-08T00:00:00+00:00"
+        },
+        {
           "title": "WTO marks 10th anniversary of Young Professionals Programme, praises 2026 cohort",
           "url": "https://www.wto.org/english/news_e/news26_e/ypp_07dec26_574_e.htm",
+          "publishedAt": "2026-12-07T00:00:00+00:00"
+        },
+        {
+          "title": "MSME Group sees expansion, discusses entrepreneurship, ongoing support for small traders",
+          "url": "https://www.wto.org/english/news_e/news26_e/igmsm_07dec26_579_e.htm",
           "publishedAt": "2026-12-07T00:00:00+00:00"
         },
         {
@@ -744,8 +759,13 @@
           "publishedAt": "2026-12-04T00:00:00+00:00"
         },
         {
-          "title": "WTO members congratulate Lao PDR on graduating from LDC status",
-          "url": "https://www.wto.org/english/news_e/news26_e/devel_30nov26_572_e.htm",
+          "title": "Members exchange experiences on fossil fuel subsidy reform, discuss future work",
+          "url": "https://www.wto.org/english/news_e/news26_e/ffsr_03dec26_577_e.htm",
+          "publishedAt": "2026-12-03T00:00:00+00:00"
+        },
+        {
+          "title": "Services bodies discuss digital payments, LDC participation and trade trends",
+          "url": "https://www.wto.org/english/news_e/news26_e/serv_30nov26_578_e.htm",
           "publishedAt": "2026-11-30T00:00:00+00:00"
         },
         {
@@ -759,35 +779,20 @@
           "publishedAt": "2026-11-30T00:00:00+00:00"
         },
         {
+          "title": "WTO members congratulate Lao PDR on graduating from LDC status",
+          "url": "https://www.wto.org/english/news_e/news26_e/devel_30nov26_572_e.htm",
+          "publishedAt": "2026-11-30T00:00:00+00:00"
+        },
+        {
           "title": "Plastics Dialogue concludes first round of technical discussions after MC14",
           "url": "https://www.wto.org/english/news_e/news26_e/ppesp_27nov26_568_e.htm",
           "publishedAt": "2026-11-27T00:00:00+00:00"
-        },
-        {
-          "title": "Members consider pragmatic approaches to talks on special and differential treatment",
-          "url": "https://www.wto.org/english/news_e/news26_e/devel_26nov26_567_e.htm",
-          "publishedAt": "2026-11-26T00:00:00+00:00"
-        },
-        {
-          "title": "Joint symposium explores enabling ecosystems for health products manufacturing",
-          "url": "https://www.wto.org/english/news_e/news26_e/heal_25nov26_573_e.htm",
-          "publishedAt": "2026-11-25T00:00:00+00:00"
-        },
-        {
-          "title": "Services domestic regulation disciplines enter into force for Kazakhstan",
-          "url": "https://www.wto.org/english/news_e/news26_e/jssdr_25nov26_566_e.htm",
-          "publishedAt": "2026-11-25T00:00:00+00:00"
-        },
-        {
-          "title": "Brazil requests dispute panel regarding additional duties imposed by the United States",
-          "url": "https://www.wto.org/english/news_e/news26_e/dsb_24nov26_563_e.htm",
-          "publishedAt": "2026-11-24T00:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "text/xml",
         "contentEncoding": "",
-        "bytes": 69811,
+        "bytes": 72398,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
