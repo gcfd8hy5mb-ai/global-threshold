@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T21:47:44.547331+00:00",
+  "generatedAt": "2026-12-08T10:50:56.244863+00:00",
   "sources": [
     {
       "id": "geo-osce",
@@ -36,6 +36,11 @@
       "feed": "https://www.iaea.org/feeds/news",
       "status": "available",
       "items": [
+        {
+          "title": "IAEA ReviewsProgress in Nuclear Safety Culture in Spain",
+          "url": "http://www.iaea.org/newscenter/news/iaea-reviewsprogress-in-nuclear-safety-culture-in-spain",
+          "publishedAt": "2026-12-08T07:22:40+00:00"
+        },
         {
           "title": "Update 378 \u2013 IAEA Director General Statement on Situation in Ukraine",
           "url": "http://www.iaea.org/newscenter/pressreleases/update-378-iaea-director-general-statement-on-situation-in-ukraine",
@@ -90,17 +95,12 @@
           "title": "IAEA ATLAS Initiative Holds First Steering Committee Meeting amid Strong International Participation",
           "url": "http://www.iaea.org/newscenter/pressreleases/iaea-atlas-initiative-holds-first-steering-committee-meeting-amid-strong-international-participation",
           "publishedAt": "2026-12-01T09:39:09+00:00"
-        },
-        {
-          "title": "From First Reactors to Established Fleets, Countries Build Public Engagement Skills at IAEA School",
-          "url": "http://www.iaea.org/newscenter/news/from-first-reactors-to-established-fleets-countries-build-public-engagement-skills-at-iaea-school-4",
-          "publishedAt": "2026-12-01T08:38:10+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 128539,
+        "bytes": 128421,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
@@ -183,7 +183,7 @@
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 34116,
+        "bytes": 34112,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
@@ -406,10 +406,10 @@
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "gzip",
-        "bytes": 7260,
-        "signature": "1f8b0800",
-        "decodedAs": "gzip"
+        "contentEncoding": "",
+        "bytes": 34524,
+        "signature": "3c3f786d",
+        "decodedAs": "identity"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -464,10 +464,10 @@
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "",
-        "bytes": 34368,
-        "signature": "3c3f786d",
-        "decodedAs": "identity"
+        "contentEncoding": "gzip",
+        "bytes": 7308,
+        "signature": "1f8b0800",
+        "decodedAs": "gzip"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -484,6 +484,11 @@
       "feed": "https://news.un.org/feed/subscribe/en/news/topic/humanitarian-aid/feed/rss.xml",
       "status": "available",
       "items": [
+        {
+          "title": "World News in Brief: Heavy rains in Gaza, hunger worsens in Yemen, drone attacks in Sudan",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168951",
+          "publishedAt": "2026-12-07T12:00:00+00:00"
+        },
         {
           "title": "General Assembly reaffirms support for UNRWA and warns against dismantling agency",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168950",
@@ -538,19 +543,14 @@
           "title": "Yemen: WFP scales up emergency aid as conflict fuels hunger and displacement",
           "url": "https://news.un.org/feed/view/en/story/2026/11/1168898",
           "publishedAt": "2026-11-30T12:00:00+00:00"
-        },
-        {
-          "title": "UN relief chief \u2018outraged\u2019 by killing of two MSF workers in Gaza clinic strike",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168896",
-          "publishedAt": "2026-11-29T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "gzip",
-        "bytes": 7122,
-        "signature": "1f8b0800",
-        "decodedAs": "gzip"
+        "contentEncoding": "",
+        "bytes": 34612,
+        "signature": "3c3f786d",
+        "decodedAs": "identity"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -630,10 +630,10 @@
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "gzip",
-        "bytes": 7218,
-        "signature": "1f8b0800",
-        "decodedAs": "gzip"
+        "contentEncoding": "",
+        "bytes": 34922,
+        "signature": "3c3f786d",
+        "decodedAs": "identity"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -787,7 +787,7 @@
       "transport": {
         "contentType": "text/xml",
         "contentEncoding": "",
-        "bytes": 69638,
+        "bytes": 69811,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
