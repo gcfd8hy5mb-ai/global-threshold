@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T23:29:14.777560+00:00",
+  "generatedAt": "2026-12-09T11:08:42.421189+00:00",
   "sources": [
     {
       "id": "geo-osce",
@@ -120,6 +120,11 @@
       "status": "available",
       "items": [
         {
+          "title": "Somalia: Children\u2019s lives on the line as humanitarian funding plummets, UN warns",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168963",
+          "publishedAt": "2026-12-08T12:00:00+00:00"
+        },
+        {
           "title": "Ebola patients treated under gunfire as violence threatens DR Congo response",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168959",
           "publishedAt": "2026-12-08T12:00:00+00:00"
@@ -173,17 +178,12 @@
           "title": "Somalia: Famine risk decreases in Baidoa \u2013 but millions still going hungry",
           "url": "https://news.un.org/feed/view/en/story/2026/11/1168874",
           "publishedAt": "2026-11-25T12:00:00+00:00"
-        },
-        {
-          "title": "DR Congo: Concern for trapped Ebola workers as violence against women and girls deepens",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168865",
-          "publishedAt": "2026-11-24T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 34083,
+        "bytes": 34163,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
@@ -349,6 +349,11 @@
       "status": "available",
       "items": [
         {
+          "title": "Nearly 4 million Syrians return home two years after political transition",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168961",
+          "publishedAt": "2026-12-08T12:00:00+00:00"
+        },
+        {
           "title": "Security Council LIVE: Updates on Iran\u2019s nuclear programme",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168949",
           "publishedAt": "2026-12-07T12:00:00+00:00"
@@ -402,17 +407,12 @@
           "title": "UN relief chief \u2018outraged\u2019 by killing of two MSF workers in Gaza clinic strike",
           "url": "https://news.un.org/feed/view/en/story/2026/11/1168896",
           "publishedAt": "2026-11-29T12:00:00+00:00"
-        },
-        {
-          "title": "T\u00fcrk warns of widening risk of atrocity crimes against Palestinians",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168879",
-          "publishedAt": "2026-11-25T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "gzip",
-        "bytes": 7264,
+        "bytes": 7225,
         "signature": "1f8b0800",
         "decodedAs": "gzip"
       },
@@ -792,7 +792,7 @@
       "transport": {
         "contentType": "text/xml",
         "contentEncoding": "",
-        "bytes": 72398,
+        "bytes": 73398,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
