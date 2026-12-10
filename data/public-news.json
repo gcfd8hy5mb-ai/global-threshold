@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T02:56:11.095465+00:00",
+  "generatedAt": "2026-12-10T19:32:45.013974+00:00",
   "sources": [
     {
       "id": "geo-osce",
@@ -37,6 +37,31 @@
       "status": "available",
       "items": [
         {
+          "title": "Update 379 \u2013 IAEA Director General Statement on Situation in Ukraine",
+          "url": "http://www.iaea.org/newscenter/pressreleases/update-379-iaea-director-general-statement-on-situation-in-ukraine",
+          "publishedAt": "2026-12-10T16:59:10+00:00"
+        },
+        {
+          "title": "Partnership for Nuclear Security: IAEA and EU Train Experts",
+          "url": "http://www.iaea.org/newscenter/news/partnership-for-nuclear-security-iaea-and-eu-train-experts",
+          "publishedAt": "2026-12-10T15:34:28+00:00"
+        },
+        {
+          "title": "Young People Talk Nuclear Careers with the IAEA at UN Youth Townhall",
+          "url": "http://www.iaea.org/newscenter/news/young-people-talk-nuclear-careers-with-the-iaea-at-un-youth-townhall",
+          "publishedAt": "2026-12-10T13:59:53+00:00"
+        },
+        {
+          "title": "IAEA Concludes Operational Safety Review at France\u2019s Saint-Laurent Nuclear Power Plant",
+          "url": "http://www.iaea.org/newscenter/pressreleases/iaea-concludes-operational-safety-review-at-frances-saint-laurent-nuclear-power-plant",
+          "publishedAt": "2026-12-10T13:08:45+00:00"
+        },
+        {
+          "title": "Nuclear Science Supports Safer Food and Trade Across Africa",
+          "url": "http://www.iaea.org/newscenter/news/nuclear-science-supports-safer-food-and-trade-across-africa",
+          "publishedAt": "2026-12-10T10:24:55+00:00"
+        },
+        {
           "title": "IAEA Reviews Progress in Nuclear Safety Culture in Spain",
           "url": "http://www.iaea.org/newscenter/news/iaea-reviews-progress-in-nuclear-safety-culture-in-spain",
           "publishedAt": "2026-12-08T07:22:40+00:00"
@@ -70,37 +95,12 @@
           "title": "Women in Nuclear: China Hosts IAEA Lise Meitner Programme",
           "url": "http://www.iaea.org/newscenter/news/women-in-nuclear-china-hosts-iaea-lise-meitner-programme",
           "publishedAt": "2026-12-02T12:30:00+00:00"
-        },
-        {
-          "title": "Young Professionals Gain Hands-On Experience through Intercontinental Nuclear Institute",
-          "url": "http://www.iaea.org/newscenter/news/young-professionals-gain-hands-on-experience-through-intercontinental-nuclear-institute",
-          "publishedAt": "2026-12-02T12:07:20+00:00"
-        },
-        {
-          "title": "IAEA Nuclear and Radiological Safety Leadership School Held at Nuclear Plant in China",
-          "url": "http://www.iaea.org/newscenter/news/iaea-nuclear-and-radiological-safety-leadership-school-held-at-nuclear-plant-in-china",
-          "publishedAt": "2026-12-02T10:21:59+00:00"
-        },
-        {
-          "title": "IAEA Uses Nuclear Science to Assess Nepal\u2019s Water Resources After Devastating Floods",
-          "url": "http://www.iaea.org/newscenter/pressreleases/iaea-uses-nuclear-science-to-assess-nepals-water-resources-after-devastating-floods",
-          "publishedAt": "2026-12-02T09:39:50+00:00"
-        },
-        {
-          "title": "Protecting Gal\u00e1pagos Marine Life with Nuclear Science",
-          "url": "http://www.iaea.org/newscenter/news/protecting-galapagos-marine-life-with-nuclear-science",
-          "publishedAt": "2026-12-01T13:30:58+00:00"
-        },
-        {
-          "title": "IAEA ATLAS Initiative Holds First Steering Committee Meeting amid Strong International Participation",
-          "url": "http://www.iaea.org/newscenter/pressreleases/iaea-atlas-initiative-holds-first-steering-committee-meeting-amid-strong-international-participation",
-          "publishedAt": "2026-12-01T09:39:09+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 128423,
+        "bytes": 128378,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
@@ -119,6 +119,16 @@
       "feed": "https://news.un.org/feed/subscribe/en/news/region/africa/feed/rss.xml",
       "status": "available",
       "items": [
+        {
+          "title": "South Sudan: Record 8.7 million face severe hunger as famine risk looms in five counties",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168980",
+          "publishedAt": "2026-12-10T12:00:00+00:00"
+        },
+        {
+          "title": "\u2018You can be anyone you want to be\u2019: Forced to marry at 14, Malawian woman reclaims her future",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168960",
+          "publishedAt": "2026-12-10T12:00:00+00:00"
+        },
         {
           "title": "Humanitarian truce needed in DRC to contain Ebola, WHO warns",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168970",
@@ -168,22 +178,12 @@
           "title": "UN condemns drone strike on humanitarian guesthouse in Sudan",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168923",
           "publishedAt": "2026-12-03T12:00:00+00:00"
-        },
-        {
-          "title": "Horn of Africa: 'Famine is never inevitable,' Guterres warns, calling for swift action",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168919",
-          "publishedAt": "2026-12-02T12:00:00+00:00"
-        },
-        {
-          "title": "New West Africa sea tragedy believed to leave more than 100 dead",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168916",
-          "publishedAt": "2026-12-02T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 34163,
+        "bytes": 34209,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
@@ -202,6 +202,16 @@
       "feed": "https://news.un.org/feed/subscribe/en/news/region/asia-pacific/feed/rss.xml",
       "status": "available",
       "items": [
+        {
+          "title": "Security Council LIVE: Afghanistan in the spotlight",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168975",
+          "publishedAt": "2026-12-10T12:00:00+00:00"
+        },
+        {
+          "title": "Myanmar: Families turn to opium cultivation as poverty and displacement deepen",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168973",
+          "publishedAt": "2026-12-10T12:00:00+00:00"
+        },
         {
           "title": "Live: Myanmar crisis in the spotlight",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168947",
@@ -255,10 +265,10 @@
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "gzip",
-        "bytes": 7217,
-        "signature": "1f8b0800",
-        "decodedAs": "gzip"
+        "contentEncoding": "",
+        "bytes": 34138,
+        "signature": "3c3f786d",
+        "decodedAs": "identity"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -275,6 +285,11 @@
       "feed": "https://news.un.org/feed/subscribe/en/news/region/europe/feed/rss.xml",
       "status": "available",
       "items": [
+        {
+          "title": "Civilian harm in Ukraine at highest level since early 2022, new report finds",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168969",
+          "publishedAt": "2026-12-09T12:00:00+00:00"
+        },
         {
           "title": "Drone strikes force children underground as Ukraine enters \u2018deadliest winter\u2019",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168957",
@@ -323,10 +338,10 @@
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "",
-        "bytes": 34398,
-        "signature": "3c3f786d",
-        "decodedAs": "identity"
+        "contentEncoding": "gzip",
+        "bytes": 7082,
+        "signature": "1f8b0800",
+        "decodedAs": "gzip"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -485,6 +500,21 @@
       "status": "available",
       "items": [
         {
+          "title": "South Sudan: Record 8.7 million face severe hunger as famine risk looms in five counties",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168980",
+          "publishedAt": "2026-12-10T12:00:00+00:00"
+        },
+        {
+          "title": "\u2018Stand with children\u2019: UNICEF launches $7.63 billion appeal for 2027",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168972",
+          "publishedAt": "2026-12-10T12:00:00+00:00"
+        },
+        {
+          "title": "World News in Brief: $2 billion appeal for Myanmar, Blue Nile displacement doubles in Sudan, pregnant women at risk in Yemen",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168971",
+          "publishedAt": "2026-12-09T12:00:00+00:00"
+        },
+        {
           "title": "Somalia: Children\u2019s lives on the line as humanitarian funding plummets, UN warns",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168963",
           "publishedAt": "2026-12-08T12:00:00+00:00"
@@ -528,29 +558,14 @@
           "title": "UN condemns drone strike on humanitarian guesthouse in Sudan",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168923",
           "publishedAt": "2026-12-03T12:00:00+00:00"
-        },
-        {
-          "title": "Horn of Africa: 'Famine is never inevitable,' Guterres warns, calling for swift action",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168919",
-          "publishedAt": "2026-12-02T12:00:00+00:00"
-        },
-        {
-          "title": "Security Council LIVE: Yemen\u2019s renewed war drives record hunger and mass displacement",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168917",
-          "publishedAt": "2026-12-02T12:00:00+00:00"
-        },
-        {
-          "title": "Record 1.5 million displaced in Haiti, UN migration agency reports",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168907",
-          "publishedAt": "2026-12-01T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "gzip",
-        "bytes": 7099,
-        "signature": "1f8b0800",
-        "decodedAs": "gzip"
+        "contentEncoding": "",
+        "bytes": 34664,
+        "signature": "3c3f786d",
+        "decodedAs": "identity"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -567,6 +582,16 @@
       "feed": "https://news.un.org/feed/subscribe/en/news/topic/peace-and-security/feed/rss.xml",
       "status": "available",
       "items": [
+        {
+          "title": "Security Council LIVE: Afghanistan in the spotlight",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168975",
+          "publishedAt": "2026-12-10T12:00:00+00:00"
+        },
+        {
+          "title": "Humanitarian truce needed in DRC to contain Ebola, WHO warns",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168970",
+          "publishedAt": "2026-12-09T12:00:00+00:00"
+        },
         {
           "title": "Civilian harm in Ukraine at highest level since early 2022, new report finds",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168969",
@@ -616,22 +641,12 @@
           "title": "DR Congo: UN Commission calls for urgent action to protect civilians amid renewed violence",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168945",
           "publishedAt": "2026-12-07T12:00:00+00:00"
-        },
-        {
-          "title": "Guterres: International humanitarian law under serious attack worldwide",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168944",
-          "publishedAt": "2026-12-07T12:00:00+00:00"
-        },
-        {
-          "title": "\u2018Paralysed\u2019 Security Council stalls UN chief selection",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168937",
-          "publishedAt": "2026-12-05T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 35103,
+        "bytes": 35142,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
@@ -650,6 +665,11 @@
       "feed": "https://www.justice.gov/news/rss?field_component=361&field_topic%5B0%5D=25321&field_topic%5B1%5D=44971&field_topic%5B2%5D=44956&field_topic%5B3%5D=7881&field_topic%5B4%5D=44951&field_topic%5B5%5D=45186&require_all=0&search_api_language=en&show_public_archived=0&type%5B0%5D=press_release&type%5B1%5D=speech&type%5B2%5D=youtube_video",
       "status": "available",
       "items": [
+        {
+          "title": "Ecuadorian-U.S. Dual Citizen Charged in the United States for Providing Defense Services to the Chinese Military and Engaging in Money Laundering",
+          "url": "https://www.justice.gov/opa/pr/ecuadorian-us-dual-citizen-charged-united-states-providing-defense-services-chinese-military",
+          "publishedAt": "2026-12-10T12:00:00+00:00"
+        },
         {
           "title": "Three Defendants Charged in Superseding Indictment with Conspiring to Divert U.S. Technology to China",
           "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
@@ -704,17 +724,12 @@
           "title": "ISIS Supporter Sentenced to 15 Years in Prison for Concealing His Role in Creating and Disseminating Terrorist Propaganda Via Social Media",
           "url": "https://www.justice.gov/opa/pr/isis-supporter-sentenced-15-years-prison-concealing-his-role-creating-and-disseminating-0",
           "publishedAt": "2026-11-23T12:00:00+00:00"
-        },
-        {
-          "title": "Indian National Sentenced to Over 19 Years in Prison for Plotting to Assassinate U.S. Citizen In New York City",
-          "url": "https://www.justice.gov/opa/pr/indian-national-sentenced-over-19-years-prison-plotting-assassinate-us-citizen-new-york-city",
-          "publishedAt": "2026-11-20T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 22266,
+        "bytes": 22447,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
@@ -733,6 +748,11 @@
       "feed": "https://www.wto.org/library/rss/latest_news_e.xml",
       "status": "available",
       "items": [
+        {
+          "title": "WTO Secretariat launches new web portal for annual compilation of key WTO decisions, reports",
+          "url": "https://www.wto.org/english/news_e/news26_e/publ_10dec26_582_e.htm",
+          "publishedAt": "2026-12-10T00:00:00+00:00"
+        },
         {
           "title": "Trade Policy Review: European Union",
           "url": "https://www.wto.org/english/tratop_e/tpr_e/tpr_eec_08dec26_e.htm",
@@ -777,17 +797,12 @@
           "title": "Germany contributes EUR 150,000 to promote safe agricultural trade in developing countries",
           "url": "https://www.wto.org/english/news_e/pres26_e/pr999_569_e.htm",
           "publishedAt": "2026-11-30T00:00:00+00:00"
-        },
-        {
-          "title": "Director-General urges members to turn engagement into results ahead of next Ministerial",
-          "url": "https://www.wto.org/english/news_e/news26_e/tnc_30nov26_570_e.htm",
-          "publishedAt": "2026-11-30T00:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "text/xml",
         "contentEncoding": "",
-        "bytes": 76353,
+        "bytes": 69189,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
