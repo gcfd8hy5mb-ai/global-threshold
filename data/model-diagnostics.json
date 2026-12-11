@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-10T15:26:32.768Z",
-  "snapshotAt": "2026-12-10T01:35:21.043506+00:00",
+  "generatedAt": "2026-12-11T16:28:57.428Z",
+  "snapshotAt": "2026-12-11T04:30:38.162420+00:00",
   "method": "retrospective-revised-observations-v1",
   "limitations": "Observation-date alignment only. Publication delays and revisions are not reconstructed. Scores are exploratory diagnostics, not forecasts, probabilities, or predictive validation.",
   "coverage": [
     {
       "id": "CPIAUCNS",
-      "count": 117,
+      "count": 118,
       "first": "2016-12-01",
-      "last": "2026-09-01",
+      "last": "2026-11-01",
       "status": "available"
     },
     {
@@ -27,16 +27,16 @@
     },
     {
       "id": "DFF",
-      "count": 3674,
+      "count": 3675,
       "first": "2016-11-17",
-      "last": "2026-12-08",
+      "last": "2026-12-09",
       "status": "available"
     },
     {
       "id": "DGS10",
-      "count": 2514,
+      "count": 2515,
       "first": "2016-11-17",
-      "last": "2026-12-09",
+      "last": "2026-12-10",
       "status": "available"
     },
     {
@@ -69,16 +69,16 @@
     },
     {
       "id": "DGS2",
-      "count": 2514,
+      "count": 2515,
       "first": "2016-11-17",
-      "last": "2026-12-09",
+      "last": "2026-12-10",
       "status": "available"
     },
     {
       "id": "DGS3MO",
-      "count": 2514,
+      "count": 2515,
       "first": "2016-11-17",
-      "last": "2026-12-09",
+      "last": "2026-12-10",
       "status": "available"
     },
     {
@@ -97,7 +97,7 @@
     }
   ],
   "economic": {
-    "attempted": 117,
+    "attempted": 118,
     "calculated": 116,
     "first": "2017-01-01",
     "last": "2026-09-01",
