@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T19:32:45.013974+00:00",
+  "generatedAt": "2026-12-11T10:09:15.238704+00:00",
   "sources": [
     {
       "id": "geo-osce",
@@ -100,7 +100,7 @@
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 128378,
+        "bytes": 128388,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
@@ -266,7 +266,7 @@
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 34138,
+        "bytes": 34135,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
@@ -338,10 +338,10 @@
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "gzip",
-        "bytes": 7082,
-        "signature": "1f8b0800",
-        "decodedAs": "gzip"
+        "contentEncoding": "",
+        "bytes": 34407,
+        "signature": "3c3f786d",
+        "decodedAs": "identity"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -562,10 +562,10 @@
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "",
-        "bytes": 34664,
-        "signature": "3c3f786d",
-        "decodedAs": "identity"
+        "contentEncoding": "gzip",
+        "bytes": 7075,
+        "signature": "1f8b0800",
+        "decodedAs": "gzip"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -582,6 +582,11 @@
       "feed": "https://news.un.org/feed/subscribe/en/news/topic/peace-and-security/feed/rss.xml",
       "status": "available",
       "items": [
+        {
+          "title": "\u2018The issue is political\u2019: UN ready to help move critical goods across Black Sea, says UNOPS chief",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168983",
+          "publishedAt": "2026-12-10T12:00:00+00:00"
+        },
         {
           "title": "Security Council LIVE: Afghanistan in the spotlight",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168975",
@@ -636,17 +641,12 @@
           "title": "Live: Myanmar crisis in the spotlight",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168947",
           "publishedAt": "2026-12-07T12:00:00+00:00"
-        },
-        {
-          "title": "DR Congo: UN Commission calls for urgent action to protect civilians amid renewed violence",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168945",
-          "publishedAt": "2026-12-07T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 35142,
+        "bytes": 35157,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
@@ -665,6 +665,26 @@
       "feed": "https://www.justice.gov/news/rss?field_component=361&field_topic%5B0%5D=25321&field_topic%5B1%5D=44971&field_topic%5B2%5D=44956&field_topic%5B3%5D=7881&field_topic%5B4%5D=44951&field_topic%5B5%5D=45186&require_all=0&search_api_language=en&show_public_archived=0&type%5B0%5D=press_release&type%5B1%5D=speech&type%5B2%5D=youtube_video",
       "status": "available",
       "items": [
+        {
+          "title": "Former U.S. Army Soldier Sentenced for an Espionage Act Conspiracy to Obtain and Transmit National Defense Information to the People\u2019s Republic of China",
+          "url": "https://www.justice.gov/usao-or/pr/former-us-army-soldier-sentenced-espionage-act-conspiracy-obtain-and-transmit-national",
+          "publishedAt": "2026-12-10T12:00:00+00:00"
+        },
+        {
+          "title": "Former U.S. Army Soldier Sentenced For Espionage Act Conspiracy to Obtain and Transmit National Defense Information to the People\u2019s Republic of China",
+          "url": "https://www.justice.gov/opa/pr/former-us-army-soldier-sentenced-espionage-act-conspiracy-obtain-and-transmit-national",
+          "publishedAt": "2026-12-10T12:00:00+00:00"
+        },
+        {
+          "title": "Cameroonian National Pleads Guilty to Providing Material Support for Conspiracy to Murder, Maim, and Kidnap Individuals in Cameroon",
+          "url": "https://www.justice.gov/usao-md/pr/cameroonian-national-pleads-guilty-providing-material-support-conspiracy-murder-maim-and",
+          "publishedAt": "2026-12-10T12:00:00+00:00"
+        },
+        {
+          "title": "New Jersey Man Convicted of Terrorism Offenses Related to His Attempted Murder of Salman Rushdie Sentenced to 30 Years in Prison",
+          "url": "https://www.justice.gov/opa/pr/new-jersey-man-convicted-terrorism-offenses-related-his-attempted-murder-salman-rushdie",
+          "publishedAt": "2026-12-10T12:00:00+00:00"
+        },
         {
           "title": "Ecuadorian-U.S. Dual Citizen Charged in the United States for Providing Defense Services to the Chinese Military and Engaging in Money Laundering",
           "url": "https://www.justice.gov/opa/pr/ecuadorian-us-dual-citizen-charged-united-states-providing-defense-services-chinese-military",
@@ -704,32 +724,12 @@
           "title": "Chinese Tech Giant Huawei and Subsidiaries Convicted of Sanctions Violations, Fraud, Conspiracy to Steal Trade Secrets, and Money Laundering",
           "url": "https://www.justice.gov/opa/pr/chinese-tech-giant-huawei-and-subsidiaries-convicted-sanctions-violations-fraud-conspiracy",
           "publishedAt": "2026-11-24T12:00:00+00:00"
-        },
-        {
-          "title": "Russian National Pleads Guilty to Evading Economic Sanctions on Russia",
-          "url": "https://www.justice.gov/usao-ndny/pr/russian-national-pleads-guilty-evading-economic-sanctions-russia",
-          "publishedAt": "2026-11-24T12:00:00+00:00"
-        },
-        {
-          "title": "Active-Duty U.S. Army Sergeant Pleads Guilty in Conspiracy to Gather and Transfer National Defense Information",
-          "url": "https://www.justice.gov/opa/pr/active-duty-us-army-sergeant-pleads-guilty-conspiracy-gather-and-transfer-national-defense",
-          "publishedAt": "2026-11-24T12:00:00+00:00"
-        },
-        {
-          "title": "United States Files Action to Recover More Than $1 Billion in Cryptocurrency Assets Stolen by North Korean Cyber Actors in Binance Hack",
-          "url": "https://www.justice.gov/opa/pr/united-states-files-action-recover-more-1-billion-cryptocurrency-assets-stolen-north-korean",
-          "publishedAt": "2026-11-23T12:00:00+00:00"
-        },
-        {
-          "title": "ISIS Supporter Sentenced to 15 Years in Prison for Concealing His Role in Creating and Disseminating Terrorist Propaganda Via Social Media",
-          "url": "https://www.justice.gov/opa/pr/isis-supporter-sentenced-15-years-prison-concealing-his-role-creating-and-disseminating-0",
-          "publishedAt": "2026-11-23T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 22447,
+        "bytes": 22173,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
