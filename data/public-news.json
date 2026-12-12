@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T10:09:15.238704+00:00",
+  "generatedAt": "2026-12-12T05:47:41.865852+00:00",
   "sources": [
     {
       "id": "geo-osce",
@@ -36,6 +36,21 @@
       "feed": "https://www.iaea.org/feeds/news",
       "status": "available",
       "items": [
+        {
+          "title": "Japan\u2019s ALPS-Treated Water Discharge Continues to Comply with International Safety Standards, IAEA Task Force Mission Confirms",
+          "url": "http://www.iaea.org/newscenter/pressreleases/japans-alps-treated-water-discharge-continues-to-comply-with-international-safety-standards-iaea-task-force-mission-confirms",
+          "publishedAt": "2026-12-11T15:50:00+00:00"
+        },
+        {
+          "title": "IAEA Sees Commitment to Operational Safety at Russian Federation's Novovoronezh Nuclear Power Plant",
+          "url": "http://www.iaea.org/newscenter/pressreleases/iaea-sees-commitment-to-operational-safety-at-russian-federations-novovoronezh-nuclear-power-plant",
+          "publishedAt": "2026-12-11T15:30:00+00:00"
+        },
+        {
+          "title": "IAEA Mission to Indonesia Finds Sustained Commitment to Strengthening Nuclear Security",
+          "url": "http://www.iaea.org/newscenter/pressreleases/iaea-mission-to-indonesia-finds-sustained-commitment-to-strengthening-nuclear-security",
+          "publishedAt": "2026-12-11T12:19:43+00:00"
+        },
         {
           "title": "Update 379 \u2013 IAEA Director General Statement on Situation in Ukraine",
           "url": "http://www.iaea.org/newscenter/pressreleases/update-379-iaea-director-general-statement-on-situation-in-ukraine",
@@ -80,27 +95,12 @@
           "title": "IAEA Course Advances Lung and Prostate Cancer Care",
           "url": "http://www.iaea.org/newscenter/news/iaea-course-advances-lung-and-prostate-cancer-care",
           "publishedAt": "2026-12-04T08:02:46+00:00"
-        },
-        {
-          "title": "IAEA Mission says Italy is Committed to Improving Regulatory Framework for Nuclear and Radiation Safety",
-          "url": "http://www.iaea.org/newscenter/pressreleases/iaea-mission-says-italy-is-committed-to-improving-regulatory-framework-for-nuclear-and-radiation-safety",
-          "publishedAt": "2026-12-03T05:55:18+00:00"
-        },
-        {
-          "title": "New IAEA Agreement with Copenhagen Atomics Aims to Strengthen Knowledge on Molten Salt Reactor Technology",
-          "url": "http://www.iaea.org/newscenter/news/new-iaea-agreement-with-copenhagen-atomics-aims-to-strengthen-knowledge-on-molten-salt-reactor-technology",
-          "publishedAt": "2026-12-02T13:36:24+00:00"
-        },
-        {
-          "title": "Women in Nuclear: China Hosts IAEA Lise Meitner Programme",
-          "url": "http://www.iaea.org/newscenter/news/women-in-nuclear-china-hosts-iaea-lise-meitner-programme",
-          "publishedAt": "2026-12-02T12:30:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 128388,
+        "bytes": 128489,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
@@ -119,6 +119,16 @@
       "feed": "https://news.un.org/feed/subscribe/en/news/region/africa/feed/rss.xml",
       "status": "available",
       "items": [
+        {
+          "title": "DR Congo: Ebola cases top 13,000 as fighting hampers response",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168991",
+          "publishedAt": "2026-12-11T12:00:00+00:00"
+        },
+        {
+          "title": "Security Council LIVE: Armed violence wreaking havoc in Central Africa",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168985",
+          "publishedAt": "2026-12-11T12:00:00+00:00"
+        },
         {
           "title": "South Sudan: Record 8.7 million face severe hunger as famine risk looms in five counties",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168980",
@@ -168,22 +178,12 @@
           "title": "Deadly fighting derails Ebola response in DR Congo",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168941",
           "publishedAt": "2026-12-06T12:00:00+00:00"
-        },
-        {
-          "title": "Somalia: Suspected cholera cases surge as El Ni\u00f1o floods deepen health crisis",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168932",
-          "publishedAt": "2026-12-04T12:00:00+00:00"
-        },
-        {
-          "title": "UN condemns drone strike on humanitarian guesthouse in Sudan",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168923",
-          "publishedAt": "2026-12-03T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 34209,
+        "bytes": 34163,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
@@ -286,6 +286,11 @@
       "status": "available",
       "items": [
         {
+          "title": "\u2018The issue is political\u2019: UN ready to help move critical goods across Black Sea, says UNOPS chief",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168983",
+          "publishedAt": "2026-12-10T12:00:00+00:00"
+        },
+        {
           "title": "Civilian harm in Ukraine at highest level since early 2022, new report finds",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168969",
           "publishedAt": "2026-12-09T12:00:00+00:00"
@@ -338,10 +343,10 @@
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "",
-        "bytes": 34407,
-        "signature": "3c3f786d",
-        "decodedAs": "identity"
+        "contentEncoding": "gzip",
+        "bytes": 7141,
+        "signature": "1f8b0800",
+        "decodedAs": "gzip"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -422,7 +427,7 @@
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 34520,
+        "bytes": 34523,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
@@ -500,6 +505,21 @@
       "status": "available",
       "items": [
         {
+          "title": "Ukraine: WHO delivers trauma kits amid spike in casualties",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168984",
+          "publishedAt": "2026-12-11T12:00:00+00:00"
+        },
+        {
+          "title": "\u2018The issue is political\u2019: UN ready to help move critical goods across Black Sea, says UNOPS chief",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168983",
+          "publishedAt": "2026-12-10T12:00:00+00:00"
+        },
+        {
+          "title": "World News in Brief: Deadly floods in Gaza, human rights under attack, famine risk in Yemen",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168981",
+          "publishedAt": "2026-12-10T12:00:00+00:00"
+        },
+        {
           "title": "South Sudan: Record 8.7 million face severe hunger as famine risk looms in five counties",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168980",
           "publishedAt": "2026-12-10T12:00:00+00:00"
@@ -543,27 +563,12 @@
           "title": "\u2018We\u2019re short of scale\u2019: UN food agency seeks nearly $3 billion to help 80 million people produce their own food",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168936",
           "publishedAt": "2026-12-04T12:00:00+00:00"
-        },
-        {
-          "title": "Born amid the floods of Gaza: UN calls for removal of aid barriers",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168930",
-          "publishedAt": "2026-12-04T12:00:00+00:00"
-        },
-        {
-          "title": "Gaza floods claim child\u2019s life as UN raises alarm over killing of Palestinian grandfather in West Bank",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168928",
-          "publishedAt": "2026-12-03T12:00:00+00:00"
-        },
-        {
-          "title": "UN condemns drone strike on humanitarian guesthouse in Sudan",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168923",
-          "publishedAt": "2026-12-03T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "gzip",
-        "bytes": 7075,
+        "bytes": 7077,
         "signature": "1f8b0800",
         "decodedAs": "gzip"
       },
@@ -582,6 +587,21 @@
       "feed": "https://news.un.org/feed/subscribe/en/news/topic/peace-and-security/feed/rss.xml",
       "status": "available",
       "items": [
+        {
+          "title": "World News in Brief: Violence escalates in Haiti, X, three-digit global health spending inequality, UN human rights experts under attack",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168993",
+          "publishedAt": "2026-12-11T12:00:00+00:00"
+        },
+        {
+          "title": "Security Council LIVE: Syria\u2019s fragile progress",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168990",
+          "publishedAt": "2026-12-11T12:00:00+00:00"
+        },
+        {
+          "title": "Security Council LIVE: Armed violence wreaking havoc in Central Africa",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168985",
+          "publishedAt": "2026-12-11T12:00:00+00:00"
+        },
         {
           "title": "\u2018The issue is political\u2019: UN ready to help move critical goods across Black Sea, says UNOPS chief",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168983",
@@ -626,29 +646,14 @@
           "title": "Drone strikes force children underground as Ukraine enters \u2018deadliest winter\u2019",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168957",
           "publishedAt": "2026-12-08T12:00:00+00:00"
-        },
-        {
-          "title": "Security Council LIVE: Updates on Iran\u2019s nuclear programme",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168949",
-          "publishedAt": "2026-12-07T12:00:00+00:00"
-        },
-        {
-          "title": "General Assembly reaffirms support for UNRWA and warns against dismantling agency",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168950",
-          "publishedAt": "2026-12-07T12:00:00+00:00"
-        },
-        {
-          "title": "Live: Myanmar crisis in the spotlight",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168947",
-          "publishedAt": "2026-12-07T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "",
-        "bytes": 35157,
-        "signature": "3c3f786d",
-        "decodedAs": "identity"
+        "contentEncoding": "gzip",
+        "bytes": 7206,
+        "signature": "1f8b0800",
+        "decodedAs": "gzip"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -665,6 +670,11 @@
       "feed": "https://www.justice.gov/news/rss?field_component=361&field_topic%5B0%5D=25321&field_topic%5B1%5D=44971&field_topic%5B2%5D=44956&field_topic%5B3%5D=7881&field_topic%5B4%5D=44951&field_topic%5B5%5D=45186&require_all=0&search_api_language=en&show_public_archived=0&type%5B0%5D=press_release&type%5B1%5D=speech&type%5B2%5D=youtube_video",
       "status": "available",
       "items": [
+        {
+          "title": "Northeast Georgia Resident Charged in 15-Count Indictment Alleging Financial Support of ISIS-Associated Individuals and Groups",
+          "url": "https://www.justice.gov/usao-mdga/pr/northeast-georgia-resident-charged-15-count-indictment-alleging-financial-support-isis",
+          "publishedAt": "2026-12-10T12:00:00+00:00"
+        },
         {
           "title": "Former U.S. Army Soldier Sentenced for an Espionage Act Conspiracy to Obtain and Transmit National Defense Information to the People\u2019s Republic of China",
           "url": "https://www.justice.gov/usao-or/pr/former-us-army-soldier-sentenced-espionage-act-conspiracy-obtain-and-transmit-national",
@@ -719,17 +729,12 @@
           "title": "Chinese \u2018Businesswoman\u2019 Indicted on Charges of Acting as a Foreign Agent and Making False Statements to Federal Agencies",
           "url": "https://www.justice.gov/opa/pr/chinese-businesswoman-indicted-charges-acting-foreign-agent-and-making-false-statements",
           "publishedAt": "2026-12-01T12:00:00+00:00"
-        },
-        {
-          "title": "Chinese Tech Giant Huawei and Subsidiaries Convicted of Sanctions Violations, Fraud, Conspiracy to Steal Trade Secrets, and Money Laundering",
-          "url": "https://www.justice.gov/opa/pr/chinese-tech-giant-huawei-and-subsidiaries-convicted-sanctions-violations-fraud-conspiracy",
-          "publishedAt": "2026-11-24T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 22173,
+        "bytes": 22195,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
@@ -748,6 +753,11 @@
       "feed": "https://www.wto.org/library/rss/latest_news_e.xml",
       "status": "available",
       "items": [
+        {
+          "title": "Barometer signals resilient goods trade through the end of 2026",
+          "url": "https://www.wto.org/english/news_e/news26_e/wtoi_11dec26_584_e.htm",
+          "publishedAt": "2026-12-11T00:00:00+00:00"
+        },
         {
           "title": "WTO Secretariat launches new web portal for annual compilation of key WTO decisions, reports",
           "url": "https://www.wto.org/english/news_e/news26_e/publ_10dec26_582_e.htm",
@@ -792,17 +802,12 @@
           "title": "Services bodies discuss digital payments, LDC participation and trade trends",
           "url": "https://www.wto.org/english/news_e/news26_e/serv_30nov26_578_e.htm",
           "publishedAt": "2026-11-30T00:00:00+00:00"
-        },
-        {
-          "title": "Germany contributes EUR 150,000 to promote safe agricultural trade in developing countries",
-          "url": "https://www.wto.org/english/news_e/pres26_e/pr999_569_e.htm",
-          "publishedAt": "2026-11-30T00:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "text/xml",
         "contentEncoding": "",
-        "bytes": 69189,
+        "bytes": 69711,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
