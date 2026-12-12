@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T05:47:41.865852+00:00",
+  "generatedAt": "2026-12-12T23:59:20.843228+00:00",
   "sources": [
     {
       "id": "geo-osce",
@@ -343,10 +343,10 @@
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "gzip",
-        "bytes": 7141,
-        "signature": "1f8b0800",
-        "decodedAs": "gzip"
+        "contentEncoding": "",
+        "bytes": 34475,
+        "signature": "3c3f786d",
+        "decodedAs": "identity"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -363,6 +363,16 @@
       "feed": "https://news.un.org/feed/subscribe/en/news/region/middle-east/feed/rss.xml",
       "status": "available",
       "items": [
+        {
+          "title": "Bringing war-torn Gaza\u2019s historic Firas Market back to life",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168987",
+          "publishedAt": "2026-12-12T12:00:00+00:00"
+        },
+        {
+          "title": "Security Council LIVE: Syria\u2019s fragile progress",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168990",
+          "publishedAt": "2026-12-11T12:00:00+00:00"
+        },
         {
           "title": "Nearly 4 million Syrians return home two years after political transition",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168961",
@@ -412,24 +422,14 @@
           "title": "Lebanon: UN's T\u00fcrk urges accountability for Israel \u2018crimes against humanity\u2019",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168906",
           "publishedAt": "2026-12-01T12:00:00+00:00"
-        },
-        {
-          "title": "Yemen: WFP scales up emergency aid as conflict fuels hunger and displacement",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168898",
-          "publishedAt": "2026-11-30T12:00:00+00:00"
-        },
-        {
-          "title": "UN relief chief \u2018outraged\u2019 by killing of two MSF workers in Gaza clinic strike",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168896",
-          "publishedAt": "2026-11-29T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "",
-        "bytes": 34523,
-        "signature": "3c3f786d",
-        "decodedAs": "identity"
+        "contentEncoding": "gzip",
+        "bytes": 7142,
+        "signature": "1f8b0800",
+        "decodedAs": "gzip"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -475,11 +475,6 @@
           "title": "When the rains fail: Preparing for drought in Central America",
           "url": "https://news.un.org/feed/view/en/story/2026/11/1168776",
           "publishedAt": "2026-11-14T12:00:00+00:00"
-        },
-        {
-          "title": "Haiti: More than 1,000 killed between July and September, UN report reveals",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168789",
-          "publishedAt": "2026-11-12T12:00:00+00:00"
         }
       ],
       "transport": {
@@ -504,6 +499,11 @@
       "feed": "https://news.un.org/feed/subscribe/en/news/topic/humanitarian-aid/feed/rss.xml",
       "status": "available",
       "items": [
+        {
+          "title": "World News in Brief: Violence escalates in Haiti, X, three-digit global health spending inequality, UN human rights experts under attack",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168993",
+          "publishedAt": "2026-12-11T12:00:00+00:00"
+        },
         {
           "title": "Ukraine: WHO delivers trauma kits amid spike in casualties",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168984",
@@ -558,17 +558,12 @@
           "title": "Humanitarians seek $37 billion for aid operations in 2027",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168943",
           "publishedAt": "2026-12-07T12:00:00+00:00"
-        },
-        {
-          "title": "\u2018We\u2019re short of scale\u2019: UN food agency seeks nearly $3 billion to help 80 million people produce their own food",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168936",
-          "publishedAt": "2026-12-04T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "gzip",
-        "bytes": 7077,
+        "bytes": 7142,
         "signature": "1f8b0800",
         "decodedAs": "gzip"
       },
@@ -651,7 +646,7 @@
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "gzip",
-        "bytes": 7206,
+        "bytes": 7213,
         "signature": "1f8b0800",
         "decodedAs": "gzip"
       },
