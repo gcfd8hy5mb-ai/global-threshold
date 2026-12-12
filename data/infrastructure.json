@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-11T23:56:01.099546+00:00",
+  "generatedAt": "2026-12-12T15:04:45.021470+00:00",
   "aviation": {
     "status": "available",
-    "sourceUpdated": "Fri Dec 11 23:55:45 2026 GMT",
+    "sourceUpdated": "Sat Dec 12 15:04:31 2026 GMT",
     "categories": [
       {
         "label": "Airport Closures",
-        "reportedEntries": 8
+        "reportedEntries": 7
       },
       {
         "label": "Ground Stop Programs",
