@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-13T14:30:17.700Z",
-  "snapshotAt": "2026-12-13T03:02:25.938809+00:00",
+  "generatedAt": "2026-12-14T15:45:29.470Z",
+  "snapshotAt": "2026-12-14T02:33:08.546148+00:00",
   "method": "retrospective-revised-observations-v1",
   "limitations": "Observation-date alignment only. Publication delays and revisions are not reconstructed. Scores are exploratory diagnostics, not forecasts, probabilities, or predictive validation.",
   "coverage": [
