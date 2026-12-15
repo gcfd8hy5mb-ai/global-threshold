@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T06:22:41.230304+00:00",
+  "generatedAt": "2026-12-15T04:59:07.612002+00:00",
   "sources": [
     {
       "id": "geo-osce",
@@ -37,6 +37,31 @@
       "status": "available",
       "items": [
         {
+          "title": "IAEA Partnership with First Lady Melania Trump Initiative to Advance Nuclear Technology Education for Peaceful Purposes",
+          "url": "http://www.iaea.org/newscenter/pressreleases/iaea-partnership-with-first-lady-melania-trump-initiative-to-advance-nuclear-technology-education-for-peaceful-purposes",
+          "publishedAt": "2026-12-14T17:00:51+00:00"
+        },
+        {
+          "title": "IAEA Safety Mission Sees Progress at Hungary\u2019s Paks Nuclear Power Plant, Encourages Continued Improvement",
+          "url": "http://www.iaea.org/newscenter/pressreleases/iaea-safety-mission-sees-progress-at-hungarys-paks-nuclear-power-plant-encourages-continued-improvement",
+          "publishedAt": "2026-12-14T14:46:29+00:00"
+        },
+        {
+          "title": "Can Nuclear Science Help Flood-hit Nepal Find Clean Water?",
+          "url": "http://www.iaea.org/newscenter/multimedia/videos/can-nuclear-science-help-flood-hit-nepal-find-clean-water",
+          "publishedAt": "2026-12-14T09:04:14+00:00"
+        },
+        {
+          "title": "Lebanon Makes Steady Progress in Cancer Control, Review Finds",
+          "url": "http://www.iaea.org/newscenter/news/lebanon-makes-steady-progress-in-cancer-control-review-finds",
+          "publishedAt": "2026-12-14T08:31:00+00:00"
+        },
+        {
+          "title": "Serbia Seeks to Strengthen Radiation Safety for Workers",
+          "url": "http://www.iaea.org/newscenter/news/serbia-seeks-to-strengthen-radiation-safety-for-workers",
+          "publishedAt": "2026-12-14T08:00:00+00:00"
+        },
+        {
           "title": "Japan\u2019s ALPS-Treated Water Discharge Continues to Comply with International Safety Standards, IAEA Task Force Mission Confirms",
           "url": "http://www.iaea.org/newscenter/pressreleases/japans-alps-treated-water-discharge-continues-to-comply-with-international-safety-standards-iaea-task-force-mission-confirms",
           "publishedAt": "2026-12-11T15:50:00+00:00"
@@ -52,6 +77,11 @@
           "publishedAt": "2026-12-11T12:19:43+00:00"
         },
         {
+          "title": "Testing Jamaica\u2019s Bridges After Hurricane Melissa",
+          "url": "http://www.iaea.org/newscenter/news/testing-jamaicas-bridges-after-hurricane-melissa",
+          "publishedAt": "2026-12-11T08:21:46+00:00"
+        },
+        {
           "title": "Update 379 \u2013 IAEA Director General Statement on Situation in Ukraine",
           "url": "http://www.iaea.org/newscenter/pressreleases/update-379-iaea-director-general-statement-on-situation-in-ukraine",
           "publishedAt": "2026-12-10T16:59:10+00:00"
@@ -65,42 +95,12 @@
           "title": "Young People Talk Nuclear Careers with the IAEA at UN Youth Townhall",
           "url": "http://www.iaea.org/newscenter/news/young-people-talk-nuclear-careers-with-the-iaea-at-un-youth-townhall",
           "publishedAt": "2026-12-10T13:59:53+00:00"
-        },
-        {
-          "title": "IAEA Concludes Operational Safety Review at France\u2019s Saint-Laurent Nuclear Power Plant",
-          "url": "http://www.iaea.org/newscenter/pressreleases/iaea-concludes-operational-safety-review-at-frances-saint-laurent-nuclear-power-plant",
-          "publishedAt": "2026-12-10T13:08:45+00:00"
-        },
-        {
-          "title": "Nuclear Science Supports Safer Food and Trade Across Africa",
-          "url": "http://www.iaea.org/newscenter/news/nuclear-science-supports-safer-food-and-trade-across-africa",
-          "publishedAt": "2026-12-10T10:24:55+00:00"
-        },
-        {
-          "title": "IAEA Reviews Progress in Nuclear Safety Culture in Spain",
-          "url": "http://www.iaea.org/newscenter/news/iaea-reviews-progress-in-nuclear-safety-culture-in-spain",
-          "publishedAt": "2026-12-08T07:22:40+00:00"
-        },
-        {
-          "title": "Update 378 \u2013 IAEA Director General Statement on Situation in Ukraine",
-          "url": "http://www.iaea.org/newscenter/pressreleases/update-378-iaea-director-general-statement-on-situation-in-ukraine",
-          "publishedAt": "2026-12-05T06:57:21+00:00"
-        },
-        {
-          "title": "IAEA Completes International Physical Protection Advisory Service Mission in Thailand",
-          "url": "http://www.iaea.org/newscenter/pressreleases/iaea-completes-international-physical-protection-advisory-service-mission-in-thailand",
-          "publishedAt": "2026-12-04T10:00:00+00:00"
-        },
-        {
-          "title": "IAEA Course Advances Lung and Prostate Cancer Care",
-          "url": "http://www.iaea.org/newscenter/news/iaea-course-advances-lung-and-prostate-cancer-care",
-          "publishedAt": "2026-12-04T08:02:46+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 128489,
+        "bytes": 128180,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
@@ -119,6 +119,16 @@
       "feed": "https://news.un.org/feed/subscribe/en/news/region/africa/feed/rss.xml",
       "status": "available",
       "items": [
+        {
+          "title": "Escalating violence in Sudan\u2019s Blue Nile displaces thousands",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168997",
+          "publishedAt": "2026-12-14T12:00:00+00:00"
+        },
+        {
+          "title": "El Ni\u00f1o threatens more than 2 million children in Burundi",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168996",
+          "publishedAt": "2026-12-14T12:00:00+00:00"
+        },
         {
           "title": "DR Congo: Ebola cases top 13,000 as fighting hampers response",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168991",
@@ -168,22 +178,12 @@
           "title": "DR Congo: UN Commission calls for urgent action to protect civilians amid renewed violence",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168945",
           "publishedAt": "2026-12-07T12:00:00+00:00"
-        },
-        {
-          "title": "Malawi: From surviving child marriage to running a business",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168939",
-          "publishedAt": "2026-12-06T12:00:00+00:00"
-        },
-        {
-          "title": "Deadly fighting derails Ebola response in DR Congo",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168941",
-          "publishedAt": "2026-12-06T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 34163,
+        "bytes": 33972,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
@@ -286,6 +286,16 @@
       "status": "available",
       "items": [
         {
+          "title": "Security Council LIVE: Ukraine under fire",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168998",
+          "publishedAt": "2026-12-14T12:00:00+00:00"
+        },
+        {
+          "title": "Serbia: UN official calls for investigation after deadly blast",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168995",
+          "publishedAt": "2026-12-14T12:00:00+00:00"
+        },
+        {
           "title": "\u2018The issue is political\u2019: UN ready to help move critical goods across Black Sea, says UNOPS chief",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168983",
           "publishedAt": "2026-12-10T12:00:00+00:00"
@@ -339,7 +349,7 @@
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 34475,
+        "bytes": 34453,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
@@ -358,6 +368,11 @@
       "feed": "https://news.un.org/feed/subscribe/en/news/region/middle-east/feed/rss.xml",
       "status": "available",
       "items": [
+        {
+          "title": "Syria finds two more suspected chemical bombs, watchdog tells Security Council",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169002",
+          "publishedAt": "2026-12-14T12:00:00+00:00"
+        },
         {
           "title": "Bringing war-torn Gaza\u2019s historic Firas Market back to life",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168987",
@@ -412,19 +427,14 @@
           "title": "Search for Syria\u2019s 250,000 missing crucial for peace and stability",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168908",
           "publishedAt": "2026-12-01T12:00:00+00:00"
-        },
-        {
-          "title": "Lebanon: UN's T\u00fcrk urges accountability for Israel \u2018crimes against humanity\u2019",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168906",
-          "publishedAt": "2026-12-01T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "gzip",
-        "bytes": 7146,
-        "signature": "1f8b0800",
-        "decodedAs": "gzip"
+        "contentEncoding": "",
+        "bytes": 34467,
+        "signature": "3c3f786d",
+        "decodedAs": "identity"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -470,11 +480,6 @@
           "title": "Haiti: \u2018Atrocious abuses\u2019 continue as UN warns anti-gang operations must priortise civilian protection",
           "url": "https://news.un.org/feed/view/en/story/2026/11/1168823",
           "publishedAt": "2026-11-17T12:00:00+00:00"
-        },
-        {
-          "title": "When the rains fail: Preparing for drought in Central America",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168776",
-          "publishedAt": "2026-11-14T12:00:00+00:00"
         }
       ],
       "transport": {
@@ -500,12 +505,27 @@
       "status": "available",
       "items": [
         {
+          "title": "World News in Brief: Ukraine war \u2018waged against civilians\u2019, DR Congo fighting disrupts health care, Afghanistan winter hardship",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169001",
+          "publishedAt": "2026-12-14T12:00:00+00:00"
+        },
+        {
+          "title": "Escalating violence in Sudan\u2019s Blue Nile displaces thousands",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168997",
+          "publishedAt": "2026-12-14T12:00:00+00:00"
+        },
+        {
+          "title": "Serbia: UN official calls for investigation after deadly blast",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168995",
+          "publishedAt": "2026-12-14T12:00:00+00:00"
+        },
+        {
           "title": "Treating malnutrition, one child at a time in central Haiti",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168986",
           "publishedAt": "2026-12-13T12:00:00+00:00"
         },
         {
-          "title": "World News in Brief: Violence escalates in Haiti, X, three-digit global health spending inequality, UN human rights experts under attack",
+          "title": "World News in Brief: Violence escalates in Haiti, three-digit global health spending inequality, human rights experts under attack",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168993",
           "publishedAt": "2026-12-11T12:00:00+00:00"
         },
@@ -543,27 +563,12 @@
           "title": "Somalia: Children\u2019s lives on the line as humanitarian funding plummets, UN warns",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168963",
           "publishedAt": "2026-12-08T12:00:00+00:00"
-        },
-        {
-          "title": "World News in Brief: Heavy rains in Gaza, hunger worsens in Yemen, drone attacks in Sudan",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168951",
-          "publishedAt": "2026-12-07T12:00:00+00:00"
-        },
-        {
-          "title": "General Assembly reaffirms support for UNRWA and warns against dismantling agency",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168950",
-          "publishedAt": "2026-12-07T12:00:00+00:00"
-        },
-        {
-          "title": "Lebanon: Two years after conflict, return is not recovery for displaced families",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168946",
-          "publishedAt": "2026-12-07T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 34798,
+        "bytes": 34739,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
@@ -583,7 +588,27 @@
       "status": "available",
       "items": [
         {
-          "title": "World News in Brief: Violence escalates in Haiti, X, three-digit global health spending inequality, UN human rights experts under attack",
+          "title": "Syria finds two more suspected chemical bombs, watchdog tells Security Council",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169002",
+          "publishedAt": "2026-12-14T12:00:00+00:00"
+        },
+        {
+          "title": "World News in Brief: Ukraine war \u2018waged against civilians\u2019, DR Congo fighting disrupts health care, Afghanistan winter hardship",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169001",
+          "publishedAt": "2026-12-14T12:00:00+00:00"
+        },
+        {
+          "title": "Security Council LIVE: Ukraine under fire",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168998",
+          "publishedAt": "2026-12-14T12:00:00+00:00"
+        },
+        {
+          "title": "Escalating violence in Sudan\u2019s Blue Nile displaces thousands",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168997",
+          "publishedAt": "2026-12-14T12:00:00+00:00"
+        },
+        {
+          "title": "World News in Brief: Violence escalates in Haiti, three-digit global health spending inequality, human rights experts under attack",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168993",
           "publishedAt": "2026-12-11T12:00:00+00:00"
         },
@@ -621,34 +646,14 @@
           "title": "Security Council LIVE: Continued fighting in DR Congo impacts Ebola response",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168966",
           "publishedAt": "2026-12-09T12:00:00+00:00"
-        },
-        {
-          "title": "Gender-based violence surges across crises worldwide as UN agency launches critical aid appeal",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168962",
-          "publishedAt": "2026-12-08T12:00:00+00:00"
-        },
-        {
-          "title": "Nearly 4 million Syrians return home two years after political transition",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168961",
-          "publishedAt": "2026-12-08T12:00:00+00:00"
-        },
-        {
-          "title": "Security Council LIVE: Tackling drug trafficking in Africa",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168958",
-          "publishedAt": "2026-12-08T12:00:00+00:00"
-        },
-        {
-          "title": "Drone strikes force children underground as Ukraine enters \u2018deadliest winter\u2019",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168957",
-          "publishedAt": "2026-12-08T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "gzip",
-        "bytes": 7216,
-        "signature": "1f8b0800",
-        "decodedAs": "gzip"
+        "contentEncoding": "",
+        "bytes": 35150,
+        "signature": "3c3f786d",
+        "decodedAs": "identity"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -665,6 +670,11 @@
       "feed": "https://www.justice.gov/news/rss?field_component=361&field_topic%5B0%5D=25321&field_topic%5B1%5D=44971&field_topic%5B2%5D=44956&field_topic%5B3%5D=7881&field_topic%5B4%5D=44951&field_topic%5B5%5D=45186&require_all=0&search_api_language=en&show_public_archived=0&type%5B0%5D=press_release&type%5B1%5D=speech&type%5B2%5D=youtube_video",
       "status": "available",
       "items": [
+        {
+          "title": "Department of Justice Files Case in U.S. Alien Terrorist Removal Court to Deport Iraqi Alien Who Led Terrorists to Attack U.S. Forces in Iraq",
+          "url": "https://www.justice.gov/opa/pr/department-justice-files-case-us-alien-terrorist-removal-court-deport-iraqi-alien-who-led",
+          "publishedAt": "2026-12-14T12:00:00+00:00"
+        },
         {
           "title": "Northeast Georgia Resident Charged in 15-Count Indictment Alleging Financial Support of ISIS-Associated Individuals and Groups",
           "url": "https://www.justice.gov/usao-mdga/pr/northeast-georgia-resident-charged-15-count-indictment-alleging-financial-support-isis",
@@ -719,17 +729,12 @@
           "title": "Salem Man Pleads Guilty in Firebombing Attack on Tesla Dealership",
           "url": "https://www.justice.gov/opa/pr/salem-man-pleads-guilty-firebombing-attack-tesla-dealership",
           "publishedAt": "2026-12-02T12:00:00+00:00"
-        },
-        {
-          "title": "Chinese \u2018Businesswoman\u2019 Indicted on Charges of Acting as a Foreign Agent and Making False Statements to Federal Agencies",
-          "url": "https://www.justice.gov/opa/pr/chinese-businesswoman-indicted-charges-acting-foreign-agent-and-making-false-statements",
-          "publishedAt": "2026-12-01T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 22195,
+        "bytes": 22385,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
