@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-14T10:13:24.191474+00:00",
+  "generatedAt": "2026-12-15T07:57:02.655602+00:00",
   "aviation": {
     "status": "available",
-    "sourceUpdated": "Mon Dec 14 10:12:31 2026 GMT",
+    "sourceUpdated": "Tue Dec 15 07:56:49 2026 GMT",
     "categories": [
       {
         "label": "Airport Closures",
-        "reportedEntries": 8
+        "reportedEntries": 10
       }
     ]
   },
