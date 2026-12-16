@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T04:59:07.612002+00:00",
+  "generatedAt": "2026-12-16T03:41:13.641442+00:00",
   "sources": [
     {
       "id": "geo-osce",
@@ -36,6 +36,16 @@
       "feed": "https://www.iaea.org/feeds/news",
       "status": "available",
       "items": [
+        {
+          "title": "IAEA Reviews Fukushima Soil Management Progress",
+          "url": "http://www.iaea.org/newscenter/news/iaea-reviews-fukushima-soil-management-progress",
+          "publishedAt": "2026-12-15T08:53:23+00:00"
+        },
+        {
+          "title": "What is Radiation?",
+          "url": "http://www.iaea.org/newscenter/news/what-is-radiation",
+          "publishedAt": "2026-12-15T07:30:00+00:00"
+        },
         {
           "title": "IAEA Partnership with First Lady Melania Trump Initiative to Advance Nuclear Technology Education for Peaceful Purposes",
           "url": "http://www.iaea.org/newscenter/pressreleases/iaea-partnership-with-first-lady-melania-trump-initiative-to-advance-nuclear-technology-education-for-peaceful-purposes",
@@ -85,22 +95,12 @@
           "title": "Update 379 \u2013 IAEA Director General Statement on Situation in Ukraine",
           "url": "http://www.iaea.org/newscenter/pressreleases/update-379-iaea-director-general-statement-on-situation-in-ukraine",
           "publishedAt": "2026-12-10T16:59:10+00:00"
-        },
-        {
-          "title": "Partnership for Nuclear Security: IAEA and EU Train Experts",
-          "url": "http://www.iaea.org/newscenter/news/partnership-for-nuclear-security-iaea-and-eu-train-experts",
-          "publishedAt": "2026-12-10T15:34:28+00:00"
-        },
-        {
-          "title": "Young People Talk Nuclear Careers with the IAEA at UN Youth Townhall",
-          "url": "http://www.iaea.org/newscenter/news/young-people-talk-nuclear-careers-with-the-iaea-at-un-youth-townhall",
-          "publishedAt": "2026-12-10T13:59:53+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 128180,
+        "bytes": 127989,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
@@ -265,10 +265,10 @@
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "",
-        "bytes": 34135,
-        "signature": "3c3f786d",
-        "decodedAs": "identity"
+        "contentEncoding": "gzip",
+        "bytes": 7174,
+        "signature": "1f8b0800",
+        "decodedAs": "gzip"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -285,6 +285,11 @@
       "feed": "https://news.un.org/feed/subscribe/en/news/region/europe/feed/rss.xml",
       "status": "available",
       "items": [
+        {
+          "title": "Occupied Ukraine: Russia used schools to erode children\u2019s identity, UN inquiry finds",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169007",
+          "publishedAt": "2026-12-15T12:00:00+00:00"
+        },
         {
           "title": "Security Council LIVE: Ukraine under fire",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168998",
@@ -339,17 +344,12 @@
           "title": "Patients running out of options as antibiotics stop working against common infections",
           "url": "https://news.un.org/feed/view/en/story/2026/11/1168832",
           "publishedAt": "2026-11-18T12:00:00+00:00"
-        },
-        {
-          "title": "First Person: Managing risk on Ukraine\u2019s frontline",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168807",
-          "publishedAt": "2026-11-15T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 34453,
+        "bytes": 34425,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
@@ -431,10 +431,10 @@
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "",
-        "bytes": 34467,
-        "signature": "3c3f786d",
-        "decodedAs": "identity"
+        "contentEncoding": "gzip",
+        "bytes": 7173,
+        "signature": "1f8b0800",
+        "decodedAs": "gzip"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -451,6 +451,11 @@
       "feed": "https://news.un.org/feed/subscribe/en/news/region/americas/feed/rss.xml",
       "status": "available",
       "items": [
+        {
+          "title": "Child homicide rates in Latin America and Caribbean triple global average",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169003",
+          "publishedAt": "2026-12-15T12:00:00+00:00"
+        },
         {
           "title": "Treating malnutrition, one child at a time in central Haiti",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168986",
@@ -485,7 +490,7 @@
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 34196,
+        "bytes": 34343,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
@@ -567,10 +572,10 @@
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "",
-        "bytes": 34739,
-        "signature": "3c3f786d",
-        "decodedAs": "identity"
+        "contentEncoding": "gzip",
+        "bytes": 7053,
+        "signature": "1f8b0800",
+        "decodedAs": "gzip"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -587,6 +592,21 @@
       "feed": "https://news.un.org/feed/subscribe/en/news/topic/peace-and-security/feed/rss.xml",
       "status": "available",
       "items": [
+        {
+          "title": "Security Council LIVE: Young peacebuilders need a seat at the table, funding and protection",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169008",
+          "publishedAt": "2026-12-15T12:00:00+00:00"
+        },
+        {
+          "title": "Occupied Ukraine: Russia used schools to erode children\u2019s identity, UN inquiry finds",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169007",
+          "publishedAt": "2026-12-15T12:00:00+00:00"
+        },
+        {
+          "title": "Security Council LIVE: \u2018Libya must not become an arena for external conflict\u2019",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169006",
+          "publishedAt": "2026-12-15T12:00:00+00:00"
+        },
         {
           "title": "Syria finds two more suspected chemical bombs, watchdog tells Security Council",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169002",
@@ -631,29 +651,14 @@
           "title": "Security Council LIVE: Afghanistan in the spotlight",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168975",
           "publishedAt": "2026-12-10T12:00:00+00:00"
-        },
-        {
-          "title": "Humanitarian truce needed in DRC to contain Ebola, WHO warns",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168970",
-          "publishedAt": "2026-12-09T12:00:00+00:00"
-        },
-        {
-          "title": "Civilian harm in Ukraine at highest level since early 2022, new report finds",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168969",
-          "publishedAt": "2026-12-09T12:00:00+00:00"
-        },
-        {
-          "title": "Security Council LIVE: Continued fighting in DR Congo impacts Ebola response",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168966",
-          "publishedAt": "2026-12-09T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "",
-        "bytes": 35150,
-        "signature": "3c3f786d",
-        "decodedAs": "identity"
+        "contentEncoding": "gzip",
+        "bytes": 7270,
+        "signature": "1f8b0800",
+        "decodedAs": "gzip"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -754,6 +759,16 @@
       "status": "available",
       "items": [
         {
+          "title": "Norway commits NOK 20 million to promote safe trade, food security in developing countries",
+          "url": "https://www.wto.org/english/news_e/news26_e/pres_14dec26_585_e.htm",
+          "publishedAt": "2026-12-14T00:00:00+00:00"
+        },
+        {
+          "title": "Members address WTO reform, ongoing negotiations at year-end General Council",
+          "url": "https://www.wto.org/english/news_e/news26_e/gc_11dec26_586_e.htm",
+          "publishedAt": "2026-12-11T00:00:00+00:00"
+        },
+        {
           "title": "Barometer signals resilient goods trade through the end of 2026",
           "url": "https://www.wto.org/english/news_e/news26_e/wtoi_11dec26_584_e.htm",
           "publishedAt": "2026-12-11T00:00:00+00:00"
@@ -792,22 +807,12 @@
           "title": "Members finish review of Trade Facilitation Agreement, agree steps to boost implementation",
           "url": "https://www.wto.org/english/news_e/news26_e/fac_04dec26_576_e.htm",
           "publishedAt": "2026-12-04T00:00:00+00:00"
-        },
-        {
-          "title": "Members exchange experiences on fossil fuel subsidy reform, discuss future work",
-          "url": "https://www.wto.org/english/news_e/news26_e/ffsr_03dec26_577_e.htm",
-          "publishedAt": "2026-12-03T00:00:00+00:00"
-        },
-        {
-          "title": "Services bodies discuss digital payments, LDC participation and trade trends",
-          "url": "https://www.wto.org/english/news_e/news26_e/serv_30nov26_578_e.htm",
-          "publishedAt": "2026-11-30T00:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "text/xml",
         "contentEncoding": "",
-        "bytes": 69711,
+        "bytes": 71742,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
