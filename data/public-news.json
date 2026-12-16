@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T03:41:13.641442+00:00",
+  "generatedAt": "2026-12-16T15:18:50.810881+00:00",
   "sources": [
     {
       "id": "geo-osce",
@@ -36,6 +36,21 @@
       "feed": "https://www.iaea.org/feeds/news",
       "status": "available",
       "items": [
+        {
+          "title": "The Scientists Learning to Read a Changing Ocean",
+          "url": "http://www.iaea.org/newscenter/news/the-scientists-learning-to-read-a-changing-ocean",
+          "publishedAt": "2026-12-16T12:12:47+00:00"
+        },
+        {
+          "title": "IAEA Toolkit Helps Regulators Cooperate on SMRs",
+          "url": "http://www.iaea.org/newscenter/news/iaea-toolkit-helps-regulators-cooperate-on-smrs",
+          "publishedAt": "2026-12-16T11:30:00+00:00"
+        },
+        {
+          "title": "IAEA School Strengthens Nuclear and Radiological Emergency Preparedness in the Gulf",
+          "url": "http://www.iaea.org/newscenter/news/iaea-school-strengthens-nuclear-and-radiological-emergency-preparedness-in-the-gulf",
+          "publishedAt": "2026-12-15T10:01:30+00:00"
+        },
         {
           "title": "IAEA Reviews Fukushima Soil Management Progress",
           "url": "http://www.iaea.org/newscenter/news/iaea-reviews-fukushima-soil-management-progress",
@@ -80,27 +95,12 @@
           "title": "IAEA Sees Commitment to Operational Safety at Russian Federation's Novovoronezh Nuclear Power Plant",
           "url": "http://www.iaea.org/newscenter/pressreleases/iaea-sees-commitment-to-operational-safety-at-russian-federations-novovoronezh-nuclear-power-plant",
           "publishedAt": "2026-12-11T15:30:00+00:00"
-        },
-        {
-          "title": "IAEA Mission to Indonesia Finds Sustained Commitment to Strengthening Nuclear Security",
-          "url": "http://www.iaea.org/newscenter/pressreleases/iaea-mission-to-indonesia-finds-sustained-commitment-to-strengthening-nuclear-security",
-          "publishedAt": "2026-12-11T12:19:43+00:00"
-        },
-        {
-          "title": "Testing Jamaica\u2019s Bridges After Hurricane Melissa",
-          "url": "http://www.iaea.org/newscenter/news/testing-jamaicas-bridges-after-hurricane-melissa",
-          "publishedAt": "2026-12-11T08:21:46+00:00"
-        },
-        {
-          "title": "Update 379 \u2013 IAEA Director General Statement on Situation in Ukraine",
-          "url": "http://www.iaea.org/newscenter/pressreleases/update-379-iaea-director-general-statement-on-situation-in-ukraine",
-          "publishedAt": "2026-12-10T16:59:10+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 127989,
+        "bytes": 127849,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
@@ -182,10 +182,10 @@
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "",
-        "bytes": 33972,
-        "signature": "3c3f786d",
-        "decodedAs": "identity"
+        "contentEncoding": "gzip",
+        "bytes": 6607,
+        "signature": "1f8b0800",
+        "decodedAs": "gzip"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -202,6 +202,11 @@
       "feed": "https://news.un.org/feed/subscribe/en/news/region/asia-pacific/feed/rss.xml",
       "status": "available",
       "items": [
+        {
+          "title": "Bhutan certified malaria-free by WHO",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169011",
+          "publishedAt": "2026-12-16T12:00:00+00:00"
+        },
         {
           "title": "Security Council LIVE: Afghanistan in the spotlight",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168975",
@@ -256,19 +261,14 @@
           "title": "World\u2019s top court finds Myanmar guilty of genocide against Rohingya",
           "url": "https://news.un.org/feed/view/en/story/2026/11/1168836",
           "publishedAt": "2026-11-19T12:00:00+00:00"
-        },
-        {
-          "title": "At his final ASEAN Summit, Guterres upholds cooperation and action on Myanmar",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168809",
-          "publishedAt": "2026-11-16T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "gzip",
-        "bytes": 7174,
-        "signature": "1f8b0800",
-        "decodedAs": "gzip"
+        "contentEncoding": "",
+        "bytes": 33988,
+        "signature": "3c3f786d",
+        "decodedAs": "identity"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -432,7 +432,7 @@
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "gzip",
-        "bytes": 7173,
+        "bytes": 7171,
         "signature": "1f8b0800",
         "decodedAs": "gzip"
       },
@@ -451,6 +451,11 @@
       "feed": "https://news.un.org/feed/subscribe/en/news/region/americas/feed/rss.xml",
       "status": "available",
       "items": [
+        {
+          "title": "Cuba facing its \u2018most difficult year\u2019 in decades",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169010",
+          "publishedAt": "2026-12-15T12:00:00+00:00"
+        },
         {
           "title": "Child homicide rates in Latin America and Caribbean triple global average",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169003",
@@ -489,10 +494,10 @@
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "",
-        "bytes": 34343,
-        "signature": "3c3f786d",
-        "decodedAs": "identity"
+        "contentEncoding": "gzip",
+        "bytes": 7218,
+        "signature": "1f8b0800",
+        "decodedAs": "gzip"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -509,6 +514,16 @@
       "feed": "https://news.un.org/feed/subscribe/en/news/topic/humanitarian-aid/feed/rss.xml",
       "status": "available",
       "items": [
+        {
+          "title": "Ukraine: War and cold forced nearly 4 million to flee",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169012",
+          "publishedAt": "2026-12-16T12:00:00+00:00"
+        },
+        {
+          "title": "Cuba facing its \u2018most difficult year\u2019 in decades",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169010",
+          "publishedAt": "2026-12-15T12:00:00+00:00"
+        },
         {
           "title": "World News in Brief: Ukraine war \u2018waged against civilians\u2019, DR Congo fighting disrupts health care, Afghanistan winter hardship",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169001",
@@ -558,24 +573,14 @@
           "title": "\u2018Stand with children\u2019: UNICEF launches $7.63 billion appeal for 2027",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168972",
           "publishedAt": "2026-12-10T12:00:00+00:00"
-        },
-        {
-          "title": "World News in Brief: $2 billion appeal for Myanmar, Blue Nile displacement doubles in Sudan, pregnant women at risk in Yemen",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168971",
-          "publishedAt": "2026-12-09T12:00:00+00:00"
-        },
-        {
-          "title": "Somalia: Children\u2019s lives on the line as humanitarian funding plummets, UN warns",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168963",
-          "publishedAt": "2026-12-08T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "gzip",
-        "bytes": 7053,
-        "signature": "1f8b0800",
-        "decodedAs": "gzip"
+        "contentEncoding": "",
+        "bytes": 34781,
+        "signature": "3c3f786d",
+        "decodedAs": "identity"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -655,10 +660,10 @@
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "gzip",
-        "bytes": 7270,
-        "signature": "1f8b0800",
-        "decodedAs": "gzip"
+        "contentEncoding": "",
+        "bytes": 35319,
+        "signature": "3c3f786d",
+        "decodedAs": "identity"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -759,6 +764,11 @@
       "status": "available",
       "items": [
         {
+          "title": "Trade Policy Review: United States of America",
+          "url": "https://www.wto.org/english/tratop_e/tpr_e/tpr_usa_16dec26_e.htm",
+          "publishedAt": "2026-12-16T00:00:00+00:00"
+        },
+        {
           "title": "Norway commits NOK 20 million to promote safe trade, food security in developing countries",
           "url": "https://www.wto.org/english/news_e/news26_e/pres_14dec26_585_e.htm",
           "publishedAt": "2026-12-14T00:00:00+00:00"
@@ -802,17 +812,12 @@
           "title": "Ceremony marks conclusion of 2026 edition for two WTO placement programmes",
           "url": "https://www.wto.org/english/news_e/news26_e/tech_07dec26_581_e.htm",
           "publishedAt": "2026-12-07T00:00:00+00:00"
-        },
-        {
-          "title": "Members finish review of Trade Facilitation Agreement, agree steps to boost implementation",
-          "url": "https://www.wto.org/english/news_e/news26_e/fac_04dec26_576_e.htm",
-          "publishedAt": "2026-12-04T00:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "text/xml",
         "contentEncoding": "",
-        "bytes": 71742,
+        "bytes": 64607,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
