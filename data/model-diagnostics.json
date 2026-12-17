@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T12:29:26.501Z",
-  "snapshotAt": "2026-12-16T05:05:54.636691+00:00",
+  "generatedAt": "2026-12-17T07:21:22.433Z",
+  "snapshotAt": "2026-12-17T03:20:32.028044+00:00",
   "method": "retrospective-revised-observations-v1",
   "limitations": "Observation-date alignment only. Publication delays and revisions are not reconstructed. Scores are exploratory diagnostics, not forecasts, probabilities, or predictive validation.",
   "coverage": [
@@ -27,65 +27,65 @@
     },
     {
       "id": "DFF",
-      "count": 3680,
+      "count": 3681,
       "first": "2016-11-17",
-      "last": "2026-12-14",
+      "last": "2026-12-15",
       "status": "available"
     },
     {
       "id": "DGS10",
-      "count": 2518,
+      "count": 2519,
       "first": "2016-11-17",
-      "last": "2026-12-15",
+      "last": "2026-12-16",
       "status": "available"
     },
     {
       "id": "DCOILWTICO",
-      "count": 2514,
+      "count": 2519,
       "first": "2016-11-17",
-      "last": "2026-12-08",
+      "last": "2026-12-15",
       "status": "available"
     },
     {
       "id": "DHHNGSP",
-      "count": 2524,
+      "count": 2529,
       "first": "2016-11-17",
-      "last": "2026-12-08",
+      "last": "2026-12-15",
       "status": "available"
     },
     {
       "id": "WCESTUS1",
-      "count": 525,
+      "count": 526,
       "first": "2016-11-18",
-      "last": "2026-12-04",
+      "last": "2026-12-11",
       "status": "available"
     },
     {
       "id": "WCRFPUS2",
-      "count": 525,
+      "count": 526,
       "first": "2016-11-18",
-      "last": "2026-12-04",
+      "last": "2026-12-11",
       "status": "available"
     },
     {
       "id": "DGS2",
-      "count": 2518,
+      "count": 2519,
       "first": "2016-11-17",
-      "last": "2026-12-15",
+      "last": "2026-12-16",
       "status": "available"
     },
     {
       "id": "DGS3MO",
-      "count": 2518,
+      "count": 2519,
       "first": "2016-11-17",
-      "last": "2026-12-15",
+      "last": "2026-12-16",
       "status": "available"
     },
     {
       "id": "NFCI",
-      "count": 525,
+      "count": 526,
       "first": "2016-11-18",
-      "last": "2026-12-04",
+      "last": "2026-12-11",
       "status": "available"
     },
     {
@@ -174,10 +174,10 @@
     ]
   },
   "energy": {
-    "attempted": 525,
-    "calculated": 524,
+    "attempted": 526,
+    "calculated": 525,
     "first": "2016-11-25",
-    "last": "2026-12-04",
+    "last": "2026-12-11",
     "minimum": {
       "date": "2020-01-24",
       "score": 0
@@ -186,7 +186,7 @@
       "date": "2022-06-10",
       "score": 60
     },
-    "mean": 14.1153,
+    "mean": 14.119,
     "annual": [
       {
         "year": "2016",
@@ -250,8 +250,8 @@
       },
       {
         "year": "2026",
-        "count": 49,
-        "mean": 22.7233,
+        "count": 50,
+        "mean": 22.5899,
         "max": 46.6677
       }
     ]
