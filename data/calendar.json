@@ -1,18 +1,8 @@
 {
-  "generatedAt": "2026-12-17T03:22:02.824714+00:00",
+  "generatedAt": "2026-12-17T17:15:47.836490+00:00",
   "status": "available",
   "source": "https://fred.stlouisfed.org/releases/calendar",
   "events": [
-    {
-      "title": "Advance Monthly Sales for Retail and Food Services",
-      "date": "2026-12-16",
-      "releaseId": 9
-    },
-    {
-      "title": "G.17 Industrial Production and Capacity Utilization",
-      "date": "2026-12-16",
-      "releaseId": 13
-    },
     {
       "title": "Gross Domestic Product",
       "date": "2026-12-23",
