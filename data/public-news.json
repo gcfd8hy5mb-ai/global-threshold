@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T15:01:29.254590+00:00",
+  "generatedAt": "2026-12-17T20:31:34.433558+00:00",
   "sources": [
     {
       "id": "geo-osce",
@@ -182,10 +182,10 @@
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "",
-        "bytes": 33972,
-        "signature": "3c3f786d",
-        "decodedAs": "identity"
+        "contentEncoding": "gzip",
+        "bytes": 6610,
+        "signature": "1f8b0800",
+        "decodedAs": "gzip"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -348,10 +348,10 @@
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "gzip",
-        "bytes": 7036,
-        "signature": "1f8b0800",
-        "decodedAs": "gzip"
+        "contentEncoding": "",
+        "bytes": 34322,
+        "signature": "3c3f786d",
+        "decodedAs": "identity"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -368,6 +368,16 @@
       "feed": "https://news.un.org/feed/subscribe/en/news/region/middle-east/feed/rss.xml",
       "status": "available",
       "items": [
+        {
+          "title": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169019",
+          "publishedAt": "2026-12-17T12:00:00+00:00"
+        },
+        {
+          "title": "UN rights chief warns of humanitarian catastrophe in besieged Taiz",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169020",
+          "publishedAt": "2026-12-17T12:00:00+00:00"
+        },
         {
           "title": "Four Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169017",
@@ -417,22 +427,12 @@
           "title": "Born amid the floods of Gaza: UN calls for removal of aid barriers",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168930",
           "publishedAt": "2026-12-04T12:00:00+00:00"
-        },
-        {
-          "title": "Gaza floods claim child\u2019s life as UN raises alarm over killing of Palestinian grandfather in West Bank",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168928",
-          "publishedAt": "2026-12-03T12:00:00+00:00"
-        },
-        {
-          "title": "Security Council LIVE: Yemen\u2019s renewed war drives record hunger and mass displacement",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168917",
-          "publishedAt": "2026-12-02T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 34405,
+        "bytes": 34661,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
@@ -515,6 +515,11 @@
       "status": "available",
       "items": [
         {
+          "title": "UN rights chief warns of humanitarian catastrophe in besieged Taiz",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169020",
+          "publishedAt": "2026-12-17T12:00:00+00:00"
+        },
+        {
           "title": "Ukraine: War and cold forced nearly 4 million to flee",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169012",
           "publishedAt": "2026-12-16T12:00:00+00:00"
@@ -568,17 +573,12 @@
           "title": "South Sudan: Record 8.7 million face severe hunger as famine risk looms in five counties",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168980",
           "publishedAt": "2026-12-10T12:00:00+00:00"
-        },
-        {
-          "title": "\u2018Stand with children\u2019: UNICEF launches $7.63 billion appeal for 2027",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168972",
-          "publishedAt": "2026-12-10T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 34781,
+        "bytes": 34769,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
@@ -597,6 +597,16 @@
       "feed": "https://news.un.org/feed/subscribe/en/news/topic/peace-and-security/feed/rss.xml",
       "status": "available",
       "items": [
+        {
+          "title": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169019",
+          "publishedAt": "2026-12-17T12:00:00+00:00"
+        },
+        {
+          "title": "UN rights chief warns of humanitarian catastrophe in besieged Taiz",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169020",
+          "publishedAt": "2026-12-17T12:00:00+00:00"
+        },
         {
           "title": "Haiti: Over 30,000 displaced in two weeks as violence grips the capital",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169018",
@@ -646,22 +656,12 @@
           "title": "Security Council LIVE: Ukraine under fire",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168998",
           "publishedAt": "2026-12-14T12:00:00+00:00"
-        },
-        {
-          "title": "Escalating violence in Sudan\u2019s Blue Nile displaces thousands",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168997",
-          "publishedAt": "2026-12-14T12:00:00+00:00"
-        },
-        {
-          "title": "World News in Brief: Violence escalates in Haiti, three-digit global health spending inequality, human rights experts under attack",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168993",
-          "publishedAt": "2026-12-11T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 35262,
+        "bytes": 35274,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
@@ -680,6 +680,11 @@
       "feed": "https://www.justice.gov/news/rss?field_component=361&field_topic%5B0%5D=25321&field_topic%5B1%5D=44971&field_topic%5B2%5D=44956&field_topic%5B3%5D=7881&field_topic%5B4%5D=44951&field_topic%5B5%5D=45186&require_all=0&search_api_language=en&show_public_archived=0&type%5B0%5D=press_release&type%5B1%5D=speech&type%5B2%5D=youtube_video",
       "status": "available",
       "items": [
+        {
+          "title": "Former U.S. Marine Corps Pilot Extradited to the United States to Face Charges for Providing Defense Services to the Chinese Military",
+          "url": "https://www.justice.gov/opa/pr/former-us-marine-corps-pilot-extradited-united-states-face-charges-providing-defense",
+          "publishedAt": "2026-12-17T12:00:00+00:00"
+        },
         {
           "title": "MacDill Air Force Base Bomber Arrested",
           "url": "https://www.justice.gov/opa/pr/macdill-air-force-base-bomber-arrested",
@@ -734,17 +739,12 @@
           "title": "Former U.S. National Security Advisor John R. Bolton II Sentenced for Violating the Espionage Act",
           "url": "https://www.justice.gov/opa/pr/former-us-national-security-advisor-john-r-bolton-ii-sentenced-violating-espionage-act",
           "publishedAt": "2026-12-04T12:00:00+00:00"
-        },
-        {
-          "title": "Former U.S. National Security Advisor, John R. Bolton II, Sentenced for Violating the Espionage Act",
-          "url": "https://www.justice.gov/usao-md/pr/former-us-national-security-advisor-john-r-bolton-ii-sentenced-violating-espionage-act",
-          "publishedAt": "2026-12-04T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 22013,
+        "bytes": 21999,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
@@ -767,6 +767,11 @@
           "title": "Panel to review additional duties imposed by the United States on products from Brazil",
           "url": "https://www.wto.org/english/news_e/news26_e/dsb_17dec26_587_e.htm",
           "publishedAt": "2026-12-17T00:00:00+00:00"
+        },
+        {
+          "title": "Chair takes stock of 2026 work on fisheries subsidies and looks ahead to 2027",
+          "url": "https://www.wto.org/english/news_e/news26_e/fish_16dec26_588_e.htm",
+          "publishedAt": "2026-12-16T00:00:00+00:00"
         },
         {
           "title": "Trade Policy Review: United States of America",
@@ -807,17 +812,12 @@
           "title": "MSME Group sees expansion, discusses entrepreneurship, ongoing support for small traders",
           "url": "https://www.wto.org/english/news_e/news26_e/igmsm_07dec26_579_e.htm",
           "publishedAt": "2026-12-07T00:00:00+00:00"
-        },
-        {
-          "title": "New online database showcases policies supporting women in digital trade",
-          "url": "https://www.wto.org/english/news_e/news26_e/women_07dec26_580_e.htm",
-          "publishedAt": "2026-12-07T00:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "text/xml",
         "contentEncoding": "",
-        "bytes": 67201,
+        "bytes": 61317,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
