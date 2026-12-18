@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T16:50:41.030061+00:00",
+  "generatedAt": "2026-12-18T21:14:33.384532+00:00",
   "rows": [
     {
       "id": "CPIAUCNS",
@@ -588,7 +588,7 @@
         "date": "2026-09-01",
         "value": 3.7377
       },
-      "retrievedAt": "2026-12-18T16:50:38.804208+00:00",
+      "retrievedAt": "2026-12-18T21:14:02.079907+00:00",
       "status": "available"
     },
     {
@@ -1169,7 +1169,7 @@
         "date": "2026-10-01",
         "value": 4.1
       },
-      "retrievedAt": "2026-12-18T16:50:38.803448+00:00",
+      "retrievedAt": "2026-12-18T21:14:02.102941+00:00",
       "status": "available"
     },
     {
@@ -1346,7 +1346,7 @@
         "date": "2026-04-01",
         "value": 2.2
       },
-      "retrievedAt": "2026-12-18T16:50:40.130973+00:00",
+      "retrievedAt": "2026-12-18T21:14:03.360422+00:00",
       "status": "available"
     },
     {
@@ -19772,7 +19772,7 @@
         "date": "2026-12-16",
         "value": 4.14
       },
-      "retrievedAt": "2026-12-18T16:50:39.167783+00:00",
+      "retrievedAt": "2026-12-18T21:14:02.367970+00:00",
       "status": "available"
     },
     {
@@ -32142,17 +32142,21 @@
         {
           "date": "2026-12-17",
           "value": 4.99
+        },
+        {
+          "date": "2026-12-18",
+          "value": 4.98
         }
       ],
       "latest": {
+        "date": "2026-12-18",
+        "value": 4.98
+      },
+      "prior": {
         "date": "2026-12-17",
         "value": 4.99
       },
-      "prior": {
-        "date": "2026-12-16",
-        "value": 4.9
-      },
-      "retrievedAt": "2026-12-18T16:50:38.957384+00:00",
+      "retrievedAt": "2026-12-18T21:14:02.296493+00:00",
       "status": "available"
     },
     {
@@ -32162,6 +32166,7 @@
       "unit": "$/bbl",
       "maxAge": 14,
       "source": "EIA direct",
+      "status": "retrieval_failed",
       "sourceUrl": "https://www.eia.gov/dnav/pet/hist_xls/RWTCd.xls",
       "history": [
         {
@@ -42249,8 +42254,7 @@
         "date": "2026-12-14",
         "value": 79.19
       },
-      "retrievedAt": "2026-12-18T16:50:39.166498+00:00",
-      "status": "available"
+      "retrievedAt": "2026-12-18T16:50:39.166498+00:00"
     },
     {
       "id": "DHHNGSP",
@@ -42263,6 +42267,7 @@
       "header": [
         "Henry Hub"
       ],
+      "status": "retrieval_failed",
       "sourceUrl": "https://www.eia.gov/dnav/ng/hist_xls/RNGWHHDd.xls",
       "history": [
         {
@@ -52390,8 +52395,7 @@
         "date": "2026-12-14",
         "value": 3.16
       },
-      "retrievedAt": "2026-12-18T16:50:39.272424+00:00",
-      "status": "available"
+      "retrievedAt": "2026-12-18T16:50:39.272424+00:00"
     },
     {
       "id": "WCESTUS1",
@@ -52405,6 +52409,11 @@
         "crude oil",
         "excluding SPR"
       ],
+      "status": "retrieval_failed",
+      "directError": {
+        "type": "HTTPError",
+        "httpStatus": 403
+      },
       "sourceUrl": "https://www.eia.gov/dnav/pet/hist_xls/WCESTUS1w.xls",
       "history": [
         {
@@ -54520,8 +54529,7 @@
         "date": "2026-12-04",
         "value": 424555.0
       },
-      "retrievedAt": "2026-12-18T16:50:39.229726+00:00",
-      "status": "available"
+      "retrievedAt": "2026-12-18T16:50:39.229726+00:00"
     },
     {
       "id": "WCRFPUS2",
@@ -54535,6 +54543,11 @@
         "production",
         "crude oil"
       ],
+      "status": "retrieval_failed",
+      "directError": {
+        "type": "HTTPError",
+        "httpStatus": 403
+      },
       "sourceUrl": "https://www.eia.gov/dnav/pet/hist_xls/WCRFPUS2w.xls",
       "history": [
         {
@@ -56650,8 +56663,7 @@
         "date": "2026-12-04",
         "value": 14215.0
       },
-      "retrievedAt": "2026-12-18T16:50:39.357294+00:00",
-      "status": "available"
+      "retrievedAt": "2026-12-18T16:50:39.357294+00:00"
     },
     {
       "id": "DGS2",
@@ -69020,17 +69032,21 @@
         {
           "date": "2026-12-17",
           "value": 4.81
+        },
+        {
+          "date": "2026-12-18",
+          "value": 4.81
         }
       ],
       "latest": {
-        "date": "2026-12-17",
+        "date": "2026-12-18",
         "value": 4.81
       },
       "prior": {
-        "date": "2026-12-16",
-        "value": 4.71
+        "date": "2026-12-17",
+        "value": 4.81
       },
-      "retrievedAt": "2026-12-18T16:50:39.384450+00:00",
+      "retrievedAt": "2026-12-18T21:14:03.483462+00:00",
       "status": "available"
     },
     {
@@ -81400,17 +81416,21 @@
         {
           "date": "2026-12-17",
           "value": 4.4
+        },
+        {
+          "date": "2026-12-18",
+          "value": 4.42
         }
       ],
       "latest": {
+        "date": "2026-12-18",
+        "value": 4.42
+      },
+      "prior": {
         "date": "2026-12-17",
         "value": 4.4
       },
-      "prior": {
-        "date": "2026-12-16",
-        "value": 4.39
-      },
-      "retrievedAt": "2026-12-18T16:50:39.426856+00:00",
+      "retrievedAt": "2026-12-18T21:14:03.593524+00:00",
       "status": "available"
     },
     {
@@ -83535,7 +83555,7 @@
         "date": "2026-12-04",
         "value": -0.429
       },
-      "retrievedAt": "2026-12-18T16:50:39.890243+00:00",
+      "retrievedAt": "2026-12-18T21:14:04.037288+00:00",
       "status": "available"
     },
     {
@@ -84036,7 +84056,7 @@
         "date": "2026-10-01",
         "value": 1.2423
       },
-      "retrievedAt": "2026-12-18T16:50:39.983377+00:00",
+      "retrievedAt": "2026-12-18T21:14:04.485512+00:00",
       "status": "available"
     }
   ]
