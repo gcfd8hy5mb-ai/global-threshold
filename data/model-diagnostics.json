@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T06:41:18.901Z",
-  "snapshotAt": "2026-12-18T02:29:44.388526+00:00",
+  "generatedAt": "2026-12-19T06:21:08.836Z",
+  "snapshotAt": "2026-12-19T02:21:05.047794+00:00",
   "method": "retrospective-revised-observations-v1",
   "limitations": "Observation-date alignment only. Publication delays and revisions are not reconstructed. Scores are exploratory diagnostics, not forecasts, probabilities, or predictive validation.",
   "coverage": [
@@ -27,16 +27,16 @@
     },
     {
       "id": "DFF",
-      "count": 3682,
+      "count": 3683,
       "first": "2016-11-17",
-      "last": "2026-12-16",
+      "last": "2026-12-17",
       "status": "available"
     },
     {
       "id": "DGS10",
-      "count": 2520,
+      "count": 2521,
       "first": "2016-11-17",
-      "last": "2026-12-17",
+      "last": "2026-12-18",
       "status": "available"
     },
     {
@@ -44,41 +44,41 @@
       "count": 2519,
       "first": "2016-11-17",
       "last": "2026-12-15",
-      "status": "available"
+      "status": "retrieval_failed"
     },
     {
       "id": "DHHNGSP",
       "count": 2529,
       "first": "2016-11-17",
       "last": "2026-12-15",
-      "status": "available"
+      "status": "retrieval_failed"
     },
     {
       "id": "WCESTUS1",
       "count": 526,
       "first": "2016-11-18",
       "last": "2026-12-11",
-      "status": "available"
+      "status": "retrieval_failed"
     },
     {
       "id": "WCRFPUS2",
       "count": 526,
       "first": "2016-11-18",
       "last": "2026-12-11",
-      "status": "available"
+      "status": "retrieval_failed"
     },
     {
       "id": "DGS2",
-      "count": 2520,
+      "count": 2521,
       "first": "2016-11-17",
-      "last": "2026-12-17",
+      "last": "2026-12-18",
       "status": "available"
     },
     {
       "id": "DGS3MO",
-      "count": 2520,
+      "count": 2521,
       "first": "2016-11-17",
-      "last": "2026-12-17",
+      "last": "2026-12-18",
       "status": "available"
     },
     {
