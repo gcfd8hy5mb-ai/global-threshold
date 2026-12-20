@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T04:49:47.517047+00:00",
+  "generatedAt": "2026-12-20T14:25:18.140997+00:00",
   "sources": [
     {
       "id": "geo-osce",
@@ -36,6 +36,11 @@
       "feed": "https://www.iaea.org/feeds/news",
       "status": "available",
       "items": [
+        {
+          "title": "Sudan National Cancer Institute Restarts Radiotherapy Services with Support of IAEA Rays of Hope Initiative",
+          "url": "http://www.iaea.org/newscenter/pressreleases/sudan-national-cancer-institute-restarts-radiotherapy-services-with-support-of-iaea-rays-of-hope-initiative",
+          "publishedAt": "2026-12-20T08:00:06+00:00"
+        },
         {
           "title": "IAEA's Integrated Regulatory Review Service Turns 20",
           "url": "http://www.iaea.org/newscenter/news/iaeas-integrated-regulatory-review-service-turns-20",
@@ -90,17 +95,12 @@
           "title": "IAEA Safety Mission Sees Progress at Hungary\u2019s Paks Nuclear Power Plant, Encourages Continued Improvement",
           "url": "http://www.iaea.org/newscenter/pressreleases/iaea-safety-mission-sees-progress-at-hungarys-paks-nuclear-power-plant-encourages-continued-improvement",
           "publishedAt": "2026-12-14T14:46:29+00:00"
-        },
-        {
-          "title": "Can Nuclear Science Help Flood-hit Nepal Find Clean Water?",
-          "url": "http://www.iaea.org/newscenter/multimedia/videos/can-nuclear-science-help-flood-hit-nepal-find-clean-water",
-          "publishedAt": "2026-12-14T09:04:14+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 127747,
+        "bytes": 127724,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
@@ -251,16 +251,6 @@
           "title": "\u2018I had a better life in Iran\u2019: Afghan women forced home struggle to rebuild",
           "url": "https://news.un.org/feed/view/en/story/2026/11/1168852",
           "publishedAt": "2026-11-22T12:00:00+00:00"
-        },
-        {
-          "title": "\u2018You will not be alone\u2019: General Assembly President tells Rohingya refugees after genocide ruling",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168853",
-          "publishedAt": "2026-11-20T12:00:00+00:00"
-        },
-        {
-          "title": "Afghanistan restrictions prevent pregnant women from seeking medical help",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168844",
-          "publishedAt": "2026-11-20T12:00:00+00:00"
         }
       ],
       "transport": {
@@ -339,11 +329,6 @@
           "title": "Security Council LIVE: Winter attacks on Ukraine's power grid and Black Sea shipping threaten lives and global food supplies",
           "url": "https://news.un.org/feed/view/en/story/2026/11/1168859",
           "publishedAt": "2026-11-23T12:00:00+00:00"
-        },
-        {
-          "title": "Shattered playgrounds and freezing classrooms: Inside Ukraine\u2019s deadliest year for children",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168847",
-          "publishedAt": "2026-11-20T12:00:00+00:00"
         }
       ],
       "transport": {
@@ -431,10 +416,10 @@
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "gzip",
-        "bytes": 7114,
-        "signature": "1f8b0800",
-        "decodedAs": "gzip"
+        "contentEncoding": "",
+        "bytes": 34426,
+        "signature": "3c3f786d",
+        "decodedAs": "identity"
       },
       "xmlRepaired": false,
       "attempts": [
