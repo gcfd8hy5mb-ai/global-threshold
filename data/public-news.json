@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T14:25:18.140997+00:00",
+  "generatedAt": "2026-12-20T19:58:15.468505+00:00",
   "sources": [
     {
       "id": "geo-osce",
@@ -37,8 +37,8 @@
       "status": "available",
       "items": [
         {
-          "title": "Sudan National Cancer Institute Restarts Radiotherapy Services with Support of IAEA Rays of Hope Initiative",
-          "url": "http://www.iaea.org/newscenter/pressreleases/sudan-national-cancer-institute-restarts-radiotherapy-services-with-support-of-iaea-rays-of-hope-initiative",
+          "title": "Sudan Restores Cancer Treatment with IAEA Support",
+          "url": "http://www.iaea.org/newscenter/pressreleases/sudan-restores-cancer-treatment-with-iaea-support",
           "publishedAt": "2026-12-20T08:00:06+00:00"
         },
         {
@@ -100,7 +100,7 @@
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 127724,
+        "bytes": 127608,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
@@ -256,7 +256,7 @@
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "gzip",
-        "bytes": 7154,
+        "bytes": 7157,
         "signature": "1f8b0800",
         "decodedAs": "gzip"
       },
@@ -437,6 +437,11 @@
       "status": "available",
       "items": [
         {
+          "title": "The courage to speak out and defend human rights",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169026",
+          "publishedAt": "2026-12-20T12:00:00+00:00"
+        },
+        {
           "title": "Haiti: Over 30,000 displaced in two weeks as violence grips the capital",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169018",
           "publishedAt": "2026-12-16T12:00:00+00:00"
@@ -480,7 +485,7 @@
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 34442,
+        "bytes": 34311,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
@@ -562,10 +567,10 @@
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "gzip",
-        "bytes": 7045,
-        "signature": "1f8b0800",
-        "decodedAs": "gzip"
+        "contentEncoding": "",
+        "bytes": 34768,
+        "signature": "3c3f786d",
+        "decodedAs": "identity"
       },
       "xmlRepaired": false,
       "attempts": [
