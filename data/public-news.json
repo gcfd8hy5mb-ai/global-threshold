@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T05:24:06.080858+00:00",
+  "generatedAt": "2026-12-21T17:51:36.972639+00:00",
   "sources": [
     {
       "id": "geo-osce",
@@ -37,9 +37,19 @@
       "status": "available",
       "items": [
         {
+          "title": "The IAEA in 2026",
+          "url": "http://www.iaea.org/newscenter/multimedia/videos/the-iaea-in-2026",
+          "publishedAt": "2026-12-21T08:46:13+00:00"
+        },
+        {
           "title": "Sudan Restores Cancer Treatment with IAEA Support",
           "url": "http://www.iaea.org/newscenter/pressreleases/sudan-restores-cancer-treatment-with-iaea-support",
           "publishedAt": "2026-12-20T08:00:06+00:00"
+        },
+        {
+          "title": "Call for Applications: 2027 USA\u2013IAEA Nuclear Stakeholder Engagement School",
+          "url": "http://www.iaea.org/newscenter/news/call-for-applications-2027-usa-iaea-nuclear-stakeholder-engagement-school-2",
+          "publishedAt": "2026-12-18T13:57:10+00:00"
         },
         {
           "title": "IAEA's Integrated Regulatory Review Service Turns 20",
@@ -85,22 +95,12 @@
           "title": "What is Radiation?",
           "url": "http://www.iaea.org/newscenter/news/what-is-radiation",
           "publishedAt": "2026-12-15T07:30:00+00:00"
-        },
-        {
-          "title": "IAEA Partnership with First Lady Melania Trump Initiative to Advance Nuclear Technology Education for Peaceful Purposes",
-          "url": "http://www.iaea.org/newscenter/pressreleases/iaea-partnership-with-first-lady-melania-trump-initiative-to-advance-nuclear-technology-education-for-peaceful-purposes",
-          "publishedAt": "2026-12-14T17:00:51+00:00"
-        },
-        {
-          "title": "IAEA Safety Mission Sees Progress at Hungary\u2019s Paks Nuclear Power Plant, Encourages Continued Improvement",
-          "url": "http://www.iaea.org/newscenter/pressreleases/iaea-safety-mission-sees-progress-at-hungarys-paks-nuclear-power-plant-encourages-continued-improvement",
-          "publishedAt": "2026-12-14T14:46:29+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 127608,
+        "bytes": 127901,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
@@ -119,6 +119,16 @@
       "feed": "https://news.un.org/feed/subscribe/en/news/region/africa/feed/rss.xml",
       "status": "available",
       "items": [
+        {
+          "title": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169038",
+          "publishedAt": "2026-12-21T12:00:00+00:00"
+        },
+        {
+          "title": "\u2018We need peace to stop Ebola\u2019: WHO chief warns of violence in DR Congo",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169037",
+          "publishedAt": "2026-12-20T12:00:00+00:00"
+        },
         {
           "title": "South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appeal launches",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169023",
@@ -168,22 +178,12 @@
           "title": "Somalia: Children\u2019s lives on the line as humanitarian funding plummets, UN warns",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168963",
           "publishedAt": "2026-12-08T12:00:00+00:00"
-        },
-        {
-          "title": "Ebola patients treated under gunfire as violence threatens DR Congo response",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168959",
-          "publishedAt": "2026-12-08T12:00:00+00:00"
-        },
-        {
-          "title": "Security Council LIVE: Tackling drug trafficking in Africa",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168958",
-          "publishedAt": "2026-12-08T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 34054,
+        "bytes": 34040,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
@@ -256,7 +256,7 @@
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "gzip",
-        "bytes": 7157,
+        "bytes": 7156,
         "signature": "1f8b0800",
         "decodedAs": "gzip"
       },
@@ -475,11 +475,6 @@
           "title": "Guterres laments COP31 outcome, urges climate justice from Barbados",
           "url": "https://news.un.org/feed/view/en/story/2026/11/1168856",
           "publishedAt": "2026-11-22T12:00:00+00:00"
-        },
-        {
-          "title": "Homes abandoned, harvests failing: Haiti\u2019s farmers rebuild amid violence, hunger and El Ni\u00f1o",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168834",
-          "publishedAt": "2026-11-21T12:00:00+00:00"
         }
       ],
       "transport": {
@@ -504,6 +499,11 @@
       "feed": "https://news.un.org/feed/subscribe/en/news/topic/humanitarian-aid/feed/rss.xml",
       "status": "available",
       "items": [
+        {
+          "title": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169038",
+          "publishedAt": "2026-12-21T12:00:00+00:00"
+        },
         {
           "title": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169035",
@@ -558,19 +558,14 @@
           "title": "Ukraine: WHO delivers trauma kits amid spike in casualties",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168984",
           "publishedAt": "2026-12-11T12:00:00+00:00"
-        },
-        {
-          "title": "\u2018The issue is political\u2019: UN ready to help move critical goods across Black Sea, says UNOPS chief",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168983",
-          "publishedAt": "2026-12-10T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "",
-        "bytes": 34768,
-        "signature": "3c3f786d",
-        "decodedAs": "identity"
+        "contentEncoding": "gzip",
+        "bytes": 7076,
+        "signature": "1f8b0800",
+        "decodedAs": "gzip"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -587,6 +582,16 @@
       "feed": "https://news.un.org/feed/subscribe/en/news/topic/peace-and-security/feed/rss.xml",
       "status": "available",
       "items": [
+        {
+          "title": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169038",
+          "publishedAt": "2026-12-21T12:00:00+00:00"
+        },
+        {
+          "title": "\u2018We need peace to stop Ebola\u2019: WHO chief warns of violence in DR Congo",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169037",
+          "publishedAt": "2026-12-20T12:00:00+00:00"
+        },
         {
           "title": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169035",
@@ -636,22 +641,12 @@
           "title": "Security Council LIVE: How do we make peace last?",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169013",
           "publishedAt": "2026-12-16T12:00:00+00:00"
-        },
-        {
-          "title": "Security Council LIVE: Young peacebuilders need a seat at the table, funding and protection",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169008",
-          "publishedAt": "2026-12-15T12:00:00+00:00"
-        },
-        {
-          "title": "Occupied Ukraine: Russia used schools to erode children\u2019s identity, UN inquiry finds",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169007",
-          "publishedAt": "2026-12-15T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 35516,
+        "bytes": 35747,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
@@ -754,6 +749,11 @@
       "status": "available",
       "items": [
         {
+          "title": "WTO and OECD issue updated reference bilateral dataset on trade in services",
+          "url": "https://www.wto.org/english/news_e/news26_e/serv_21dec26_590_e.htm",
+          "publishedAt": "2026-12-21T00:00:00+00:00"
+        },
+        {
           "title": "Panel to review additional duties imposed by the United States on products from Brazil",
           "url": "https://www.wto.org/english/news_e/news26_e/dsb_17dec26_587_e.htm",
           "publishedAt": "2026-12-17T00:00:00+00:00"
@@ -797,17 +797,12 @@
           "title": "WTO marks 10th anniversary of Young Professionals Programme, praises 2026 cohort",
           "url": "https://www.wto.org/english/news_e/news26_e/ypp_07dec26_574_e.htm",
           "publishedAt": "2026-12-07T00:00:00+00:00"
-        },
-        {
-          "title": "MSME Group sees expansion, discusses entrepreneurship, ongoing support for small traders",
-          "url": "https://www.wto.org/english/news_e/news26_e/igmsm_07dec26_579_e.htm",
-          "publishedAt": "2026-12-07T00:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "text/xml",
         "contentEncoding": "",
-        "bytes": 61372,
+        "bytes": 59219,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
