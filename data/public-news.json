@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T17:51:36.972639+00:00",
+  "generatedAt": "2026-12-22T02:04:58.576740+00:00",
   "sources": [
     {
       "id": "geo-osce",
@@ -9,7 +9,7 @@
       "items": [],
       "error": {
         "type": "HTTPError",
-        "httpStatus": 404
+        "httpStatus": 403
       },
       "attempts": [
         {
@@ -17,15 +17,7 @@
           "status": "retrieval_failed",
           "error": {
             "type": "HTTPError",
-            "httpStatus": 404
-          }
-        },
-        {
-          "url": "https://www.osce.org/rssnews/",
-          "status": "retrieval_failed",
-          "error": {
-            "type": "HTTPError",
-            "httpStatus": 404
+            "httpStatus": 403
           }
         }
       ]
@@ -120,6 +112,11 @@
       "status": "available",
       "items": [
         {
+          "title": "Famine projected in three areas of South Sudan by March",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169040",
+          "publishedAt": "2026-12-21T12:00:00+00:00"
+        },
+        {
           "title": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169038",
           "publishedAt": "2026-12-21T12:00:00+00:00"
@@ -173,17 +170,12 @@
           "title": "Security Council LIVE: Continued fighting in DR Congo impacts Ebola response",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168966",
           "publishedAt": "2026-12-09T12:00:00+00:00"
-        },
-        {
-          "title": "Somalia: Children\u2019s lives on the line as humanitarian funding plummets, UN warns",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168963",
-          "publishedAt": "2026-12-08T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 34040,
+        "bytes": 34035,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
@@ -255,10 +247,10 @@
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "gzip",
-        "bytes": 7156,
-        "signature": "1f8b0800",
-        "decodedAs": "gzip"
+        "contentEncoding": "",
+        "bytes": 34087,
+        "signature": "3c3f786d",
+        "decodedAs": "identity"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -562,10 +554,10 @@
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "gzip",
-        "bytes": 7076,
-        "signature": "1f8b0800",
-        "decodedAs": "gzip"
+        "contentEncoding": "",
+        "bytes": 34843,
+        "signature": "3c3f786d",
+        "decodedAs": "identity"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -582,6 +574,21 @@
       "feed": "https://news.un.org/feed/subscribe/en/news/topic/peace-and-security/feed/rss.xml",
       "status": "available",
       "items": [
+        {
+          "title": "World News in Brief: Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deaths in China",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169043",
+          "publishedAt": "2026-12-21T12:00:00+00:00"
+        },
+        {
+          "title": "\u2018Real\u2019 risk of security vacuum as UN peacekeepers prepare to leave Lebanon",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169041",
+          "publishedAt": "2026-12-21T12:00:00+00:00"
+        },
+        {
+          "title": "Famine projected in three areas of South Sudan by March",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169040",
+          "publishedAt": "2026-12-21T12:00:00+00:00"
+        },
         {
           "title": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169038",
@@ -626,27 +633,12 @@
           "title": "Haiti: Over 30,000 displaced in two weeks as violence grips the capital",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169018",
           "publishedAt": "2026-12-16T12:00:00+00:00"
-        },
-        {
-          "title": "Four Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169017",
-          "publishedAt": "2026-12-16T12:00:00+00:00"
-        },
-        {
-          "title": "From AI to global conflicts, Guterres reflects on a \u2018decade of extremes\u2019",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169015",
-          "publishedAt": "2026-12-16T12:00:00+00:00"
-        },
-        {
-          "title": "Security Council LIVE: How do we make peace last?",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169013",
-          "publishedAt": "2026-12-16T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 35747,
+        "bytes": 35638,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
