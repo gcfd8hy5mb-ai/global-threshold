@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T11:26:33.211575+00:00",
+  "generatedAt": "2026-12-22T19:14:03.986215+00:00",
   "sources": [
     {
       "id": "geo-osce",
@@ -28,6 +28,11 @@
       "feed": "https://www.iaea.org/feeds/news",
       "status": "available",
       "items": [
+        {
+          "title": "New IAEA Training: Applying AI to Strengthen Nuclear Security",
+          "url": "http://www.iaea.org/newscenter/news/new-iaea-training-applying-ai-to-strengthen-nuclear-security",
+          "publishedAt": "2026-12-22T15:00:00+00:00"
+        },
         {
           "title": "The IAEA in 2026",
           "url": "http://www.iaea.org/newscenter/multimedia/videos/the-iaea-in-2026",
@@ -82,17 +87,12 @@
           "title": "IAEA Reviews Fukushima Soil Management Progress",
           "url": "http://www.iaea.org/newscenter/news/iaea-reviews-fukushima-soil-management-progress",
           "publishedAt": "2026-12-15T08:53:23+00:00"
-        },
-        {
-          "title": "What is Radiation?",
-          "url": "http://www.iaea.org/newscenter/news/what-is-radiation",
-          "publishedAt": "2026-12-15T07:30:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 127901,
+        "bytes": 127705,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
@@ -174,10 +174,10 @@
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "gzip",
-        "bytes": 6574,
-        "signature": "1f8b0800",
-        "decodedAs": "gzip"
+        "contentEncoding": "",
+        "bytes": 34035,
+        "signature": "3c3f786d",
+        "decodedAs": "identity"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -238,11 +238,6 @@
           "title": "\u2018Come right now\u2019: How a crisis centre in Samarkand helps women escape violence",
           "url": "https://news.un.org/feed/view/en/story/2026/11/1168878",
           "publishedAt": "2026-11-26T12:00:00+00:00"
-        },
-        {
-          "title": "\u2018I had a better life in Iran\u2019: Afghan women forced home struggle to rebuild",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168852",
-          "publishedAt": "2026-11-22T12:00:00+00:00"
         }
       ],
       "transport": {
@@ -346,6 +341,11 @@
       "status": "available",
       "items": [
         {
+          "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169046",
+          "publishedAt": "2026-12-22T12:00:00+00:00"
+        },
+        {
           "title": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169035",
           "publishedAt": "2026-12-18T12:00:00+00:00"
@@ -399,17 +399,12 @@
           "title": "General Assembly reaffirms support for UNRWA and warns against dismantling agency",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168950",
           "publishedAt": "2026-12-07T12:00:00+00:00"
-        },
-        {
-          "title": "Lebanon: Two years after conflict, return is not recovery for displaced families",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168946",
-          "publishedAt": "2026-12-07T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 34426,
+        "bytes": 34391,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
@@ -462,11 +457,6 @@
           "title": "Colombia: Guterres urges renewed commitment to landmark peace deal",
           "url": "https://news.un.org/feed/view/en/story/2026/11/1168864",
           "publishedAt": "2026-11-24T12:00:00+00:00"
-        },
-        {
-          "title": "Guterres laments COP31 outcome, urges climate justice from Barbados",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168856",
-          "publishedAt": "2026-11-22T12:00:00+00:00"
         }
       ],
       "transport": {
@@ -491,6 +481,11 @@
       "feed": "https://news.un.org/feed/subscribe/en/news/topic/humanitarian-aid/feed/rss.xml",
       "status": "available",
       "items": [
+        {
+          "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169046",
+          "publishedAt": "2026-12-22T12:00:00+00:00"
+        },
         {
           "title": "Famine projected in three areas of South Sudan by March",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169040",
@@ -545,19 +540,14 @@
           "title": "Treating malnutrition, one child at a time in central Haiti",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168986",
           "publishedAt": "2026-12-13T12:00:00+00:00"
-        },
-        {
-          "title": "World News in Brief: Violence escalates in Haiti, three-digit global health spending inequality, human rights experts under attack",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168993",
-          "publishedAt": "2026-12-11T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "gzip",
-        "bytes": 7028,
-        "signature": "1f8b0800",
-        "decodedAs": "gzip"
+        "contentEncoding": "",
+        "bytes": 34841,
+        "signature": "3c3f786d",
+        "decodedAs": "identity"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -655,82 +645,20 @@
       "id": "government",
       "source": "DOJ National Security Division",
       "feed": "https://www.justice.gov/news/rss?field_component=361&field_topic%5B0%5D=25321&field_topic%5B1%5D=44971&field_topic%5B2%5D=44956&field_topic%5B3%5D=7881&field_topic%5B4%5D=44951&field_topic%5B5%5D=45186&require_all=0&search_api_language=en&show_public_archived=0&type%5B0%5D=press_release&type%5B1%5D=speech&type%5B2%5D=youtube_video",
-      "status": "available",
-      "items": [
-        {
-          "title": "Russian National Sentenced to Over 8 Years in Federal Prison for Cyberattacks on Oil and Gas Infrastructure, Fraud and ID Theft",
-          "url": "https://www.justice.gov/opa/pr/russian-national-sentenced-over-8-years-federal-prison-cyberattacks-oil-and-gas",
-          "publishedAt": "2026-12-17T12:00:00+00:00"
-        },
-        {
-          "title": "Former U.S. Marine Corps Pilot Extradited to the United States to Face Charges for Providing Defense Services to the Chinese Military",
-          "url": "https://www.justice.gov/opa/pr/former-us-marine-corps-pilot-extradited-united-states-face-charges-providing-defense",
-          "publishedAt": "2026-12-17T12:00:00+00:00"
-        },
-        {
-          "title": "MacDill Air Force Base Bomber Arrested",
-          "url": "https://www.justice.gov/opa/pr/macdill-air-force-base-bomber-arrested",
-          "publishedAt": "2026-12-16T12:00:00+00:00"
-        },
-        {
-          "title": "Department of Justice Files Case in U.S. Alien Terrorist Removal Court to Deport Iraqi Alien Who Led Terrorists to Attack U.S. Forces in Iraq",
-          "url": "https://www.justice.gov/opa/pr/department-justice-files-case-us-alien-terrorist-removal-court-deport-iraqi-alien-who-led",
-          "publishedAt": "2026-12-14T12:00:00+00:00"
-        },
-        {
-          "title": "Northeast Georgia Resident Charged in 15-Count Indictment Alleging Financial Support of ISIS-Associated Individuals and Groups",
-          "url": "https://www.justice.gov/usao-mdga/pr/northeast-georgia-resident-charged-15-count-indictment-alleging-financial-support-isis",
-          "publishedAt": "2026-12-10T12:00:00+00:00"
-        },
-        {
-          "title": "Former U.S. Army Soldier Sentenced for an Espionage Act Conspiracy to Obtain and Transmit National Defense Information to the People\u2019s Republic of China",
-          "url": "https://www.justice.gov/usao-or/pr/former-us-army-soldier-sentenced-espionage-act-conspiracy-obtain-and-transmit-national",
-          "publishedAt": "2026-12-10T12:00:00+00:00"
-        },
-        {
-          "title": "Former U.S. Army Soldier Sentenced For Espionage Act Conspiracy to Obtain and Transmit National Defense Information to the People\u2019s Republic of China",
-          "url": "https://www.justice.gov/opa/pr/former-us-army-soldier-sentenced-espionage-act-conspiracy-obtain-and-transmit-national",
-          "publishedAt": "2026-12-10T12:00:00+00:00"
-        },
-        {
-          "title": "Cameroonian National Pleads Guilty to Providing Material Support for Conspiracy to Murder, Maim, and Kidnap Individuals in Cameroon",
-          "url": "https://www.justice.gov/usao-md/pr/cameroonian-national-pleads-guilty-providing-material-support-conspiracy-murder-maim-and",
-          "publishedAt": "2026-12-10T12:00:00+00:00"
-        },
-        {
-          "title": "New Jersey Man Convicted of Terrorism Offenses Related to His Attempted Murder of Salman Rushdie Sentenced to 30 Years in Prison",
-          "url": "https://www.justice.gov/opa/pr/new-jersey-man-convicted-terrorism-offenses-related-his-attempted-murder-salman-rushdie",
-          "publishedAt": "2026-12-10T12:00:00+00:00"
-        },
-        {
-          "title": "Ecuadorian-U.S. Dual Citizen Charged in the United States for Providing Defense Services to the Chinese Military and Engaging in Money Laundering",
-          "url": "https://www.justice.gov/opa/pr/ecuadorian-us-dual-citizen-charged-united-states-providing-defense-services-chinese-military",
-          "publishedAt": "2026-12-10T12:00:00+00:00"
-        },
-        {
-          "title": "Three Defendants Charged in Superseding Indictment with Conspiring to Divert U.S. Technology to China",
-          "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
-          "publishedAt": "2026-12-08T12:00:00+00:00"
-        },
-        {
-          "title": "South Florida Resident Sentenced for Smuggling Firearms from Florida to Haiti as Part of Homeland Security Task Force Initiative",
-          "url": "https://www.justice.gov/opa/pr/south-florida-resident-sentenced-smuggling-firearms-florida-haiti-part-homeland-security",
-          "publishedAt": "2026-12-04T12:00:00+00:00"
-        }
-      ],
-      "transport": {
-        "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "",
-        "bytes": 21965,
-        "signature": "3c3f786d",
-        "decodedAs": "identity"
+      "status": "retrieval_failed",
+      "items": [],
+      "error": {
+        "type": "HTTPError",
+        "httpStatus": 403
       },
-      "xmlRepaired": false,
       "attempts": [
         {
           "url": "https://www.justice.gov/news/rss?field_component=361&field_topic%5B0%5D=25321&field_topic%5B1%5D=44971&field_topic%5B2%5D=44956&field_topic%5B3%5D=7881&field_topic%5B4%5D=44951&field_topic%5B5%5D=45186&require_all=0&search_api_language=en&show_public_archived=0&type%5B0%5D=press_release&type%5B1%5D=speech&type%5B2%5D=youtube_video",
-          "status": "available",
-          "error": null
+          "status": "retrieval_failed",
+          "error": {
+            "type": "HTTPError",
+            "httpStatus": 403
+          }
         }
       ]
     },
@@ -743,6 +671,11 @@
         {
           "title": "Republic of Korea gives CHF 61,500 to WTO Global Trust Fund and Chairs Programme",
           "url": "https://www.wto.org/english/news_e/news26_e/tech_22dec26_591_e.htm",
+          "publishedAt": "2026-12-22T00:00:00+00:00"
+        },
+        {
+          "title": "Services domestic regulation disciplines enter into force for the Philippines",
+          "url": "https://www.wto.org/english/news_e/news26_e/jssdr_22dec26_592_e.htm",
           "publishedAt": "2026-12-22T00:00:00+00:00"
         },
         {
@@ -784,17 +717,12 @@
           "title": "Barometer signals resilient goods trade through the end of 2026",
           "url": "https://www.wto.org/english/news_e/news26_e/wtoi_11dec26_584_e.htm",
           "publishedAt": "2026-12-11T00:00:00+00:00"
-        },
-        {
-          "title": "WTO Secretariat launches new web portal for annual compilation of key WTO decisions, reports",
-          "url": "https://www.wto.org/english/news_e/news26_e/publ_10dec26_582_e.htm",
-          "publishedAt": "2026-12-10T00:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "text/xml",
         "contentEncoding": "",
-        "bytes": 52388,
+        "bytes": 56724,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
