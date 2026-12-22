@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T02:04:58.576740+00:00",
+  "generatedAt": "2026-12-22T11:26:33.211575+00:00",
   "sources": [
     {
       "id": "geo-osce",
@@ -174,10 +174,10 @@
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "",
-        "bytes": 34035,
-        "signature": "3c3f786d",
-        "decodedAs": "identity"
+        "contentEncoding": "gzip",
+        "bytes": 6574,
+        "signature": "1f8b0800",
+        "decodedAs": "gzip"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -492,6 +492,11 @@
       "status": "available",
       "items": [
         {
+          "title": "Famine projected in three areas of South Sudan by March",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169040",
+          "publishedAt": "2026-12-21T12:00:00+00:00"
+        },
+        {
           "title": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169038",
           "publishedAt": "2026-12-21T12:00:00+00:00"
@@ -545,19 +550,14 @@
           "title": "World News in Brief: Violence escalates in Haiti, three-digit global health spending inequality, human rights experts under attack",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168993",
           "publishedAt": "2026-12-11T12:00:00+00:00"
-        },
-        {
-          "title": "Ukraine: WHO delivers trauma kits amid spike in casualties",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168984",
-          "publishedAt": "2026-12-11T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "",
-        "bytes": 34843,
-        "signature": "3c3f786d",
-        "decodedAs": "identity"
+        "contentEncoding": "gzip",
+        "bytes": 7028,
+        "signature": "1f8b0800",
+        "decodedAs": "gzip"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -741,9 +741,19 @@
       "status": "available",
       "items": [
         {
+          "title": "Republic of Korea gives CHF 61,500 to WTO Global Trust Fund and Chairs Programme",
+          "url": "https://www.wto.org/english/news_e/news26_e/tech_22dec26_591_e.htm",
+          "publishedAt": "2026-12-22T00:00:00+00:00"
+        },
+        {
           "title": "WTO and OECD issue updated reference bilateral dataset on trade in services",
           "url": "https://www.wto.org/english/news_e/news26_e/serv_21dec26_590_e.htm",
           "publishedAt": "2026-12-21T00:00:00+00:00"
+        },
+        {
+          "title": "France gives EUR 2.1 million to build trade capacity in developing economies, LDCs",
+          "url": "https://www.wto.org/english/news_e/news26_e/stdf_18dec26_589_e.htm",
+          "publishedAt": "2026-12-18T00:00:00+00:00"
         },
         {
           "title": "Panel to review additional duties imposed by the United States on products from Brazil",
@@ -779,22 +789,12 @@
           "title": "WTO Secretariat launches new web portal for annual compilation of key WTO decisions, reports",
           "url": "https://www.wto.org/english/news_e/news26_e/publ_10dec26_582_e.htm",
           "publishedAt": "2026-12-10T00:00:00+00:00"
-        },
-        {
-          "title": "Trade Policy Review: European Union",
-          "url": "https://www.wto.org/english/tratop_e/tpr_e/tpr_eec_08dec26_e.htm",
-          "publishedAt": "2026-12-08T00:00:00+00:00"
-        },
-        {
-          "title": "WTO marks 10th anniversary of Young Professionals Programme, praises 2026 cohort",
-          "url": "https://www.wto.org/english/news_e/news26_e/ypp_07dec26_574_e.htm",
-          "publishedAt": "2026-12-07T00:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "text/xml",
         "contentEncoding": "",
-        "bytes": 59219,
+        "bytes": 52388,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
