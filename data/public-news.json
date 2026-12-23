@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T11:23:54.837353+00:00",
+  "generatedAt": "2026-12-23T18:57:01.910649+00:00",
   "sources": [
     {
       "id": "geo-osce",
@@ -92,7 +92,7 @@
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 127538,
+        "bytes": 127601,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
@@ -111,6 +111,16 @@
       "feed": "https://news.un.org/feed/subscribe/en/news/region/africa/feed/rss.xml",
       "status": "available",
       "items": [
+        {
+          "title": "Sudan: 380,000 people now displaced by the escalation amid \u2018colossal\u2019 needs",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169061",
+          "publishedAt": "2026-12-23T12:00:00+00:00"
+        },
+        {
+          "title": "WHO congratulates Kenya on ending Ebola, but upholds need for vigilance",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169060",
+          "publishedAt": "2026-12-23T12:00:00+00:00"
+        },
         {
           "title": "Famine projected in three areas of South Sudan by March",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169040",
@@ -160,24 +170,14 @@
           "title": "\u2018You can be anyone you want to be\u2019: Forced to marry at 14, Malawian woman reclaims her future",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168960",
           "publishedAt": "2026-12-10T12:00:00+00:00"
-        },
-        {
-          "title": "Humanitarian truce needed in DRC to contain Ebola, WHO warns",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168970",
-          "publishedAt": "2026-12-09T12:00:00+00:00"
-        },
-        {
-          "title": "Security Council LIVE: Continued fighting in DR Congo impacts Ebola response",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168966",
-          "publishedAt": "2026-12-09T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "",
-        "bytes": 33929,
-        "signature": "3c3f786d",
-        "decodedAs": "identity"
+        "contentEncoding": "gzip",
+        "bytes": 6505,
+        "signature": "1f8b0800",
+        "decodedAs": "gzip"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -311,11 +311,6 @@
           "title": "Ukraine: Thousands of homes at risk of confiscation in occupied regions",
           "url": "https://news.un.org/feed/view/en/story/2026/11/1168897",
           "publishedAt": "2026-11-30T12:00:00+00:00"
-        },
-        {
-          "title": "Security Council LIVE: Winter attacks on Ukraine's power grid and Black Sea shipping threaten lives and global food supplies",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168859",
-          "publishedAt": "2026-11-23T12:00:00+00:00"
         }
       ],
       "transport": {
@@ -340,6 +335,11 @@
       "feed": "https://news.un.org/feed/subscribe/en/news/region/middle-east/feed/rss.xml",
       "status": "available",
       "items": [
+        {
+          "title": "Iran: Repression intensifies a year after protest crackdown",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169062",
+          "publishedAt": "2026-12-23T12:00:00+00:00"
+        },
         {
           "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169046",
@@ -394,17 +394,12 @@
           "title": "Security Council LIVE: Updates on Iran\u2019s nuclear programme",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168949",
           "publishedAt": "2026-12-07T12:00:00+00:00"
-        },
-        {
-          "title": "General Assembly reaffirms support for UNRWA and warns against dismantling agency",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168950",
-          "publishedAt": "2026-12-07T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "gzip",
-        "bytes": 7105,
+        "bytes": 7063,
         "signature": "1f8b0800",
         "decodedAs": "gzip"
       },
@@ -461,10 +456,10 @@
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "",
-        "bytes": 34311,
-        "signature": "3c3f786d",
-        "decodedAs": "identity"
+        "contentEncoding": "gzip",
+        "bytes": 7223,
+        "signature": "1f8b0800",
+        "decodedAs": "gzip"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -481,6 +476,11 @@
       "feed": "https://news.un.org/feed/subscribe/en/news/topic/humanitarian-aid/feed/rss.xml",
       "status": "available",
       "items": [
+        {
+          "title": "Sudan: 380,000 people now displaced by the escalation amid \u2018colossal\u2019 needs",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169061",
+          "publishedAt": "2026-12-23T12:00:00+00:00"
+        },
         {
           "title": "World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response disrupted",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169058",
@@ -535,17 +535,12 @@
           "title": "Escalating violence in Sudan\u2019s Blue Nile displaces thousands",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168997",
           "publishedAt": "2026-12-14T12:00:00+00:00"
-        },
-        {
-          "title": "Serbia: UN official calls for investigation after deadly blast",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168995",
-          "publishedAt": "2026-12-14T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "gzip",
-        "bytes": 7021,
+        "bytes": 6970,
         "signature": "1f8b0800",
         "decodedAs": "gzip"
       },
@@ -564,6 +559,11 @@
       "feed": "https://news.un.org/feed/subscribe/en/news/topic/peace-and-security/feed/rss.xml",
       "status": "available",
       "items": [
+        {
+          "title": "Sudan: 380,000 people now displaced by the escalation amid \u2018colossal\u2019 needs",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169061",
+          "publishedAt": "2026-12-23T12:00:00+00:00"
+        },
         {
           "title": "World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response disrupted",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169058",
@@ -618,17 +618,12 @@
           "title": "South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appeal launches",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169023",
           "publishedAt": "2026-12-17T12:00:00+00:00"
-        },
-        {
-          "title": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169019",
-          "publishedAt": "2026-12-17T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 35668,
+        "bytes": 35612,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
