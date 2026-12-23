@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T00:25:31.244770+00:00",
+  "generatedAt": "2026-12-23T11:23:54.837353+00:00",
   "sources": [
     {
       "id": "geo-osce",
@@ -28,6 +28,16 @@
       "feed": "https://www.iaea.org/feeds/news",
       "status": "available",
       "items": [
+        {
+          "title": "IAEA Tackles Nutrition Gaps in Cancer Care",
+          "url": "http://www.iaea.org/newscenter/news/iaea-tackles-nutrition-gaps-in-cancer-care",
+          "publishedAt": "2026-12-23T10:27:15+00:00"
+        },
+        {
+          "title": "IAEA Mission Reviews Bangladesh's Nuclear Infrastructure Ahead of First Nuclear Power Plant Operation",
+          "url": "http://www.iaea.org/newscenter/pressreleases/iaea-mission-reviews-bangladeshs-nuclear-infrastructure-ahead-of-first-nuclear-power-plant-operation",
+          "publishedAt": "2026-12-23T10:00:00+00:00"
+        },
         {
           "title": "New IAEA Training: Applying AI to Strengthen Nuclear Security",
           "url": "http://www.iaea.org/newscenter/news/new-iaea-training-applying-ai-to-strengthen-nuclear-security",
@@ -77,22 +87,12 @@
           "title": "IAEA Toolkit Helps Regulators Cooperate on SMRs",
           "url": "http://www.iaea.org/newscenter/news/iaea-toolkit-helps-regulators-cooperate-on-smrs",
           "publishedAt": "2026-12-16T11:30:00+00:00"
-        },
-        {
-          "title": "IAEA School Strengthens Nuclear and Radiological Emergency Preparedness in the Gulf",
-          "url": "http://www.iaea.org/newscenter/news/iaea-school-strengthens-nuclear-and-radiological-emergency-preparedness-in-the-gulf",
-          "publishedAt": "2026-12-15T10:01:30+00:00"
-        },
-        {
-          "title": "IAEA Reviews Fukushima Soil Management Progress",
-          "url": "http://www.iaea.org/newscenter/news/iaea-reviews-fukushima-soil-management-progress",
-          "publishedAt": "2026-12-15T08:53:23+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 127705,
+        "bytes": 127538,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
@@ -175,7 +175,7 @@
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 34035,
+        "bytes": 33929,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
@@ -242,10 +242,10 @@
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "gzip",
-        "bytes": 7156,
-        "signature": "1f8b0800",
-        "decodedAs": "gzip"
+        "contentEncoding": "",
+        "bytes": 34087,
+        "signature": "3c3f786d",
+        "decodedAs": "identity"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -403,10 +403,10 @@
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "",
-        "bytes": 34391,
-        "signature": "3c3f786d",
-        "decodedAs": "identity"
+        "contentEncoding": "gzip",
+        "bytes": 7105,
+        "signature": "1f8b0800",
+        "decodedAs": "gzip"
       },
       "xmlRepaired": false,
       "attempts": [
