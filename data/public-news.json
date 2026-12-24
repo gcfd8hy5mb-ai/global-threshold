@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T11:23:41.192183+00:00",
+  "generatedAt": "2026-12-24T18:41:04.241689+00:00",
   "sources": [
     {
       "id": "geo-osce",
@@ -100,6 +100,14 @@
       "attempts": [
         {
           "url": "https://www.iaea.org/feeds/news",
+          "status": "retrieval_failed",
+          "error": {
+            "type": "TimeoutError",
+            "httpStatus": null
+          }
+        },
+        {
+          "url": "https://www.iaea.org/feeds/news",
           "status": "available",
           "error": null
         }
@@ -111,6 +119,16 @@
       "feed": "https://news.un.org/feed/subscribe/en/news/region/africa/feed/rss.xml",
       "status": "available",
       "items": [
+        {
+          "title": "WHO supports national emergency medical teams in conflict-ravaged Yemen",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169071",
+          "publishedAt": "2026-12-24T12:00:00+00:00"
+        },
+        {
+          "title": "War-torn Sudan launches polio vaccine drive in 12 states",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169070",
+          "publishedAt": "2026-12-24T12:00:00+00:00"
+        },
         {
           "title": "Sudan: 380,000 people now displaced by the escalation amid \u2018colossal\u2019 needs",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169061",
@@ -160,22 +178,12 @@
           "title": "Security Council LIVE: Armed violence wreaking havoc in Central Africa",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168985",
           "publishedAt": "2026-12-11T12:00:00+00:00"
-        },
-        {
-          "title": "South Sudan: Record 8.7 million face severe hunger as famine risk looms in five counties",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168980",
-          "publishedAt": "2026-12-10T12:00:00+00:00"
-        },
-        {
-          "title": "\u2018You can be anyone you want to be\u2019: Forced to marry at 14, Malawian woman reclaims her future",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168960",
-          "publishedAt": "2026-12-10T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 33881,
+        "bytes": 34016,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
@@ -193,57 +201,11 @@
       "source": "UN News \u00b7 Asia-Pacific",
       "feed": "https://news.un.org/feed/subscribe/en/news/region/asia-pacific/feed/rss.xml",
       "status": "available",
-      "items": [
-        {
-          "title": "Afghanistan: \u2018More and more children are going to die\u2019 as clinics close",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169027",
-          "publishedAt": "2026-12-18T12:00:00+00:00"
-        },
-        {
-          "title": "Bhutan certified malaria-free by WHO",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169011",
-          "publishedAt": "2026-12-16T12:00:00+00:00"
-        },
-        {
-          "title": "Security Council LIVE: Afghanistan in the spotlight",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168975",
-          "publishedAt": "2026-12-10T12:00:00+00:00"
-        },
-        {
-          "title": "Myanmar: Families turn to opium cultivation as poverty and displacement deepen",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168973",
-          "publishedAt": "2026-12-10T12:00:00+00:00"
-        },
-        {
-          "title": "Live: Myanmar crisis in the spotlight",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168947",
-          "publishedAt": "2026-12-07T12:00:00+00:00"
-        },
-        {
-          "title": "When harmony crosses borders",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168942",
-          "publishedAt": "2026-12-06T12:00:00+00:00"
-        },
-        {
-          "title": "Indonesia: HIV treatment coverage jumps by nearly 50 per cent",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168940",
-          "publishedAt": "2026-12-05T12:00:00+00:00"
-        },
-        {
-          "title": "Myanmar: UNICEF urges greater protection for children as violence ramps up",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168915",
-          "publishedAt": "2026-12-02T12:00:00+00:00"
-        },
-        {
-          "title": "\u2018Come right now\u2019: How a crisis centre in Samarkand helps women escape violence",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168878",
-          "publishedAt": "2026-11-26T12:00:00+00:00"
-        }
-      ],
+      "items": [],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 34087,
+        "bytes": 837,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
@@ -261,62 +223,11 @@
       "source": "UN News \u00b7 Europe",
       "feed": "https://news.un.org/feed/subscribe/en/news/region/europe/feed/rss.xml",
       "status": "available",
-      "items": [
-        {
-          "title": "Ukraine: War and cold forced nearly 4 million to flee",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169012",
-          "publishedAt": "2026-12-16T12:00:00+00:00"
-        },
-        {
-          "title": "Occupied Ukraine: Russia used schools to erode children\u2019s identity, UN inquiry finds",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169007",
-          "publishedAt": "2026-12-15T12:00:00+00:00"
-        },
-        {
-          "title": "Security Council LIVE: Ukraine under fire",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168998",
-          "publishedAt": "2026-12-14T12:00:00+00:00"
-        },
-        {
-          "title": "Serbia: UN official calls for investigation after deadly blast",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168995",
-          "publishedAt": "2026-12-14T12:00:00+00:00"
-        },
-        {
-          "title": "\u2018The issue is political\u2019: UN ready to help move critical goods across Black Sea, says UNOPS chief",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168983",
-          "publishedAt": "2026-12-10T12:00:00+00:00"
-        },
-        {
-          "title": "Civilian harm in Ukraine at highest level since early 2022, new report finds",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168969",
-          "publishedAt": "2026-12-09T12:00:00+00:00"
-        },
-        {
-          "title": "Drone strikes force children underground as Ukraine enters \u2018deadliest winter\u2019",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168957",
-          "publishedAt": "2026-12-08T12:00:00+00:00"
-        },
-        {
-          "title": "New West Africa sea tragedy believed to leave more than 100 dead",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168916",
-          "publishedAt": "2026-12-02T12:00:00+00:00"
-        },
-        {
-          "title": "World\u2019s deepest lake sends telltale climate signals as UN Water Conference nears",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168913",
-          "publishedAt": "2026-12-01T12:00:00+00:00"
-        },
-        {
-          "title": "Ukraine: Thousands of homes at risk of confiscation in occupied regions",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168897",
-          "publishedAt": "2026-11-30T12:00:00+00:00"
-        }
-      ],
+      "items": [],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 34322,
+        "bytes": 825,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
@@ -419,6 +330,11 @@
       "status": "available",
       "items": [
         {
+          "title": "UN rights chief \u2018appalled\u2019 by US plan to deport Somali refugees",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169073",
+          "publishedAt": "2026-12-24T12:00:00+00:00"
+        },
+        {
           "title": "The courage to speak out and defend human rights",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169026",
           "publishedAt": "2026-12-20T12:00:00+00:00"
@@ -447,19 +363,14 @@
           "title": "Record 1.5 million displaced in Haiti, UN migration agency reports",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168907",
           "publishedAt": "2026-12-01T12:00:00+00:00"
-        },
-        {
-          "title": "Colombia: Guterres urges renewed commitment to landmark peace deal",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168864",
-          "publishedAt": "2026-11-24T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "",
-        "bytes": 34311,
-        "signature": "3c3f786d",
-        "decodedAs": "identity"
+        "contentEncoding": "gzip",
+        "bytes": 7217,
+        "signature": "1f8b0800",
+        "decodedAs": "gzip"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -476,6 +387,16 @@
       "feed": "https://news.un.org/feed/subscribe/en/news/topic/humanitarian-aid/feed/rss.xml",
       "status": "available",
       "items": [
+        {
+          "title": "Making Christmas miracles possible in Ukraine\u2019s frontline communities",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169063",
+          "publishedAt": "2026-12-24T12:00:00+00:00"
+        },
+        {
+          "title": "WHO supports national emergency medical teams in conflict-ravaged Yemen",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169071",
+          "publishedAt": "2026-12-24T12:00:00+00:00"
+        },
         {
           "title": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169066",
@@ -525,24 +446,14 @@
           "title": "Ukraine: War and cold forced nearly 4 million to flee",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169012",
           "publishedAt": "2026-12-16T12:00:00+00:00"
-        },
-        {
-          "title": "Cuba facing its \u2018most difficult year\u2019 in decades",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169010",
-          "publishedAt": "2026-12-15T12:00:00+00:00"
-        },
-        {
-          "title": "World News in Brief: Ukraine war \u2018waged against civilians\u2019, DR Congo fighting disrupts health care, Afghanistan winter hardship",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169001",
-          "publishedAt": "2026-12-14T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "",
-        "bytes": 34877,
-        "signature": "3c3f786d",
-        "decodedAs": "identity"
+        "contentEncoding": "gzip",
+        "bytes": 7066,
+        "signature": "1f8b0800",
+        "decodedAs": "gzip"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -558,72 +469,11 @@
       "source": "UN News",
       "feed": "https://news.un.org/feed/subscribe/en/news/topic/peace-and-security/feed/rss.xml",
       "status": "available",
-      "items": [
-        {
-          "title": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169066",
-          "publishedAt": "2026-12-23T12:00:00+00:00"
-        },
-        {
-          "title": "Sudan: 380,000 people now displaced by the escalation amid \u2018colossal\u2019 needs",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169061",
-          "publishedAt": "2026-12-23T12:00:00+00:00"
-        },
-        {
-          "title": "World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response disrupted",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169058",
-          "publishedAt": "2026-12-22T12:00:00+00:00"
-        },
-        {
-          "title": "Childhood goes underground in Ukraine as fifth Christmas of full-scale war nears",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169054",
-          "publishedAt": "2026-12-22T12:00:00+00:00"
-        },
-        {
-          "title": "World News in Brief: Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deaths in China",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169043",
-          "publishedAt": "2026-12-21T12:00:00+00:00"
-        },
-        {
-          "title": "\u2018Real\u2019 risk of security vacuum as UN peacekeepers prepare to leave Lebanon",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169041",
-          "publishedAt": "2026-12-21T12:00:00+00:00"
-        },
-        {
-          "title": "Famine projected in three areas of South Sudan by March",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169040",
-          "publishedAt": "2026-12-21T12:00:00+00:00"
-        },
-        {
-          "title": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169038",
-          "publishedAt": "2026-12-21T12:00:00+00:00"
-        },
-        {
-          "title": "\u2018We need peace to stop Ebola\u2019: WHO chief warns of violence in DR Congo",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169037",
-          "publishedAt": "2026-12-20T12:00:00+00:00"
-        },
-        {
-          "title": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169035",
-          "publishedAt": "2026-12-18T12:00:00+00:00"
-        },
-        {
-          "title": "Lebanon warns of \u2018vacuum we must avoid\u2019 as UN peacekeepers prepare to leave",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169034",
-          "publishedAt": "2026-12-18T12:00:00+00:00"
-        },
-        {
-          "title": "Security Council LIVE: Bringing peacekeepers\u2019 killers to justice",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169024",
-          "publishedAt": "2026-12-17T12:00:00+00:00"
-        }
-      ],
+      "items": [],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 35650,
+        "bytes": 848,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
