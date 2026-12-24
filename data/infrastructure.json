@@ -1,12 +1,20 @@
 {
-  "generatedAt": "2026-12-24T09:20:57.528205+00:00",
+  "generatedAt": "2026-12-24T17:26:32.413980+00:00",
   "aviation": {
     "status": "available",
-    "sourceUpdated": "Thu Dec 24 09:20:28 2026 GMT",
+    "sourceUpdated": "Thu Dec 24 17:25:43 2026 GMT",
     "categories": [
       {
         "label": "Airport Closures",
         "reportedEntries": 6
+      },
+      {
+        "label": "General Arrival/Departure Delay Info",
+        "reportedEntries": 5
+      },
+      {
+        "label": "Ground Delay Programs",
+        "reportedEntries": 2
       }
     ]
   },
@@ -109,7 +117,50 @@
     ]
   },
   "broadband": {
-    "status": "retrieval_failed",
-    "indicator": "IT.NET.BBND.P2"
+    "status": "available",
+    "indicator": "IT.NET.BBND.P2",
+    "source": "https://api.worldbank.org/v2/country/USA/indicator/IT.NET.BBND.P2?format=json&per_page=30",
+    "annual": [
+      {
+        "year": 2016,
+        "value": 32.1144006365866
+      },
+      {
+        "year": 2017,
+        "value": 32.5702836317829
+      },
+      {
+        "year": 2018,
+        "value": 33.0559177307939
+      },
+      {
+        "year": 2019,
+        "value": 33.835216356436
+      },
+      {
+        "year": 2020,
+        "value": 35.7156999293054
+      },
+      {
+        "year": 2021,
+        "value": 37.0074278936277
+      },
+      {
+        "year": 2022,
+        "value": 37.4887954801437
+      },
+      {
+        "year": 2023,
+        "value": 38.0939254696383
+      },
+      {
+        "year": 2024,
+        "value": 38.8571729185245
+      },
+      {
+        "year": 2025,
+        "value": 39.1063809406107
+      }
+    ]
   }
 }
