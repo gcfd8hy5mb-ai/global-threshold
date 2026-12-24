@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T18:57:01.910649+00:00",
+  "generatedAt": "2026-12-24T00:13:17.892886+00:00",
   "sources": [
     {
       "id": "geo-osce",
@@ -28,6 +28,11 @@
       "feed": "https://www.iaea.org/feeds/news",
       "status": "available",
       "items": [
+        {
+          "title": "Update 381 \u2013 IAEA Director General Statement on Situation in Ukraine",
+          "url": "http://www.iaea.org/newscenter/pressreleases/update-381-iaea-director-general-statement-on-situation-in-ukraine",
+          "publishedAt": "2026-12-23T18:23:57+00:00"
+        },
         {
           "title": "IAEA Tackles Nutrition Gaps in Cancer Care",
           "url": "http://www.iaea.org/newscenter/news/iaea-tackles-nutrition-gaps-in-cancer-care",
@@ -82,17 +87,12 @@
           "title": "The Scientists Learning to Read a Changing Ocean",
           "url": "http://www.iaea.org/newscenter/news/the-scientists-learning-to-read-a-changing-ocean",
           "publishedAt": "2026-12-16T12:12:47+00:00"
-        },
-        {
-          "title": "IAEA Toolkit Helps Regulators Cooperate on SMRs",
-          "url": "http://www.iaea.org/newscenter/news/iaea-toolkit-helps-regulators-cooperate-on-smrs",
-          "publishedAt": "2026-12-16T11:30:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 127601,
+        "bytes": 127542,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
@@ -174,10 +174,10 @@
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "gzip",
-        "bytes": 6505,
-        "signature": "1f8b0800",
-        "decodedAs": "gzip"
+        "contentEncoding": "",
+        "bytes": 33881,
+        "signature": "3c3f786d",
+        "decodedAs": "identity"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -242,10 +242,10 @@
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "",
-        "bytes": 34087,
-        "signature": "3c3f786d",
-        "decodedAs": "identity"
+        "contentEncoding": "gzip",
+        "bytes": 7159,
+        "signature": "1f8b0800",
+        "decodedAs": "gzip"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -315,10 +315,10 @@
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "",
-        "bytes": 34322,
-        "signature": "3c3f786d",
-        "decodedAs": "identity"
+        "contentEncoding": "gzip",
+        "bytes": 7040,
+        "signature": "1f8b0800",
+        "decodedAs": "gzip"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -398,10 +398,10 @@
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "gzip",
-        "bytes": 7063,
-        "signature": "1f8b0800",
-        "decodedAs": "gzip"
+        "contentEncoding": "",
+        "bytes": 34308,
+        "signature": "3c3f786d",
+        "decodedAs": "identity"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -456,10 +456,10 @@
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "gzip",
-        "bytes": 7223,
-        "signature": "1f8b0800",
-        "decodedAs": "gzip"
+        "contentEncoding": "",
+        "bytes": 34311,
+        "signature": "3c3f786d",
+        "decodedAs": "identity"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -476,6 +476,11 @@
       "feed": "https://news.un.org/feed/subscribe/en/news/topic/humanitarian-aid/feed/rss.xml",
       "status": "available",
       "items": [
+        {
+          "title": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169066",
+          "publishedAt": "2026-12-23T12:00:00+00:00"
+        },
         {
           "title": "Sudan: 380,000 people now displaced by the escalation amid \u2018colossal\u2019 needs",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169061",
@@ -530,17 +535,12 @@
           "title": "World News in Brief: Ukraine war \u2018waged against civilians\u2019, DR Congo fighting disrupts health care, Afghanistan winter hardship",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169001",
           "publishedAt": "2026-12-14T12:00:00+00:00"
-        },
-        {
-          "title": "Escalating violence in Sudan\u2019s Blue Nile displaces thousands",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168997",
-          "publishedAt": "2026-12-14T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "gzip",
-        "bytes": 6970,
+        "bytes": 7035,
         "signature": "1f8b0800",
         "decodedAs": "gzip"
       },
@@ -559,6 +559,11 @@
       "feed": "https://news.un.org/feed/subscribe/en/news/topic/peace-and-security/feed/rss.xml",
       "status": "available",
       "items": [
+        {
+          "title": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169066",
+          "publishedAt": "2026-12-23T12:00:00+00:00"
+        },
         {
           "title": "Sudan: 380,000 people now displaced by the escalation amid \u2018colossal\u2019 needs",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169061",
@@ -613,17 +618,12 @@
           "title": "Security Council LIVE: Bringing peacekeepers\u2019 killers to justice",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169024",
           "publishedAt": "2026-12-17T12:00:00+00:00"
-        },
-        {
-          "title": "South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appeal launches",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169023",
-          "publishedAt": "2026-12-17T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 35612,
+        "bytes": 35650,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
