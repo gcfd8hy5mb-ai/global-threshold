@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-25T06:56:47.732034+00:00",
+  "generatedAt": "2026-12-25T15:57:59.856323+00:00",
   "aviation": {
     "status": "available",
-    "sourceUpdated": "Fri Dec 25 06:56:47 2026 GMT",
+    "sourceUpdated": "Fri Dec 25 15:57:38 2026 GMT",
     "categories": [
       {
         "label": "Airport Closures",
-        "reportedEntries": 8
+        "reportedEntries": 7
       }
     ]
   },
@@ -15,51 +15,8 @@
     "source": "https://www.eia.gov/electricity/annual/table.php?t=epa_11_01.html"
   },
   "waterAccess": {
-    "status": "available",
-    "indicator": "SH.H2O.SMDW.ZS",
-    "source": "https://api.worldbank.org/v2/country/USA/indicator/SH.H2O.SMDW.ZS?format=json&per_page=30",
-    "annual": [
-      {
-        "year": 2015,
-        "value": 96.3747156560664
-      },
-      {
-        "year": 2016,
-        "value": 96.5350702012036
-      },
-      {
-        "year": 2017,
-        "value": 96.6943498319154
-      },
-      {
-        "year": 2018,
-        "value": 96.8524248605791
-      },
-      {
-        "year": 2019,
-        "value": 97.0093306324818
-      },
-      {
-        "year": 2020,
-        "value": 97.1649564638787
-      },
-      {
-        "year": 2021,
-        "value": 97.3193057406534
-      },
-      {
-        "year": 2022,
-        "value": 97.4683905274108
-      },
-      {
-        "year": 2023,
-        "value": 97.5661860919937
-      },
-      {
-        "year": 2024,
-        "value": 97.5676884437325
-      }
-    ]
+    "status": "retrieval_failed",
+    "indicator": "SH.H2O.SMDW.ZS"
   },
   "internetUse": {
     "status": "available",
