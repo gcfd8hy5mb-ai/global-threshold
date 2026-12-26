@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T14:51:46.024726+00:00",
+  "generatedAt": "2026-12-26T20:05:13.084246+00:00",
   "sources": [
     {
       "id": "geo-osce",
@@ -477,6 +477,11 @@
       "status": "available",
       "items": [
         {
+          "title": "\u2018It is never the same work\u2019: The field veterans behind the UN\u2019s biggest emergency aid hub",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169068",
+          "publishedAt": "2026-12-26T12:00:00+00:00"
+        },
+        {
           "title": "Yemen: Women forced into roadside births amid funding cuts",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169056",
           "publishedAt": "2026-12-25T12:00:00+00:00"
@@ -530,17 +535,12 @@
           "title": "South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appeal launches",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169023",
           "publishedAt": "2026-12-17T12:00:00+00:00"
-        },
-        {
-          "title": "UN rights chief warns of humanitarian catastrophe in besieged Taiz",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169020",
-          "publishedAt": "2026-12-17T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "gzip",
-        "bytes": 7033,
+        "bytes": 7039,
         "signature": "1f8b0800",
         "decodedAs": "gzip"
       },
@@ -559,6 +559,11 @@
       "feed": "https://news.un.org/feed/subscribe/en/news/topic/peace-and-security/feed/rss.xml",
       "status": "available",
       "items": [
+        {
+          "title": "\u2018It is never the same work\u2019: The field veterans behind the UN\u2019s biggest emergency aid hub",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169068",
+          "publishedAt": "2026-12-26T12:00:00+00:00"
+        },
         {
           "title": "Yemen: Women forced into roadside births amid funding cuts",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169056",
@@ -613,17 +618,12 @@
           "title": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169035",
           "publishedAt": "2026-12-18T12:00:00+00:00"
-        },
-        {
-          "title": "Lebanon warns of \u2018vacuum we must avoid\u2019 as UN peacekeepers prepare to leave",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169034",
-          "publishedAt": "2026-12-18T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "gzip",
-        "bytes": 7413,
+        "bytes": 7403,
         "signature": "1f8b0800",
         "decodedAs": "gzip"
       },
@@ -658,16 +658,6 @@
           "publishedAt": "2026-12-16T12:00:00+00:00"
         },
         {
-          "title": "Strike Force Unseals Charges Against Chinese National Facilitating Internet to Burma Scam Compounds, in Coordination with Designation by the Dept. of Treasury",
-          "url": "https://www.justice.gov/usao-dc/pr/strike-force-unseals-charges-against-chinese-national-facilitating-internet-burma-scam",
-          "publishedAt": "2026-12-15T12:00:00+00:00"
-        },
-        {
-          "title": "Dual U.S. and Russian Citizen Indicted for Conspiring to Violate Sanctions",
-          "url": "https://www.justice.gov/opa/pr/dual-us-and-russian-citizen-indicted-conspiring-violate-sanctions",
-          "publishedAt": "2026-12-14T12:00:00+00:00"
-        },
-        {
           "title": "Department of Justice Files Case in U.S. Alien Terrorist Removal Court to Deport Iraqi Alien Who Led Terrorists to Attack U.S. Forces in Iraq",
           "url": "https://www.justice.gov/opa/pr/department-justice-files-case-us-alien-terrorist-removal-court-deport-iraqi-alien-who-led",
           "publishedAt": "2026-12-14T12:00:00+00:00"
@@ -688,25 +678,35 @@
           "publishedAt": "2026-12-10T12:00:00+00:00"
         },
         {
-          "title": "Justice Department Announces Resolution of Investigation into Houston-Based Kodiak Gas Services Following Voluntary Self-Disclosure of Payments to Designated Terrorist Cartel and Local Officials",
-          "url": "https://www.justice.gov/opa/pr/justice-department-announces-resolution-investigation-houston-based-kodiak-gas-services",
-          "publishedAt": "2026-12-10T12:00:00+00:00"
-        },
-        {
           "title": "Cameroonian National Pleads Guilty to Providing Material Support for Conspiracy to Murder, Maim, and Kidnap Individuals in Cameroon",
           "url": "https://www.justice.gov/usao-md/pr/cameroonian-national-pleads-guilty-providing-material-support-conspiracy-murder-maim-and",
           "publishedAt": "2026-12-10T12:00:00+00:00"
         },
         {
-          "title": "Cameroonian National Pleads Guilty to Conspiring to Provide Material Support to Armed Separatist Fighters to Murder, Kidnap, and Maim Cameroonian Civilians",
-          "url": "https://www.justice.gov/opa/pr/cameroonian-national-pleads-guilty-conspiring-provide-material-support-armed-separatist",
+          "title": "New Jersey Man Convicted of Terrorism Offenses Related to His Attempted Murder of Salman Rushdie Sentenced to 30 Years in Prison",
+          "url": "https://www.justice.gov/opa/pr/new-jersey-man-convicted-terrorism-offenses-related-his-attempted-murder-salman-rushdie",
           "publishedAt": "2026-12-10T12:00:00+00:00"
+        },
+        {
+          "title": "Ecuadorian-U.S. Dual Citizen Charged in the United States for Providing Defense Services to the Chinese Military and Engaging in Money Laundering",
+          "url": "https://www.justice.gov/opa/pr/ecuadorian-us-dual-citizen-charged-united-states-providing-defense-services-chinese-military",
+          "publishedAt": "2026-12-10T12:00:00+00:00"
+        },
+        {
+          "title": "Three Defendants Charged in Superseding Indictment with Conspiring to Divert U.S. Technology to China",
+          "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+          "publishedAt": "2026-12-08T12:00:00+00:00"
+        },
+        {
+          "title": "South Florida Resident Sentenced for Smuggling Firearms from Florida to Haiti as Part of Homeland Security Task Force Initiative",
+          "url": "https://www.justice.gov/opa/pr/south-florida-resident-sentenced-smuggling-firearms-florida-haiti-part-homeland-security",
+          "publishedAt": "2026-12-04T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 22611,
+        "bytes": 21965,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
