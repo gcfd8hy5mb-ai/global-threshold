@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T20:05:13.084246+00:00",
+  "generatedAt": "2026-12-26T23:37:01.713161+00:00",
   "sources": [
     {
       "id": "geo-osce",
@@ -237,10 +237,10 @@
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "gzip",
-        "bytes": 7151,
-        "signature": "1f8b0800",
-        "decodedAs": "gzip"
+        "contentEncoding": "",
+        "bytes": 34087,
+        "signature": "3c3f786d",
+        "decodedAs": "identity"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -315,10 +315,10 @@
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "",
-        "bytes": 34287,
-        "signature": "3c3f786d",
-        "decodedAs": "identity"
+        "contentEncoding": "gzip",
+        "bytes": 7000,
+        "signature": "1f8b0800",
+        "decodedAs": "gzip"
       },
       "xmlRepaired": false,
       "attempts": [
