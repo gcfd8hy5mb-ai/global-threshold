@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T15:16:30.664420+00:00",
+  "generatedAt": "2026-12-27T20:36:19.132407+00:00",
   "sources": [
     {
       "id": "geo-osce",
@@ -112,6 +112,11 @@
       "status": "available",
       "items": [
         {
+          "title": "\u2018My baby cries day and night\u2019: Mothers go hungry as famine threatens South Sudan",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169072",
+          "publishedAt": "2026-12-27T12:00:00+00:00"
+        },
+        {
           "title": "UN rights chief \u2018appalled\u2019 by US plan to deport Somali refugees",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169073",
           "publishedAt": "2026-12-24T12:00:00+00:00"
@@ -165,19 +170,14 @@
           "title": "El Ni\u00f1o threatens more than 2 million children in Burundi",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168996",
           "publishedAt": "2026-12-14T12:00:00+00:00"
-        },
-        {
-          "title": "DR Congo: Ebola cases top 13,000 as fighting hampers response",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168991",
-          "publishedAt": "2026-12-11T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "gzip",
-        "bytes": 6583,
-        "signature": "1f8b0800",
-        "decodedAs": "gzip"
+        "contentEncoding": "",
+        "bytes": 33995,
+        "signature": "3c3f786d",
+        "decodedAs": "identity"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -398,10 +398,10 @@
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "gzip",
-        "bytes": 7104,
-        "signature": "1f8b0800",
-        "decodedAs": "gzip"
+        "contentEncoding": "",
+        "bytes": 34404,
+        "signature": "3c3f786d",
+        "decodedAs": "identity"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -456,10 +456,10 @@
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "",
-        "bytes": 34282,
-        "signature": "3c3f786d",
-        "decodedAs": "identity"
+        "contentEncoding": "gzip",
+        "bytes": 7220,
+        "signature": "1f8b0800",
+        "decodedAs": "gzip"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -476,6 +476,11 @@
       "feed": "https://news.un.org/feed/subscribe/en/news/topic/humanitarian-aid/feed/rss.xml",
       "status": "available",
       "items": [
+        {
+          "title": "\u2018My baby cries day and night\u2019: Mothers go hungry as famine threatens South Sudan",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169072",
+          "publishedAt": "2026-12-27T12:00:00+00:00"
+        },
         {
           "title": "\u2018It is never the same work\u2019: The field veterans behind the UN\u2019s biggest emergency aid hub",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169068",
@@ -530,17 +535,12 @@
           "title": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169035",
           "publishedAt": "2026-12-18T12:00:00+00:00"
-        },
-        {
-          "title": "South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appeal launches",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169023",
-          "publishedAt": "2026-12-17T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "gzip",
-        "bytes": 7039,
+        "bytes": 7015,
         "signature": "1f8b0800",
         "decodedAs": "gzip"
       },
@@ -559,6 +559,11 @@
       "feed": "https://news.un.org/feed/subscribe/en/news/topic/peace-and-security/feed/rss.xml",
       "status": "available",
       "items": [
+        {
+          "title": "Escalating violence forces thousands to flee in Sudan",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169076",
+          "publishedAt": "2026-12-27T12:00:00+00:00"
+        },
         {
           "title": "\u2018It is never the same work\u2019: The field veterans behind the UN\u2019s biggest emergency aid hub",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169068",
@@ -613,17 +618,12 @@
           "title": "\u2018We need peace to stop Ebola\u2019: WHO chief warns of violence in DR Congo",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169037",
           "publishedAt": "2026-12-20T12:00:00+00:00"
-        },
-        {
-          "title": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169035",
-          "publishedAt": "2026-12-18T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 35589,
+        "bytes": 35555,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
