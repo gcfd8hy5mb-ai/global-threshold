@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T06:08:14.888783+00:00",
+  "generatedAt": "2026-12-28T18:55:39.656567+00:00",
   "sources": [
     {
       "id": "geo-osce",
@@ -174,10 +174,10 @@
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "gzip",
-        "bytes": 6595,
-        "signature": "1f8b0800",
-        "decodedAs": "gzip"
+        "contentEncoding": "",
+        "bytes": 34004,
+        "signature": "3c3f786d",
+        "decodedAs": "identity"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -237,10 +237,10 @@
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "gzip",
-        "bytes": 7154,
-        "signature": "1f8b0800",
-        "decodedAs": "gzip"
+        "contentEncoding": "",
+        "bytes": 34087,
+        "signature": "3c3f786d",
+        "decodedAs": "identity"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -544,10 +544,10 @@
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "gzip",
-        "bytes": 6956,
-        "signature": "1f8b0800",
-        "decodedAs": "gzip"
+        "contentEncoding": "",
+        "bytes": 34691,
+        "signature": "3c3f786d",
+        "decodedAs": "identity"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -564,6 +564,11 @@
       "feed": "https://news.un.org/feed/subscribe/en/news/topic/peace-and-security/feed/rss.xml",
       "status": "available",
       "items": [
+        {
+          "title": "UN envoy urges stronger protection for children caught in armed conflict",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169079",
+          "publishedAt": "2026-12-28T12:00:00+00:00"
+        },
         {
           "title": "Escalating violence forces thousands to flee in Sudan",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169076",
@@ -618,17 +623,12 @@
           "title": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169038",
           "publishedAt": "2026-12-21T12:00:00+00:00"
-        },
-        {
-          "title": "\u2018We need peace to stop Ebola\u2019: WHO chief warns of violence in DR Congo",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169037",
-          "publishedAt": "2026-12-20T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 35555,
+        "bytes": 35457,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
