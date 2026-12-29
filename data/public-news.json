@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T02:54:55.045559+00:00",
+  "generatedAt": "2026-12-29T12:22:42.255365+00:00",
   "sources": [
     {
       "id": "geo-osce",
@@ -28,6 +28,11 @@
       "feed": "https://www.iaea.org/feeds/news",
       "status": "available",
       "items": [
+        {
+          "title": "New IAEA Project Seeks to Transform Plastic Waste into Useful Materials and Fuels",
+          "url": "http://www.iaea.org/newscenter/news/new-iaea-project-seeks-to-transform-plastic-waste-into-useful-materials-and-fuels",
+          "publishedAt": "2026-12-29T10:00:08+00:00"
+        },
         {
           "title": "Update 381 \u2013 IAEA Director General Statement on Situation in Ukraine",
           "url": "http://www.iaea.org/newscenter/pressreleases/update-381-iaea-director-general-statement-on-situation-in-ukraine",
@@ -82,17 +87,12 @@
           "title": "Lithuania Explores Small Modular Reactor Options with IAEA Support",
           "url": "http://www.iaea.org/newscenter/news/lithuania-explores-small-modular-reactor-options-with-iaea-support",
           "publishedAt": "2026-12-17T12:14:32+00:00"
-        },
-        {
-          "title": "The Scientists Learning to Read a Changing Ocean",
-          "url": "http://www.iaea.org/newscenter/news/the-scientists-learning-to-read-a-changing-ocean",
-          "publishedAt": "2026-12-16T12:12:47+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 127542,
+        "bytes": 127832,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
@@ -174,10 +174,10 @@
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "gzip",
-        "bytes": 6601,
-        "signature": "1f8b0800",
-        "decodedAs": "gzip"
+        "contentEncoding": "",
+        "bytes": 34004,
+        "signature": "3c3f786d",
+        "decodedAs": "identity"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -403,10 +403,10 @@
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "",
-        "bytes": 34404,
-        "signature": "3c3f786d",
-        "decodedAs": "identity"
+        "contentEncoding": "gzip",
+        "bytes": 7107,
+        "signature": "1f8b0800",
+        "decodedAs": "gzip"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -423,6 +423,11 @@
       "feed": "https://news.un.org/feed/subscribe/en/news/region/americas/feed/rss.xml",
       "status": "available",
       "items": [
+        {
+          "title": "Haiti: UN deputy chief calls for peace, security and early recovery",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169084",
+          "publishedAt": "2026-12-29T12:00:00+00:00"
+        },
         {
           "title": "US military attack on Cuba violates international law says UN chief",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169081",
@@ -472,7 +477,7 @@
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 34094,
+        "bytes": 33977,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
@@ -555,7 +560,7 @@
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "gzip",
-        "bytes": 6851,
+        "bytes": 6854,
         "signature": "1f8b0800",
         "decodedAs": "gzip"
       },
@@ -574,6 +579,11 @@
       "feed": "https://news.un.org/feed/subscribe/en/news/topic/peace-and-security/feed/rss.xml",
       "status": "available",
       "items": [
+        {
+          "title": "Haiti: UN deputy chief calls for peace, security and early recovery",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169084",
+          "publishedAt": "2026-12-29T12:00:00+00:00"
+        },
         {
           "title": "US military attack on Cuba violates international law says UN chief",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169081",
@@ -628,17 +638,12 @@
           "title": "\u2018Real\u2019 risk of security vacuum as UN peacekeepers prepare to leave Lebanon",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169041",
           "publishedAt": "2026-12-21T12:00:00+00:00"
-        },
-        {
-          "title": "Famine projected in three areas of South Sudan by March",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169040",
-          "publishedAt": "2026-12-21T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 35449,
+        "bytes": 35474,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
