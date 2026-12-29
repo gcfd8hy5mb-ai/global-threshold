@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T12:22:42.255365+00:00",
+  "generatedAt": "2026-12-29T22:11:00.799912+00:00",
   "sources": [
     {
       "id": "geo-osce",
@@ -403,10 +403,10 @@
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "gzip",
-        "bytes": 7107,
-        "signature": "1f8b0800",
-        "decodedAs": "gzip"
+        "contentEncoding": "",
+        "bytes": 34404,
+        "signature": "3c3f786d",
+        "decodedAs": "identity"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -424,7 +424,12 @@
       "status": "available",
       "items": [
         {
-          "title": "Haiti: UN deputy chief calls for peace, security and early recovery",
+          "title": "Security Council LIVE: US attack on Cuba",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169085",
+          "publishedAt": "2026-12-29T12:00:00+00:00"
+        },
+        {
+          "title": "Haitians want \u2018future with hope\u2019: UN deputy chief",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169084",
           "publishedAt": "2026-12-29T12:00:00+00:00"
         },
@@ -477,7 +482,7 @@
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 33977,
+        "bytes": 33891,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
@@ -560,7 +565,7 @@
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "gzip",
-        "bytes": 6854,
+        "bytes": 6859,
         "signature": "1f8b0800",
         "decodedAs": "gzip"
       },
@@ -580,7 +585,17 @@
       "status": "available",
       "items": [
         {
-          "title": "Haiti: UN deputy chief calls for peace, security and early recovery",
+          "title": "Sudan: WFP reaches fewer people as funding falls short",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169086",
+          "publishedAt": "2026-12-29T12:00:00+00:00"
+        },
+        {
+          "title": "Security Council LIVE: US attack on Cuba",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169085",
+          "publishedAt": "2026-12-29T12:00:00+00:00"
+        },
+        {
+          "title": "Haitians want \u2018future with hope\u2019: UN deputy chief",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169084",
           "publishedAt": "2026-12-29T12:00:00+00:00"
         },
@@ -628,22 +643,12 @@
           "title": "Childhood goes underground in Ukraine as fifth Christmas of full-scale war nears",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169054",
           "publishedAt": "2026-12-22T12:00:00+00:00"
-        },
-        {
-          "title": "World News in Brief: Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deaths in China",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169043",
-          "publishedAt": "2026-12-21T12:00:00+00:00"
-        },
-        {
-          "title": "\u2018Real\u2019 risk of security vacuum as UN peacekeepers prepare to leave Lebanon",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169041",
-          "publishedAt": "2026-12-21T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 35474,
+        "bytes": 35258,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
