@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T06:06:34.039945+00:00",
+  "generatedAt": "2026-12-30T15:59:36.456613+00:00",
   "sources": [
     {
       "id": "geo-osce",
@@ -112,6 +112,16 @@
       "status": "available",
       "items": [
         {
+          "title": "World News in Brief: More people displaced in Yemen, \u2018dire\u2019 conditions in rain-hit Gaza, WHO reports funding crisis",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169087",
+          "publishedAt": "2026-12-29T12:00:00+00:00"
+        },
+        {
+          "title": "Sudan: WFP reaches fewer people as funding falls short",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169086",
+          "publishedAt": "2026-12-29T12:00:00+00:00"
+        },
+        {
           "title": "Escalating violence forces thousands to flee in Sudan",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169076",
           "publishedAt": "2026-12-27T12:00:00+00:00"
@@ -160,22 +170,12 @@
           "title": "\u2018We need peace to stop Ebola\u2019: WHO chief warns of violence in DR Congo",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169037",
           "publishedAt": "2026-12-20T12:00:00+00:00"
-        },
-        {
-          "title": "South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appeal launches",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169023",
-          "publishedAt": "2026-12-17T12:00:00+00:00"
-        },
-        {
-          "title": "Escalating violence in Sudan\u2019s Blue Nile displaces thousands",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168997",
-          "publishedAt": "2026-12-14T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 34004,
+        "bytes": 33955,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
@@ -194,6 +194,16 @@
       "feed": "https://news.un.org/feed/subscribe/en/news/region/asia-pacific/feed/rss.xml",
       "status": "available",
       "items": [
+        {
+          "title": "UN agencies assist 240 people rescued off southern Thailand amid trafficking concerns",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169089",
+          "publishedAt": "2026-12-30T12:00:00+00:00"
+        },
+        {
+          "title": "World News in Brief: More people displaced in Yemen, \u2018dire\u2019 conditions in rain-hit Gaza, WHO reports funding crisis",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169087",
+          "publishedAt": "2026-12-29T12:00:00+00:00"
+        },
         {
           "title": "Afghanistan faces deepening humanitarian crisis in 2027",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169082",
@@ -243,7 +253,7 @@
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 34072,
+        "bytes": 33931,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
@@ -262,6 +272,11 @@
       "feed": "https://news.un.org/feed/subscribe/en/news/region/europe/feed/rss.xml",
       "status": "available",
       "items": [
+        {
+          "title": "World News in Brief: More people displaced in Yemen, \u2018dire\u2019 conditions in rain-hit Gaza, WHO reports funding crisis",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169087",
+          "publishedAt": "2026-12-29T12:00:00+00:00"
+        },
         {
           "title": "Making Christmas miracles possible in Ukraine\u2019s frontline communities",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169063",
@@ -311,17 +326,12 @@
           "title": "World\u2019s deepest lake sends telltale climate signals as UN Water Conference nears",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168913",
           "publishedAt": "2026-12-01T12:00:00+00:00"
-        },
-        {
-          "title": "Ukraine: Thousands of homes at risk of confiscation in occupied regions",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168897",
-          "publishedAt": "2026-11-30T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 34287,
+        "bytes": 34313,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
@@ -340,6 +350,16 @@
       "feed": "https://news.un.org/feed/subscribe/en/news/region/middle-east/feed/rss.xml",
       "status": "available",
       "items": [
+        {
+          "title": "UN upholds commitment to Lebanon as peacekeeping force prepares to withdraw",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169088",
+          "publishedAt": "2026-12-30T12:00:00+00:00"
+        },
+        {
+          "title": "World News in Brief: More people displaced in Yemen, \u2018dire\u2019 conditions in rain-hit Gaza, WHO reports funding crisis",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169087",
+          "publishedAt": "2026-12-29T12:00:00+00:00"
+        },
         {
           "title": "Christmas in Gaza: Wishes of peace and justice for all",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169074",
@@ -389,22 +409,12 @@
           "title": "Syria finds two more suspected chemical bombs, watchdog tells Security Council",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169002",
           "publishedAt": "2026-12-14T12:00:00+00:00"
-        },
-        {
-          "title": "Bringing war-torn Gaza\u2019s historic Firas Market back to life",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168987",
-          "publishedAt": "2026-12-12T12:00:00+00:00"
-        },
-        {
-          "title": "Security Council LIVE: Syria\u2019s fragile progress",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168990",
-          "publishedAt": "2026-12-11T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 34404,
+        "bytes": 34351,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
@@ -502,6 +512,16 @@
       "status": "available",
       "items": [
         {
+          "title": "World News in Brief: More people displaced in Yemen, \u2018dire\u2019 conditions in rain-hit Gaza, WHO reports funding crisis",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169087",
+          "publishedAt": "2026-12-29T12:00:00+00:00"
+        },
+        {
+          "title": "Sudan: WFP reaches fewer people as funding falls short",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169086",
+          "publishedAt": "2026-12-29T12:00:00+00:00"
+        },
+        {
           "title": "Afghanistan faces deepening humanitarian crisis in 2027",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169082",
           "publishedAt": "2026-12-28T12:00:00+00:00"
@@ -550,24 +570,14 @@
           "title": "Sudan: 380,000 people now displaced by the escalation amid \u2018colossal\u2019 needs",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169061",
           "publishedAt": "2026-12-23T12:00:00+00:00"
-        },
-        {
-          "title": "World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response disrupted",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169058",
-          "publishedAt": "2026-12-22T12:00:00+00:00"
-        },
-        {
-          "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169046",
-          "publishedAt": "2026-12-22T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "",
-        "bytes": 34399,
-        "signature": "3c3f786d",
-        "decodedAs": "identity"
+        "contentEncoding": "gzip",
+        "bytes": 6936,
+        "signature": "1f8b0800",
+        "decodedAs": "gzip"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -584,6 +594,16 @@
       "feed": "https://news.un.org/feed/subscribe/en/news/topic/peace-and-security/feed/rss.xml",
       "status": "available",
       "items": [
+        {
+          "title": "UN upholds commitment to Lebanon as peacekeeping force prepares to withdraw",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169088",
+          "publishedAt": "2026-12-30T12:00:00+00:00"
+        },
+        {
+          "title": "World News in Brief: More people displaced in Yemen, \u2018dire\u2019 conditions in rain-hit Gaza, WHO reports funding crisis",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169087",
+          "publishedAt": "2026-12-29T12:00:00+00:00"
+        },
         {
           "title": "Sudan: WFP reaches fewer people as funding falls short",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169086",
@@ -633,22 +653,12 @@
           "title": "Sudan: 380,000 people now displaced by the escalation amid \u2018colossal\u2019 needs",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169061",
           "publishedAt": "2026-12-23T12:00:00+00:00"
-        },
-        {
-          "title": "World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response disrupted",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169058",
-          "publishedAt": "2026-12-22T12:00:00+00:00"
-        },
-        {
-          "title": "Childhood goes underground in Ukraine as fifth Christmas of full-scale war nears",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169054",
-          "publishedAt": "2026-12-22T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 35258,
+        "bytes": 35009,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
