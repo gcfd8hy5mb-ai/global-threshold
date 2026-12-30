@@ -1,7 +1,10 @@
 {
-  "generatedAt": "2026-12-30T07:22:51.393180+00:00",
-  "status": "available",
-  "error": null,
+  "generatedAt": "2026-12-30T19:55:54.739885+00:00",
+  "status": "retrieval_failed",
+  "error": {
+    "type": "HTTPError",
+    "httpStatus": 500
+  },
   "examined": 0,
   "skipped": 0,
   "items": []
