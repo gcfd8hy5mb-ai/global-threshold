@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T22:11:00.799912+00:00",
+  "generatedAt": "2026-12-30T06:06:34.039945+00:00",
   "sources": [
     {
       "id": "geo-osce",
@@ -564,10 +564,10 @@
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "gzip",
-        "bytes": 6859,
-        "signature": "1f8b0800",
-        "decodedAs": "gzip"
+        "contentEncoding": "",
+        "bytes": 34399,
+        "signature": "3c3f786d",
+        "decodedAs": "identity"
       },
       "xmlRepaired": false,
       "attempts": [
