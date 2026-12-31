@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T07:58:42.845Z",
-  "snapshotAt": "2026-12-30T03:35:26.497270+00:00",
+  "generatedAt": "2026-12-31T07:59:02.844Z",
+  "snapshotAt": "2026-12-31T03:45:04.876499+00:00",
   "method": "retrospective-revised-observations-v1",
   "limitations": "Observation-date alignment only. Publication delays and revisions are not reconstructed. Scores are exploratory diagnostics, not forecasts, probabilities, or predictive validation.",
   "coverage": [
@@ -27,16 +27,16 @@
     },
     {
       "id": "DFF",
-      "count": 3694,
+      "count": 3695,
       "first": "2016-11-17",
-      "last": "2026-12-28",
+      "last": "2026-12-29",
       "status": "available"
     },
     {
       "id": "DGS10",
-      "count": 2527,
+      "count": 2528,
       "first": "2016-11-17",
-      "last": "2026-12-29",
+      "last": "2026-12-30",
       "status": "available"
     },
     {
@@ -69,23 +69,23 @@
     },
     {
       "id": "DGS2",
-      "count": 2527,
+      "count": 2528,
       "first": "2016-11-17",
-      "last": "2026-12-29",
+      "last": "2026-12-30",
       "status": "available"
     },
     {
       "id": "DGS3MO",
-      "count": 2527,
+      "count": 2528,
       "first": "2016-11-17",
-      "last": "2026-12-29",
+      "last": "2026-12-30",
       "status": "available"
     },
     {
       "id": "NFCI",
-      "count": 527,
+      "count": 528,
       "first": "2016-11-18",
-      "last": "2026-12-18",
+      "last": "2026-12-25",
       "status": "available"
     },
     {
