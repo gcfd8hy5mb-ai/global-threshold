@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T12:40:52.184402+00:00",
+  "generatedAt": "2027-01-01T22:12:19.075177+00:00",
   "sources": [
     {
       "id": "geo-osce",
@@ -336,6 +336,11 @@
       "status": "available",
       "items": [
         {
+          "title": "Gaza and West Bank: Palestinians still facing death and violence",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169096",
+          "publishedAt": "2026-12-31T12:00:00+00:00"
+        },
+        {
           "title": "Gaza farmers slowly return to damaged fields",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169094",
           "publishedAt": "2026-12-31T12:00:00+00:00"
@@ -389,17 +394,12 @@
           "title": "UN rights chief warns of humanitarian catastrophe in besieged Taiz",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169020",
           "publishedAt": "2026-12-17T12:00:00+00:00"
-        },
-        {
-          "title": "Four Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169017",
-          "publishedAt": "2026-12-16T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 34343,
+        "bytes": 34319,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
@@ -492,6 +492,11 @@
       "status": "available",
       "items": [
         {
+          "title": "World News in Brief: Escalating violence in Sudan\u2019s Gedaref state, \u2018Gruesome killings\u2019 in Mozambique, UN peacekeepers in Lebanon begin withdrawal",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169098",
+          "publishedAt": "2026-12-31T12:00:00+00:00"
+        },
+        {
           "title": "Gaza farmers slowly return to damaged fields",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169094",
           "publishedAt": "2026-12-31T12:00:00+00:00"
@@ -545,19 +550,14 @@
           "title": "Yemen: Women forced into roadside births amid funding cuts",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169056",
           "publishedAt": "2026-12-25T12:00:00+00:00"
-        },
-        {
-          "title": "Making Christmas miracles possible in Ukraine\u2019s frontline communities",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169063",
-          "publishedAt": "2026-12-24T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
-        "contentEncoding": "",
-        "bytes": 34242,
-        "signature": "3c3f786d",
-        "decodedAs": "identity"
+        "contentEncoding": "gzip",
+        "bytes": 6878,
+        "signature": "1f8b0800",
+        "decodedAs": "gzip"
       },
       "xmlRepaired": false,
       "attempts": [
@@ -574,6 +574,11 @@
       "feed": "https://news.un.org/feed/subscribe/en/news/topic/peace-and-security/feed/rss.xml",
       "status": "available",
       "items": [
+        {
+          "title": "World News in Brief: Escalating violence in Sudan\u2019s Gedaref state, \u2018Gruesome killings\u2019 in Mozambique, UN peacekeepers in Lebanon begin withdrawal",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169098",
+          "publishedAt": "2026-12-31T12:00:00+00:00"
+        },
         {
           "title": "UN chief lays wreath in honour of fallen UN personnel and bids farewell to staff at the close of his tenure",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169091",
@@ -628,17 +633,12 @@
           "title": "Yemen: Women forced into roadside births amid funding cuts",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169056",
           "publishedAt": "2026-12-25T12:00:00+00:00"
-        },
-        {
-          "title": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169066",
-          "publishedAt": "2026-12-23T12:00:00+00:00"
         }
       ],
       "transport": {
         "contentType": "application/rss+xml; charset=utf-8",
         "contentEncoding": "",
-        "bytes": 34910,
+        "bytes": 34893,
         "signature": "3c3f786d",
         "decodedAs": "identity"
       },
@@ -655,20 +655,82 @@
       "id": "government",
       "source": "DOJ National Security Division",
       "feed": "https://www.justice.gov/news/rss?field_component=361&field_topic%5B0%5D=25321&field_topic%5B1%5D=44971&field_topic%5B2%5D=44956&field_topic%5B3%5D=7881&field_topic%5B4%5D=44951&field_topic%5B5%5D=45186&require_all=0&search_api_language=en&show_public_archived=0&type%5B0%5D=press_release&type%5B1%5D=speech&type%5B2%5D=youtube_video",
-      "status": "retrieval_failed",
-      "items": [],
-      "error": {
-        "type": "HTTPError",
-        "httpStatus": 403
+      "status": "available",
+      "items": [
+        {
+          "title": "Russian National Sentenced to Over 8 Years in Federal Prison for Cyberattacks on Oil and Gas Infrastructure, Fraud and ID Theft",
+          "url": "https://www.justice.gov/opa/pr/russian-national-sentenced-over-8-years-federal-prison-cyberattacks-oil-and-gas",
+          "publishedAt": "2026-12-17T12:00:00+00:00"
+        },
+        {
+          "title": "Former U.S. Marine Corps Pilot Extradited to the United States to Face Charges for Providing Defense Services to the Chinese Military",
+          "url": "https://www.justice.gov/opa/pr/former-us-marine-corps-pilot-extradited-united-states-face-charges-providing-defense",
+          "publishedAt": "2026-12-17T12:00:00+00:00"
+        },
+        {
+          "title": "MacDill Air Force Base Bomber Arrested",
+          "url": "https://www.justice.gov/opa/pr/macdill-air-force-base-bomber-arrested",
+          "publishedAt": "2026-12-16T12:00:00+00:00"
+        },
+        {
+          "title": "Department of Justice Files Case in U.S. Alien Terrorist Removal Court to Deport Iraqi Alien Who Led Terrorists to Attack U.S. Forces in Iraq",
+          "url": "https://www.justice.gov/opa/pr/department-justice-files-case-us-alien-terrorist-removal-court-deport-iraqi-alien-who-led",
+          "publishedAt": "2026-12-14T12:00:00+00:00"
+        },
+        {
+          "title": "Northeast Georgia Resident Charged in 15-Count Indictment Alleging Financial Support of ISIS-Associated Individuals and Groups",
+          "url": "https://www.justice.gov/usao-mdga/pr/northeast-georgia-resident-charged-15-count-indictment-alleging-financial-support-isis",
+          "publishedAt": "2026-12-10T12:00:00+00:00"
+        },
+        {
+          "title": "Former U.S. Army Soldier Sentenced for an Espionage Act Conspiracy to Obtain and Transmit National Defense Information to the People\u2019s Republic of China",
+          "url": "https://www.justice.gov/usao-or/pr/former-us-army-soldier-sentenced-espionage-act-conspiracy-obtain-and-transmit-national",
+          "publishedAt": "2026-12-10T12:00:00+00:00"
+        },
+        {
+          "title": "Former U.S. Army Soldier Sentenced For Espionage Act Conspiracy to Obtain and Transmit National Defense Information to the People\u2019s Republic of China",
+          "url": "https://www.justice.gov/opa/pr/former-us-army-soldier-sentenced-espionage-act-conspiracy-obtain-and-transmit-national",
+          "publishedAt": "2026-12-10T12:00:00+00:00"
+        },
+        {
+          "title": "Cameroonian National Pleads Guilty to Providing Material Support for Conspiracy to Murder, Maim, and Kidnap Individuals in Cameroon",
+          "url": "https://www.justice.gov/usao-md/pr/cameroonian-national-pleads-guilty-providing-material-support-conspiracy-murder-maim-and",
+          "publishedAt": "2026-12-10T12:00:00+00:00"
+        },
+        {
+          "title": "New Jersey Man Convicted of Terrorism Offenses Related to His Attempted Murder of Salman Rushdie Sentenced to 30 Years in Prison",
+          "url": "https://www.justice.gov/opa/pr/new-jersey-man-convicted-terrorism-offenses-related-his-attempted-murder-salman-rushdie",
+          "publishedAt": "2026-12-10T12:00:00+00:00"
+        },
+        {
+          "title": "Ecuadorian-U.S. Dual Citizen Charged in the United States for Providing Defense Services to the Chinese Military and Engaging in Money Laundering",
+          "url": "https://www.justice.gov/opa/pr/ecuadorian-us-dual-citizen-charged-united-states-providing-defense-services-chinese-military",
+          "publishedAt": "2026-12-10T12:00:00+00:00"
+        },
+        {
+          "title": "Three Defendants Charged in Superseding Indictment with Conspiring to Divert U.S. Technology to China",
+          "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+          "publishedAt": "2026-12-08T12:00:00+00:00"
+        },
+        {
+          "title": "South Florida Resident Sentenced for Smuggling Firearms from Florida to Haiti as Part of Homeland Security Task Force Initiative",
+          "url": "https://www.justice.gov/opa/pr/south-florida-resident-sentenced-smuggling-firearms-florida-haiti-part-homeland-security",
+          "publishedAt": "2026-12-04T12:00:00+00:00"
+        }
+      ],
+      "transport": {
+        "contentType": "application/rss+xml; charset=utf-8",
+        "contentEncoding": "",
+        "bytes": 21965,
+        "signature": "3c3f786d",
+        "decodedAs": "identity"
       },
+      "xmlRepaired": false,
       "attempts": [
         {
           "url": "https://www.justice.gov/news/rss?field_component=361&field_topic%5B0%5D=25321&field_topic%5B1%5D=44971&field_topic%5B2%5D=44956&field_topic%5B3%5D=7881&field_topic%5B4%5D=44951&field_topic%5B5%5D=45186&require_all=0&search_api_language=en&show_public_archived=0&type%5B0%5D=press_release&type%5B1%5D=speech&type%5B2%5D=youtube_video",
-          "status": "retrieval_failed",
-          "error": {
-            "type": "HTTPError",
-            "httpStatus": 403
-          }
+          "status": "available",
+          "error": null
         }
       ]
     },
