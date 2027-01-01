@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T18:53:37.127307+00:00",
+  "generatedAt": "2027-01-01T03:52:25.934518+00:00",
   "rows": [
     {
       "id": "CPIAUCNS",
@@ -497,47 +497,58 @@
         },
         {
           "date": "2025-01-01",
-          "value": 3.0005
+          "value": 3.0005,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-02-01",
-          "value": 2.8215
+          "value": 2.8215,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-03-01",
-          "value": 2.3907
+          "value": 2.3907,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-04-01",
-          "value": 2.3113
+          "value": 2.3113,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-05-01",
-          "value": 2.3549
+          "value": 2.3549,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-06-01",
-          "value": 2.6692
+          "value": 2.6692,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-07-01",
-          "value": 2.7049
+          "value": 2.7049,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-08-01",
-          "value": 2.9162
+          "value": 2.9162,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-09-01",
-          "value": 3.0127
+          "value": 3.0127,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-11-01",
-          "value": 2.7351
+          "value": 2.7351,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-12-01",
-          "value": 2.6771
+          "value": 2.6771,
+          "source": "FRED historical API"
         },
         {
           "date": "2026-01-01",
@@ -588,7 +599,7 @@
         "date": "2026-09-01",
         "value": 3.7377
       },
-      "retrievedAt": "2026-12-31T18:53:06.165343+00:00",
+      "retrievedAt": "2027-01-01T03:51:25.054730+00:00",
       "status": "available"
     },
     {
@@ -1026,51 +1037,63 @@
         },
         {
           "date": "2024-01-01",
-          "value": 3.7
+          "value": 3.7,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-02-01",
-          "value": 3.9
+          "value": 3.9,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-03-01",
-          "value": 3.9
+          "value": 3.9,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-04-01",
-          "value": 3.9
+          "value": 3.9,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-05-01",
-          "value": 3.9
+          "value": 3.9,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-06-01",
-          "value": 4.1
+          "value": 4.1,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-07-01",
-          "value": 4.2
+          "value": 4.2,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-08-01",
-          "value": 4.2
+          "value": 4.2,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-09-01",
-          "value": 4.1
+          "value": 4.1,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-10-01",
-          "value": 4.1
+          "value": 4.1,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-11-01",
-          "value": 4.2
+          "value": 4.2,
+          "source": "FRED historical API"
         },
         {
           "date": "2024-12-01",
-          "value": 4.1
+          "value": 4.1,
+          "source": "FRED historical API"
         },
         {
           "date": "2025-01-01",
@@ -1169,7 +1192,7 @@
         "date": "2026-10-01",
         "value": 4.1
       },
-      "retrievedAt": "2026-12-31T18:53:06.154552+00:00",
+      "retrievedAt": "2027-01-01T03:51:25.081598+00:00",
       "status": "available"
     },
     {
@@ -1346,7 +1369,7 @@
         "date": "2026-04-01",
         "value": 2.2
       },
-      "retrievedAt": "2026-12-31T18:53:07.959241+00:00",
+      "retrievedAt": "2027-01-01T03:51:26.508980+00:00",
       "status": "available"
     },
     {
@@ -19837,7 +19860,7 @@
         "date": "2026-12-29",
         "value": 4.14
       },
-      "retrievedAt": "2026-12-31T18:53:06.376074+00:00",
+      "retrievedAt": "2027-01-01T03:51:25.251786+00:00",
       "status": "available"
     },
     {
@@ -19847,6 +19870,7 @@
       "unit": "%",
       "maxAge": 10,
       "source": "US Treasury direct",
+      "status": "retrieval_failed",
       "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
       "history": [
         {
@@ -32249,8 +32273,7 @@
         "date": "2026-12-29",
         "value": 5.07
       },
-      "retrievedAt": "2026-12-31T18:53:06.508316+00:00",
-      "status": "available"
+      "retrievedAt": "2026-12-31T18:53:06.508316+00:00"
     },
     {
       "id": "DCOILWTICO",
@@ -56765,6 +56788,7 @@
       "unit": "%",
       "maxAge": 10,
       "source": "US Treasury direct",
+      "status": "retrieval_failed",
       "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
       "history": [
         {
@@ -69167,8 +69191,7 @@
         "date": "2026-12-29",
         "value": 4.85
       },
-      "retrievedAt": "2026-12-31T18:53:08.296775+00:00",
-      "status": "available"
+      "retrievedAt": "2026-12-31T18:53:08.296775+00:00"
     },
     {
       "id": "DGS3MO",
@@ -69177,6 +69200,7 @@
       "unit": "%",
       "maxAge": 10,
       "source": "US Treasury direct",
+      "status": "retrieval_failed",
       "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
       "history": [
         {
@@ -81579,8 +81603,7 @@
         "date": "2026-12-29",
         "value": 4.47
       },
-      "retrievedAt": "2026-12-31T18:53:08.450487+00:00",
-      "status": "available"
+      "retrievedAt": "2026-12-31T18:53:08.450487+00:00"
     },
     {
       "id": "NFCI",
@@ -83712,7 +83735,7 @@
         "date": "2026-12-18",
         "value": -0.445
       },
-      "retrievedAt": "2026-12-31T18:53:08.855810+00:00",
+      "retrievedAt": "2027-01-01T03:51:57.191906+00:00",
       "status": "available"
     },
     {
@@ -84213,7 +84236,7 @@
         "date": "2026-10-01",
         "value": 1.2423
       },
-      "retrievedAt": "2026-12-31T18:53:09.254928+00:00",
+      "retrievedAt": "2027-01-01T03:51:57.628854+00:00",
       "status": "available"
     }
   ]
