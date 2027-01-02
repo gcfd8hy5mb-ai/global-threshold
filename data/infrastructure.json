@@ -1,24 +1,12 @@
 {
-  "generatedAt": "2027-01-02T00:09:43.539291+00:00",
+  "generatedAt": "2027-01-02T07:06:54.150442+00:00",
   "aviation": {
     "status": "available",
-    "sourceUpdated": "Sat Jan 2 00:08:44 2027 GMT",
+    "sourceUpdated": "Sat Jan 2 07:06:03 2027 GMT",
     "categories": [
       {
         "label": "Airport Closures",
         "reportedEntries": 5
-      },
-      {
-        "label": "General Arrival/Departure Delay Info",
-        "reportedEntries": 1
-      },
-      {
-        "label": "Ground Delay Programs",
-        "reportedEntries": 2
-      },
-      {
-        "label": "Ground Stop Programs",
-        "reportedEntries": 3
       }
     ]
   },
